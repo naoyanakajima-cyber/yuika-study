@@ -13,7 +13,7 @@ assets={}
 for name in ('react@18/umd/react.production.min.js','react-dom@18/umd/react-dom.production.min.js','@babel/standalone@7/babel.min.js'):
  url='https://unpkg.com/'+name;assets[url]=subprocess.check_output(['curl','-fsSL','--max-time','30',url])
 subjects={'social':'社会','science':'理科','math':'算数','japanese':'国語'}
-counts={'social':21,'science':14,'math':6,'japanese':5}
+counts={'social':21,'science':14,'math':27,'japanese':5}
 with ThreadingHTTPServer(('127.0.0.1',0),partial(Quiet,directory=str(ROOT))) as server:
  Thread(target=server.serve_forever,daemon=True).start();base=f'http://127.0.0.1:{server.server_port}/'
  with sync_playwright() as pw:
@@ -124,8 +124,8 @@ with ThreadingHTTPServer(('127.0.0.1',0),partial(Quiet,directory=str(ROOT))) as 
   p.get_by_role('button',name='今日の復習をはじめる',exact=True).click()
   p.wait_for_url('**/mock-focus-review.html?subject=math&daily=1')
   assert p.evaluate('run.mode==="daily" && run.qs.every(q=>q.subject==="算数")')
-  p.goto(base+'mock-focus-review.html');assert p.evaluate('QUESTIONS.length')==46
-  assert len(p.evaluate('candidates("normal")'))==46
+  p.goto(base+'mock-focus-review.html');assert p.evaluate('QUESTIONS.length')==67
+  assert len(p.evaluate('candidates("normal")'))==67
   assert p.evaluate('new Set(QUESTIONS.map(q=>q.subject)).size')==4
   # Invalid names, including Object.prototype keys, use the unchanged mixed
   # entry rather than a fabricated subject with zero questions. Reading those
@@ -136,13 +136,13 @@ with ThreadingHTTPServer(('127.0.0.1',0),partial(Quiet,directory=str(ROOT))) as 
   for value in ('', 'unknown', 'constructor', 'toString', '__proto__'):
    p.goto(base+'mock-focus-review.html?subject='+value)
    expect(p.locator('.unit-hero')).to_be_visible()
-   assert p.evaluate('focusLabel===null && focusQuestions.length===46')
-   assert len(p.evaluate('candidates("normal")'))==46
+   assert p.evaluate('focusLabel===null && focusQuestions.length===67')
+   assert len(p.evaluate('candidates("normal")'))==67
    assert p.evaluate('JSON.stringify(prefs)')==mixed_prefs
    p.add_script_tag(url=base+'assets/progress.js')
    invalid_summary=p.evaluate('YuikaDesign.summary(location.pathname.split("/").pop()+location.search)')
    mixed_summary=p.evaluate('YuikaDesign.summary("mock-focus-review.html")')
-   assert invalid_summary==mixed_summary and invalid_summary['total']==46
+   assert invalid_summary==mixed_summary and invalid_summary['total']==67
    assert p.evaluate('YuikaParent.storage.getItem(KEY)')==mixed_raw
   c.close();browser.close()
 print('responsive_subjects: all 21 units + questions/flash, 4 widths, parent banner, scrollbar gutters, subject boundaries and unchanged mixed histories PASS')
