@@ -19,8 +19,8 @@ def validate(questions):
   key=unicodedata.normalize('NFKC',q['prompt']).strip()
   assert key not in prompts, (ident,'duplicate prompt')
   prompts.add(key)
-  assert re.fullmatch(r'focus-([srmk]\d+)-\d{2}',q['id']), ident
-  assert re.fullmatch(r'[SRMK][1-9]',q['conceptId']) and q['conceptId'].lower() in q['id'], ident
+  match=re.fullmatch(r'focus-([srmk][1-9][0-9]*)-[0-9]{2}',q['id'])
+  assert match and q['conceptId']==match[1].upper(), ident
   assert q['unitId']=='mock-focus' and q['unit']==q['conceptId']+' '+q['focusLabel'], ident
   assert q['subject']=={'S':'社会','R':'理科','M':'算数','K':'国語'}[q['conceptId'][0]], ident
   assert q['level'] in (1,2,3) and q['course']=='d'+str(q['level']), ident
