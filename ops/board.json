@@ -36,8 +36,13 @@
     "date": "2026-11-09",
     "source": "CEO explicitly selected autonomous requirements, implementation, tests and draft PRs; merge/publication/billing/real notifications remain CEO decisions."
   },
-  "lease": null,
-  "updated_at": "2026-12-02T11:06:27.293488+00:00",
+  "lease": {
+    "owner": "cycle-20261202T120955Z",
+    "acquired_at": "2026-12-02T12:09:55.551123+00:00",
+    "expires_at": "2026-12-02T12:29:55.551123+00:00",
+    "ticket": "coordinator-checkpoint"
+  },
+  "updated_at": "2026-12-02T12:09:55.551123+00:00",
   "scheduling": {
     "worker": "hourly at :05 Asia/Tokyo",
     "ceo_checks": [
@@ -50673,6 +50678,15 @@
       ],
       "completed_at": "2026-12-02T11:06:27.293488+00:00",
       "lease_released_at": "2026-12-02T11:06:27.293488+00:00"
+    },
+    {
+      "id": "cycle-20261202T120955Z",
+      "started_at": "2026-12-02T12:09:55.551123+00:00",
+      "phase": "checkpoint",
+      "scope": "Unchanged draft checkpoint including external PR33",
+      "observed_operations_commit": "8f8b29d9330fee3f8b735cf3de6156f7f84f94f1",
+      "observed_main_commit": "58b6d9e0a8e2761e5c446a11ceafa1afb1e832a5",
+      "cloud_verified": true
     }
   ],
   "operational_notes": [
