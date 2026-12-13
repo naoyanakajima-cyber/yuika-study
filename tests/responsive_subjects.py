@@ -38,15 +38,15 @@ with ThreadingHTTPServer(('127.0.0.1',0),partial(Quiet,directory=str(ROOT))) as 
       assert result['scroll']<=result['client'] and result['scroll']<=round(result['available']),(label,width,parent,gutter,result)
      if parent:expect(p.locator('#parent-check-banner')).to_be_visible()
     visit('index.html');p.locator('.unit-card').first.wait_for();fits('home')
-    all_names=p.locator('.unit-card .unit-name').all_text_contents();assert len(all_names)==27 and 'てこのつり合い' in all_names
+    all_names=p.locator('.unit-card .unit-name').all_text_contents();assert len(all_names)==31 and 'てこのつり合い' in all_names
     assert not any('社会・理科・算数・国語' in name for name in all_names)
     # Every embedded unit, its question and flash screen.
     for name in all_names:
-     if name.startswith('模試の弱点対策') or any(word in name for word in ('応仁の乱','鎌倉幕府の成立','貴族の世の中','顕微鏡の使い方','メダカの飼育・ひれ・成長','江戸幕府の成立・幕藩体制・鎖国','てこのつり合い','通過算・旅人算')) or '溶解度' in name:continue
-     p.get_by_role('button',name=name,exact=False).click();fits(name)
+     if name.startswith(('模試の弱点対策','530-3')) or any(word in name for word in ('応仁の乱','鎌倉幕府の成立','貴族の世の中','顕微鏡の使い方','メダカの飼育・ひれ・成長','江戸幕府の成立・幕藩体制・鎖国','てこのつり合い','通過算・旅人算')) or '溶解度' in name:continue
+     p.locator('.unit-card .unit-name').filter(has_text=re.compile('^'+re.escape(name)+'$')).click();fits(name)
      p.get_by_role('button',name='復習クイズ',exact=False).click();fits(name+' quiz')
      p.get_by_role('button',name='← 戻る',exact=True).click()
-     if name.startswith(('540-29 ', '540-30 ', '540-31 ', '540-32 ')) or name=='江戸時代まとめ':
+     if name.startswith(('540-29 ', '540-30 ', '540-31 ', '540-32 ', '540-33 ')) or name=='江戸時代まとめ':
       expect(p.get_by_role('button',name='暗記カード',exact=False)).to_have_count(0)
      else:
       p.get_by_role('button',name='暗記カード',exact=False).click();fits(name+' flash select')
@@ -69,7 +69,7 @@ with ThreadingHTTPServer(('127.0.0.1',0),partial(Quiet,directory=str(ROOT))) as 
     p.locator('[data-stage="0"]').click();fits('math passage choices')
     p.locator('#end').click()
     p.locator('[data-stage="3"]').click();fits('math passage numeric input')
-    for file in ('edo-review.html','onin-review.html','kamakura-review.html','heian-review.html','yuika-review-v2.html','yuika-review-v2.html?unit=メダカの飼育・ひれ・成長','yuika-review-v2.html?unit=てこのつり合い','mock-focus-review.html'):
+    for file in ('edo-review.html','onin-review.html','kamakura-review.html','heian-review.html','yuika-review-v2.html','yuika-review-v2.html?unit=メダカの飼育・ひれ・成長','yuika-review-v2.html?unit=てこのつり合い',*('yuika-review-v2.html?unit='+name for name in all_names if name.startswith('530-3')),'mock-focus-review.html'):
      visit(file);expect(p.locator('.unit-hero')).to_be_visible();fits(file)
      p.locator('#start').click();fits(file+' question')
      p.locator('.unit-footer a').click();fits(file+' parent notes')
