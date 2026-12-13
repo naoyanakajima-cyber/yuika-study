@@ -43,7 +43,7 @@ with ThreadingHTTPServer(('127.0.0.1',0),partial(Quiet,directory=str(ROOT))) as 
    text=p.locator('body').inner_text()
    assert 'hidden-parent@' not in text and 'hidden-recipient@' not in text
    assert 'Claude' not in text
-   assert len(p.locator('.unit-card').all())==22
+   assert len(p.locator('.unit-card').all())==27
    assert p.locator('.unit-grid').evaluate("e=>getComputedStyle(e).gridTemplateColumns.split(' ').length")==2
    p.get_by_role('button',name='理科',exact=True).click()
    assert p.locator('.unit-card').count()==11 # ten science units and the science focus view
@@ -64,7 +64,10 @@ with ThreadingHTTPServer(('127.0.0.1',0),partial(Quiet,directory=str(ROOT))) as 
      p.get_by_role('button',name=name,exact=False).click()
      expect(p.locator('.unit-hero h1')).to_have_text(name)
      expect(p.get_by_role('button',name='復習クイズ',exact=False)).to_be_visible()
-     expect(p.get_by_role('button',name='暗記カード',exact=False)).to_be_visible()
+     if name.startswith(('540-29 ', '540-30 ', '540-31 ', '540-32 ')) or name=='江戸時代まとめ':
+      expect(p.get_by_role('button',name='暗記カード',exact=False)).to_have_count(0)
+     else:
+      expect(p.get_by_role('button',name='暗記カード',exact=False)).to_be_visible()
      p.locator('.unit-header button').first.click()
    assert p.evaluate('JSON.stringify(Object.fromEntries(Object.entries(localStorage).sort()))')==before
    for entry,subject in [('edo-review.html','social'),('onin-review.html','social'),('kamakura-review.html','social'),('heian-review.html','social'),('yuika-review-v2.html','science'),('mock-focus-review.html','all')]:
