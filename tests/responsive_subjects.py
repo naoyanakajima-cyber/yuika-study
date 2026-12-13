@@ -38,7 +38,7 @@ with ThreadingHTTPServer(('127.0.0.1',0),partial(Quiet,directory=str(ROOT))) as 
       assert result['scroll']<=result['client'] and result['scroll']<=round(result['available']),(label,width,parent,gutter,result)
      if parent:expect(p.locator('#parent-check-banner')).to_be_visible()
     visit('index.html');p.locator('.unit-card').first.wait_for();fits('home')
-    all_names=p.locator('.unit-card .unit-name').all_text_contents();assert len(all_names)==22 and 'てこのつり合い' in all_names
+    all_names=p.locator('.unit-card .unit-name').all_text_contents();assert len(all_names)==27 and 'てこのつり合い' in all_names
     assert not any('社会・理科・算数・国語' in name for name in all_names)
     # Every embedded unit, its question and flash screen.
     for name in all_names:
@@ -46,10 +46,13 @@ with ThreadingHTTPServer(('127.0.0.1',0),partial(Quiet,directory=str(ROOT))) as 
      p.get_by_role('button',name=name,exact=False).click();fits(name)
      p.get_by_role('button',name='復習クイズ',exact=False).click();fits(name+' quiz')
      p.get_by_role('button',name='← 戻る',exact=True).click()
-     p.get_by_role('button',name='暗記カード',exact=False).click();fits(name+' flash select')
-     p.get_by_role('button',name=re.compile(r'全\d+問チャレンジ')).click();fits(name+' flash question')
-     p.get_by_role('button',name='← 戻る',exact=True).click()
-     p.get_by_role('button',name='← 戻る',exact=True).click()
+     if name.startswith(('540-29 ', '540-30 ', '540-31 ', '540-32 ')) or name=='江戸時代まとめ':
+      expect(p.get_by_role('button',name='暗記カード',exact=False)).to_have_count(0)
+     else:
+      p.get_by_role('button',name='暗記カード',exact=False).click();fits(name+' flash select')
+      p.get_by_role('button',name=re.compile(r'全\d+問チャレンジ')).click();fits(name+' flash question')
+      p.get_by_role('button',name='← 戻る',exact=True).click()
+      p.get_by_role('button',name='← 戻る',exact=True).click()
      p.locator('.unit-header button').first.click()
     # Filter membership and actual destination content must agree.
     for key,label in subjects.items():
