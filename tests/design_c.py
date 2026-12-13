@@ -43,10 +43,10 @@ with ThreadingHTTPServer(('127.0.0.1',0),partial(Quiet,directory=str(ROOT))) as 
    text=p.locator('body').inner_text()
    assert 'hidden-parent@' not in text and 'hidden-recipient@' not in text
    assert 'Claude' not in text
-   assert len(p.locator('.unit-card').all())==27
+   assert len(p.locator('.unit-card').all())==31
    assert p.locator('.unit-grid').evaluate("e=>getComputedStyle(e).gridTemplateColumns.split(' ').length")==2
    p.get_by_role('button',name='理科',exact=True).click()
-   assert p.locator('.unit-card').count()==11 # ten science units and the science focus view
+   assert p.locator('.unit-card').count()==14 # thirteen science units and the science focus view
    p.get_by_role('button',name='国語',exact=True).click()
    assert p.locator('.unit-card').count()==1
    p.get_by_role('button',name='算数',exact=True).click()
@@ -60,11 +60,11 @@ with ThreadingHTTPServer(('127.0.0.1',0),partial(Quiet,directory=str(ROOT))) as 
    names=p.locator('.unit-card .unit-name').all_text_contents()
    if width==768:
     for name in names:
-     if any(s in name for s in ('弱点対策','鎌倉幕府','応仁の乱','貴族の世の中','顕微鏡の使い方','メダカの飼育・ひれ・成長','江戸幕府の成立・幕藩体制・鎖国','てこのつり合い','通過算・旅人算')):continue
-     p.get_by_role('button',name=name,exact=False).click()
+     if name.startswith('530-3') or any(s in name for s in ('弱点対策','鎌倉幕府','応仁の乱','貴族の世の中','顕微鏡の使い方','メダカの飼育・ひれ・成長','江戸幕府の成立・幕藩体制・鎖国','てこのつり合い','通過算・旅人算')):continue
+     p.locator('.unit-card .unit-name').filter(has_text=re.compile('^'+re.escape(name)+'$')).click()
      expect(p.locator('.unit-hero h1')).to_have_text(name)
      expect(p.get_by_role('button',name='復習クイズ',exact=False)).to_be_visible()
-     if name.startswith(('540-29 ', '540-30 ', '540-31 ', '540-32 ')) or name=='江戸時代まとめ':
+     if name.startswith(('540-29 ', '540-30 ', '540-31 ', '540-32 ', '540-33 ')) or name=='江戸時代まとめ':
       expect(p.get_by_role('button',name='暗記カード',exact=False)).to_have_count(0)
      else:
       expect(p.get_by_role('button',name='暗記カード',exact=False)).to_be_visible()

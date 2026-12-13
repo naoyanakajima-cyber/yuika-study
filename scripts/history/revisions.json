@@ -7514,6 +7514,2211 @@
           "unit": "てこのつり合い"
         }
       }
+    ],
+    "rika-530-31-01": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-31-01",
+          "subject": "理科",
+          "code": "530-31",
+          "unitId": "rika-530-31",
+          "unit": "530-31 滑車と輪軸",
+          "theme": "知識",
+          "level": 1,
+          "conceptId": "530-31-知識",
+          "type": "choice",
+          "prompt": "ひもをかけるみぞがまわりにある車を何という？",
+          "hint": "定滑車と動滑車があるよ。",
+          "explanation": "滑車はみぞにひもをかけて使うよ。",
+          "answer": "滑車",
+          "options": [
+            "滑車",
+            "ペダル",
+            "ハンドル",
+            "輪軸"
+          ]
+        }
+      }
+    ],
+    "rika-530-31-02": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-31-02",
+          "subject": "理科",
+          "code": "530-31",
+          "unitId": "rika-530-31",
+          "unit": "530-31 滑車と輪軸",
+          "theme": "知識",
+          "level": 1,
+          "conceptId": "530-31-知識",
+          "type": "choice",
+          "prompt": "井戸のつるべに使うのは？",
+          "hint": "引く力の向きを変えるよ。",
+          "explanation": "井戸のつるべは定滑車の例だよ。",
+          "answer": "定滑車",
+          "options": [
+            "動滑車",
+            "ギア",
+            "輪軸",
+            "定滑車"
+          ]
+        }
+      }
+    ],
+    "rika-530-31-03": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-31-03",
+          "subject": "理科",
+          "code": "530-31",
+          "unitId": "rika-530-31",
+          "unit": "530-31 滑車と輪軸",
+          "theme": "知識",
+          "level": 1,
+          "conceptId": "530-31-知識",
+          "type": "choice",
+          "prompt": "滑車を組み合わせて使うのはどれ？",
+          "hint": "ほかの三つは輪軸だよ。",
+          "explanation": "クレーンは滑車を組み合わせて使うよ。",
+          "answer": "クレーン",
+          "options": [
+            "水道の蛇口",
+            "クレーン",
+            "ドアのノブ",
+            "鉛筆けずり"
+          ]
+        }
+      }
+    ],
+    "rika-530-31-04": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-31-04",
+          "subject": "理科",
+          "code": "530-31",
+          "unitId": "rika-530-31",
+          "unit": "530-31 滑車と輪軸",
+          "theme": "知識",
+          "level": 1,
+          "conceptId": "530-31-知識",
+          "type": "choice",
+          "prompt": "エレベーターのつな車はどれ？",
+          "hint": "井戸のつるべと同じ種類だよ。",
+          "explanation": "つな車は定滑車で、エレベーターにはつり合いおもりもあるよ。",
+          "answer": "定滑車",
+          "options": [
+            "輪軸",
+            "定滑車",
+            "つり合いおもり",
+            "動滑車"
+          ]
+        }
+      }
+    ],
+    "rika-530-31-05": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-31-05",
+          "subject": "理科",
+          "code": "530-31",
+          "unitId": "rika-530-31",
+          "unit": "530-31 滑車と輪軸",
+          "theme": "知識",
+          "level": 1,
+          "conceptId": "530-31-知識",
+          "type": "choice",
+          "prompt": "半径のちがう輪を一つの軸につけ、いっしょに回す道具は？",
+          "hint": "ドアのノブが身近な例だよ。",
+          "explanation": "輪軸は大きな輪と小さな輪が同時に回るよ。",
+          "answer": "輪軸",
+          "options": [
+            "定滑車",
+            "動滑車",
+            "組み合わせ滑車",
+            "輪軸"
+          ]
+        }
+      }
+    ],
+    "rika-530-31-06": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-31-06",
+          "subject": "理科",
+          "code": "530-31",
+          "unitId": "rika-530-31",
+          "unit": "530-31 滑車と輪軸",
+          "theme": "知識",
+          "level": 1,
+          "conceptId": "530-31-知識",
+          "type": "choice",
+          "prompt": "輪軸を使っているのはどれ？",
+          "hint": "輪が同じ軸で回るものだよ。",
+          "explanation": "ハンドルや水道の蛇口、ドライバーは輪軸の例だよ。",
+          "answer": "自動車のハンドル",
+          "options": [
+            "井戸のつるべ",
+            "自動車のハンドル",
+            "動滑車",
+            "つな車"
+          ]
+        }
+      }
+    ],
+    "rika-530-31-07": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-31-07",
+          "subject": "理科",
+          "code": "530-31",
+          "unitId": "rika-530-31",
+          "unit": "530-31 滑車と輪軸",
+          "theme": "きまり",
+          "level": 1,
+          "conceptId": "530-31-きまり",
+          "type": "choice",
+          "prompt": "定滑車で変えられるのはどれ？",
+          "hint": "ひもを下に引いておもりを上げられるよ。",
+          "explanation": "定滑車は力の向きだけを変えるよ。",
+          "answer": "力の向き",
+          "options": [
+            "おもりの重さ",
+            "力の向き",
+            "おもりを同じ高さまで上げるのに引く長さ",
+            "必要な力の大きさ"
+          ]
+        }
+      }
+    ],
+    "rika-530-31-08": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-31-08",
+          "subject": "理科",
+          "code": "530-31",
+          "unitId": "rika-530-31",
+          "unit": "530-31 滑車と輪軸",
+          "theme": "きまり",
+          "level": 1,
+          "conceptId": "530-31-きまり",
+          "type": "choice",
+          "prompt": "動滑車で同じおもりを同じ高さまで上げるよ。滑車が重くなっても変わらないのは？",
+          "hint": "力と距離を分けよう。",
+          "explanation": "ひもを引く長さは上げる高さの2倍で、滑車の重さには関係しないよ。",
+          "answer": "ひもを引く長さ",
+          "options": [
+            "天井にかかる力",
+            "手で引く力",
+            "動滑車とおもりの重さの合計",
+            "ひもを引く長さ"
+          ]
+        }
+      }
+    ],
+    "rika-530-31-09": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-31-09",
+          "subject": "理科",
+          "code": "530-31",
+          "unitId": "rika-530-31",
+          "unit": "530-31 滑車と輪軸",
+          "theme": "きまり",
+          "level": 1,
+          "conceptId": "530-31-きまり",
+          "type": "choice",
+          "prompt": "輪軸がつり合うとき、大きな輪と小さな輪で等しいのは？",
+          "hint": "半径が大きいほど小さな力でつり合うよ。",
+          "explanation": "左右の力と半径のかけ算の答えが等しくなるよ。",
+          "answer": "力×半径",
+          "options": [
+            "半径",
+            "力の大きさ",
+            "力×半径",
+            "ひもが動く長さ"
+          ]
+        }
+      }
+    ],
+    "rika-530-31-10": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-31-10",
+          "subject": "理科",
+          "code": "530-31",
+          "unitId": "rika-530-31",
+          "unit": "530-31 滑車と輪軸",
+          "theme": "きまり",
+          "level": 1,
+          "conceptId": "530-31-きまり",
+          "type": "choice",
+          "prompt": "輪軸で、輪のふちのひもが動く長さは何に比例する？",
+          "hint": "大きな輪の方が長く動くよ。",
+          "explanation": "輪軸では動く長さが半径に比例するよ。",
+          "answer": "輪の半径",
+          "options": [
+            "おもりの重さ",
+            "輪の半径",
+            "輪にかかる力",
+            "支えるひもの本数"
+          ]
+        }
+      }
+    ],
+    "rika-530-31-11": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-31-11",
+          "subject": "理科",
+          "code": "530-31",
+          "unitId": "rika-530-31",
+          "unit": "530-31 滑車と輪軸",
+          "theme": "きまり",
+          "level": 1,
+          "conceptId": "530-31-きまり",
+          "type": "number",
+          "prompt": "定滑車のひもを真下に引いて、200gのおもりを上げるよ。引く力は何g？（滑車の重さは考えない。）",
+          "hint": "力の向きだけが変わるよ。",
+          "explanation": "200×1＝200g。",
+          "answer": 200,
+          "answerUnit": "g"
+        }
+      }
+    ],
+    "rika-530-31-12": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-31-12",
+          "subject": "理科",
+          "code": "530-31",
+          "unitId": "rika-530-31",
+          "unit": "530-31 滑車と輪軸",
+          "theme": "きまり",
+          "level": 1,
+          "conceptId": "530-31-きまり",
+          "type": "number",
+          "prompt": "定滑車のひもを真下に引いて、200gのおもりを上げるよ。天井にかかる力は何g？（滑車の重さは考えない。）",
+          "hint": "左右のひもの力をたそう。",
+          "explanation": "200+200＝400g。",
+          "answer": 400,
+          "answerUnit": "g"
+        }
+      }
+    ],
+    "rika-530-31-13": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-31-13",
+          "subject": "理科",
+          "code": "530-31",
+          "unitId": "rika-530-31",
+          "unit": "530-31 滑車と輪軸",
+          "theme": "きまり",
+          "level": 1,
+          "conceptId": "530-31-きまり",
+          "type": "number",
+          "prompt": "定滑車のひもを真下に引いて、200gのおもりを上げるよ。20cm上げるときに引く長さは何cm？（滑車の重さは考えない。）",
+          "hint": "おもりが動く長さと同じだよ。",
+          "explanation": "20×1＝20cm。",
+          "answer": 20,
+          "answerUnit": "cm"
+        }
+      }
+    ],
+    "rika-530-31-14": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-31-14",
+          "subject": "理科",
+          "code": "530-31",
+          "unitId": "rika-530-31",
+          "unit": "530-31 滑車と輪軸",
+          "theme": "きまり",
+          "level": 1,
+          "conceptId": "530-31-きまり",
+          "type": "number",
+          "prompt": "定滑車のひもを真下に引いて、200gのおもりを上げるよ。天井にかかる力は何g？（滑車の重さは1個50gとする。）",
+          "hint": "滑車の重さもたそう。",
+          "explanation": "200+200+50＝450g。",
+          "answer": 450,
+          "answerUnit": "g"
+        }
+      }
+    ],
+    "rika-530-31-15": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-31-15",
+          "subject": "理科",
+          "code": "530-31",
+          "unitId": "rika-530-31",
+          "unit": "530-31 滑車と輪軸",
+          "theme": "きまり",
+          "level": 1,
+          "conceptId": "530-31-きまり",
+          "type": "number",
+          "prompt": "動滑車1個に200gのおもりをつけ、ひもの一方を天井に固定したよ。引く力は何g？（滑車の重さは考えない。）",
+          "hint": "ひも2本で支えるよ。",
+          "explanation": "200÷2＝100g。",
+          "answer": 100.0,
+          "answerUnit": "g"
+        }
+      }
+    ],
+    "rika-530-31-16": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-31-16",
+          "subject": "理科",
+          "code": "530-31",
+          "unitId": "rika-530-31",
+          "unit": "530-31 滑車と輪軸",
+          "theme": "きまり",
+          "level": 1,
+          "conceptId": "530-31-きまり",
+          "type": "number",
+          "prompt": "動滑車1個に200gのおもりをつけ、ひもの一方を天井に固定したよ。天井にかかる力は何g？（滑車の重さは考えない。）",
+          "hint": "手で引く力と同じだよ。",
+          "explanation": "200÷2＝100g。",
+          "answer": 100.0,
+          "answerUnit": "g"
+        }
+      }
+    ],
+    "rika-530-31-17": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-31-17",
+          "subject": "理科",
+          "code": "530-31",
+          "unitId": "rika-530-31",
+          "unit": "530-31 滑車と輪軸",
+          "theme": "きまり",
+          "level": 1,
+          "conceptId": "530-31-きまり",
+          "type": "number",
+          "prompt": "動滑車1個に200gのおもりをつけ、ひもの一方を天井に固定したよ。引く力は何g？（滑車の重さは1個50gとする。）",
+          "hint": "動滑車もいっしょに上げるよ。",
+          "explanation": "(200+50)÷2＝125g。",
+          "answer": 125.0,
+          "answerUnit": "g"
+        }
+      }
+    ],
+    "rika-530-31-18": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-31-18",
+          "subject": "理科",
+          "code": "530-31",
+          "unitId": "rika-530-31",
+          "unit": "530-31 滑車と輪軸",
+          "theme": "きまり",
+          "level": 1,
+          "conceptId": "530-31-きまり",
+          "type": "number",
+          "prompt": "動滑車1個に200gのおもりをつけ、ひもの一方を天井に固定したよ。20cm上げるとき、何cm引く？（滑車の重さは1個50gとする。）",
+          "hint": "重さは距離に関係しないよ。",
+          "explanation": "20×2＝40cm。",
+          "answer": 40,
+          "answerUnit": "cm"
+        }
+      }
+    ],
+    "rika-530-31-19": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-31-19",
+          "subject": "理科",
+          "code": "530-31",
+          "unitId": "rika-530-31",
+          "unit": "530-31 滑車と輪軸",
+          "theme": "きまり",
+          "level": 2,
+          "conceptId": "530-31-きまり",
+          "type": "number",
+          "prompt": "動滑車の軸に別のひもをつけ、手で支えるよ。車にかけたひもの一端は固定し、もう一端には200gのおもりをつけたよ。支える力は何g？（滑車の重さは1個50gとする。）",
+          "hint": "両側のひもの力と滑車の重さをたそう。",
+          "explanation": "200×2+50＝450g。",
+          "answer": 450,
+          "answerUnit": "g"
+        }
+      }
+    ],
+    "rika-530-31-20": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-31-20",
+          "subject": "理科",
+          "code": "530-31",
+          "unitId": "rika-530-31",
+          "unit": "530-31 滑車と輪軸",
+          "theme": "きまり",
+          "level": 2,
+          "conceptId": "530-31-きまり",
+          "type": "number",
+          "prompt": "動滑車の軸に別のひもをつけ、手で支えるよ。車にかけたひもの一端は固定し、もう一端には200gのおもりをつけたよ。おもりを20cm上げるには手を何cm上げる？（滑車の重さは1個50gとする。）",
+          "hint": "手の動く長さはおもりの半分だよ。",
+          "explanation": "20÷2＝10cm。",
+          "answer": 10.0,
+          "answerUnit": "cm"
+        }
+      }
+    ],
+    "rika-530-31-21": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-31-21",
+          "subject": "理科",
+          "code": "530-31",
+          "unitId": "rika-530-31",
+          "unit": "530-31 滑車と輪軸",
+          "theme": "きまり",
+          "level": 1,
+          "conceptId": "530-31-きまり",
+          "type": "number",
+          "prompt": "1本のひもを使う組み合わせ滑車で、動滑車を支える部分は4本。120gのおもりを20cm上げるよ。引く力は何g？（滑車の重さは考えない。）",
+          "hint": "支える本数で重さを割ろう。",
+          "explanation": "120÷4＝30g。",
+          "answer": 30.0,
+          "answerUnit": "g"
+        }
+      }
+    ],
+    "rika-530-31-22": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-31-22",
+          "subject": "理科",
+          "code": "530-31",
+          "unitId": "rika-530-31",
+          "unit": "530-31 滑車と輪軸",
+          "theme": "きまり",
+          "level": 1,
+          "conceptId": "530-31-きまり",
+          "type": "number",
+          "prompt": "1本のひもを使う組み合わせ滑車で、動滑車を支える部分は4本。120gのおもりを20cm上げるよ。何cm引く？（滑車の重さは考えない。）",
+          "hint": "高さに支える本数をかけよう。",
+          "explanation": "20×4＝80cm。",
+          "answer": 80,
+          "answerUnit": "cm"
+        }
+      }
+    ],
+    "rika-530-31-23": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-31-23",
+          "subject": "理科",
+          "code": "530-31",
+          "unitId": "rika-530-31",
+          "unit": "530-31 滑車と輪軸",
+          "theme": "きまり",
+          "level": 1,
+          "conceptId": "530-31-きまり",
+          "type": "number",
+          "prompt": "1本のひもを使う組み合わせ滑車で、動滑車を支える部分は3本。120gのおもりを20cm上げるよ。引く力は何g？（滑車の重さは考えない。）",
+          "hint": "支える本数で重さを割ろう。",
+          "explanation": "120÷3＝40g。",
+          "answer": 40.0,
+          "answerUnit": "g"
+        }
+      }
+    ],
+    "rika-530-31-24": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-31-24",
+          "subject": "理科",
+          "code": "530-31",
+          "unitId": "rika-530-31",
+          "unit": "530-31 滑車と輪軸",
+          "theme": "きまり",
+          "level": 1,
+          "conceptId": "530-31-きまり",
+          "type": "number",
+          "prompt": "1本のひもを使う組み合わせ滑車で、動滑車を支える部分は5本。120gのおもりを20cm上げるよ。引く力は何g？（滑車の重さは考えない。）",
+          "hint": "支える本数で重さを割ろう。",
+          "explanation": "120÷5＝24g。",
+          "answer": 24.0,
+          "answerUnit": "g"
+        }
+      }
+    ],
+    "rika-530-31-25": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-31-25",
+          "subject": "理科",
+          "code": "530-31",
+          "unitId": "rika-530-31",
+          "unit": "530-31 滑車と輪軸",
+          "theme": "きまり",
+          "level": 2,
+          "conceptId": "530-31-きまり",
+          "type": "number",
+          "prompt": "別々のひもで動滑車2個を上下に連結し、一番下に80gのおもりをつけたよ。引く力は何g？（滑車の重さは考えない。）",
+          "hint": "下から順に滑車の重さをたし、2で割ろう。",
+          "explanation": "80÷2÷2＝20g。",
+          "answer": 20.0,
+          "answerUnit": "g"
+        }
+      }
+    ],
+    "rika-530-31-26": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-31-26",
+          "subject": "理科",
+          "code": "530-31",
+          "unitId": "rika-530-31",
+          "unit": "530-31 滑車と輪軸",
+          "theme": "きまり",
+          "level": 2,
+          "conceptId": "530-31-きまり",
+          "type": "number",
+          "prompt": "別々のひもで動滑車2個を上下に連結し、一番下に80gのおもりをつけたよ。10cm上げるとき何cm引く？（滑車の重さは考えない。）",
+          "hint": "動滑車ごとに2倍だよ。",
+          "explanation": "10×2×2＝40cm。",
+          "answer": 40,
+          "answerUnit": "cm"
+        }
+      }
+    ],
+    "rika-530-31-27": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-31-27",
+          "subject": "理科",
+          "code": "530-31",
+          "unitId": "rika-530-31",
+          "unit": "530-31 滑車と輪軸",
+          "theme": "きまり",
+          "level": 2,
+          "conceptId": "530-31-きまり",
+          "type": "number",
+          "prompt": "別々のひもで動滑車3個を上下に連結し、一番下に120gのおもりをつけたよ。引く力は何g？（滑車の重さは1個20gとする。）",
+          "hint": "下から順に滑車の重さをたし、2で割ろう。",
+          "explanation": "(((120+20)÷2+20)÷2+20)÷2＝32.5g。",
+          "answer": 32.5,
+          "answerUnit": "g"
+        }
+      }
+    ],
+    "rika-530-31-28": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-31-28",
+          "subject": "理科",
+          "code": "530-31",
+          "unitId": "rika-530-31",
+          "unit": "530-31 滑車と輪軸",
+          "theme": "きまり",
+          "level": 1,
+          "conceptId": "530-31-きまり",
+          "type": "number",
+          "prompt": "輪軸の半径15cmの輪に50gのおもりをつけ、半径5cmの輪とつり合わせるよ。小さい輪のおもりは何g？（滑車の重さは考えない。）",
+          "hint": "力と半径の積が等しくなるよ。",
+          "explanation": "50×15÷5＝150g。",
+          "answer": 150.0,
+          "answerUnit": "g"
+        }
+      }
+    ],
+    "rika-530-31-29": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-31-29",
+          "subject": "理科",
+          "code": "530-31",
+          "unitId": "rika-530-31",
+          "unit": "530-31 滑車と輪軸",
+          "theme": "きまり",
+          "level": 1,
+          "conceptId": "530-31-きまり",
+          "type": "number",
+          "prompt": "輪軸の半径15cmの輪に50gのおもりをつけ、半径5cmの輪とつり合わせるよ。小さい輪のおもりを30cm上げるには大きい輪のひもを何cm引く？（滑車の重さは考えない。）",
+          "hint": "長さは半径に比例するよ。",
+          "explanation": "30×15÷5＝90cm。",
+          "answer": 90.0,
+          "answerUnit": "cm"
+        }
+      }
+    ],
+    "rika-530-31-30": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-31-30",
+          "subject": "理科",
+          "code": "530-31",
+          "unitId": "rika-530-31",
+          "unit": "530-31 滑車と輪軸",
+          "theme": "きまり",
+          "level": 2,
+          "conceptId": "530-31-きまり",
+          "type": "number",
+          "prompt": "輪軸で半径30cmの輪に100g、半径10cmの輪に200gをつけて同じ向きに回すよ。逆向きに回す半径20cmの輪に何gつけるとつり合う？（滑車の重さは考えない。）",
+          "hint": "同じ向きの「力×半径」をたそう。",
+          "explanation": "(100×30+200×10)÷20＝250g。",
+          "answer": 250.0,
+          "answerUnit": "g"
+        }
+      }
+    ],
+    "rika-530-32-01": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-32-01",
+          "subject": "理科",
+          "code": "530-32",
+          "unitId": "rika-530-32",
+          "unit": "530-32 状態変化と熱量・飽和水蒸気量と湿度",
+          "theme": "状態変化と熱量",
+          "level": 1,
+          "conceptId": "530-32-状態変化と熱量",
+          "type": "choice",
+          "prompt": "水1gの温度を1℃上げるのに必要な熱量は？（熱は外ににげないものとする。）",
+          "hint": "熱量の単位のもとになる量だよ。",
+          "explanation": "水1gを1℃上げる熱量が1カロリーだよ。",
+          "answer": "1カロリー",
+          "options": [
+            "80カロリー",
+            "540カロリー",
+            "0.5カロリー",
+            "1カロリー"
+          ]
+        }
+      }
+    ],
+    "rika-530-32-02": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-32-02",
+          "subject": "理科",
+          "code": "530-32",
+          "unitId": "rika-530-32",
+          "unit": "530-32 状態変化と熱量・飽和水蒸気量と湿度",
+          "theme": "状態変化と熱量",
+          "level": 1,
+          "conceptId": "530-32-状態変化と熱量",
+          "type": "choice",
+          "prompt": "氷1gを0℃でとかすのに必要な熱量は？（熱は外ににげないものとする。）",
+          "hint": "水が水蒸気になるときより少ないよ。",
+          "explanation": "氷1gをとかすには80カロリーが必要だよ。",
+          "answer": "80カロリー",
+          "options": [
+            "80カロリー",
+            "1カロリー",
+            "0.5カロリー",
+            "540カロリー"
+          ]
+        }
+      }
+    ],
+    "rika-530-32-03": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-32-03",
+          "subject": "理科",
+          "code": "530-32",
+          "unitId": "rika-530-32",
+          "unit": "530-32 状態変化と熱量・飽和水蒸気量と湿度",
+          "theme": "状態変化と熱量",
+          "level": 1,
+          "conceptId": "530-32-状態変化と熱量",
+          "type": "choice",
+          "prompt": "100℃の水1gを100℃の水蒸気に変える熱量は？（熱は外ににげないものとする。）",
+          "hint": "氷をとかすときと区別しよう。",
+          "explanation": "水1gを水蒸気にするには540カロリーが必要だよ。",
+          "answer": "540カロリー",
+          "options": [
+            "80カロリー",
+            "1カロリー",
+            "0.5カロリー",
+            "540カロリー"
+          ]
+        }
+      }
+    ],
+    "rika-530-32-04": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-32-04",
+          "subject": "理科",
+          "code": "530-32",
+          "unitId": "rika-530-32",
+          "unit": "530-32 状態変化と熱量・飽和水蒸気量と湿度",
+          "theme": "状態変化と熱量",
+          "level": 1,
+          "conceptId": "530-32-状態変化と熱量",
+          "type": "choice",
+          "prompt": "氷がとけている間、熱を加えても温度が変わらないのはなぜ？（熱は外ににげないものとする。）",
+          "hint": "温度と状態を分けて考えよう。",
+          "explanation": "氷が水に変わる間、熱は状態を変えるためだけに使われるよ。",
+          "answer": "熱が氷をとかすためだけに使われるから",
+          "options": [
+            "熱が氷の温度を上げるから",
+            "熱が水を水蒸気に変えるから",
+            "熱が氷をとかすためだけに使われるから",
+            "熱が水の温度を上げるから"
+          ]
+        }
+      }
+    ],
+    "rika-530-32-05": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-32-05",
+          "subject": "理科",
+          "code": "530-32",
+          "unitId": "rika-530-32",
+          "unit": "530-32 状態変化と熱量・飽和水蒸気量と湿度",
+          "theme": "状態変化と熱量",
+          "level": 1,
+          "conceptId": "530-32-状態変化と熱量",
+          "type": "choice",
+          "prompt": "−40℃の氷100gに毎分1000カロリーの熱を加えたよ。2分後から10分後までの温度は？（熱は外ににげないものとする。）",
+          "hint": "氷がとけている時間だよ。",
+          "explanation": "2分後に0℃になり、とけ終わる10分後まで0℃のままだよ。",
+          "answer": "0℃",
+          "options": [
+            "100℃",
+            "0℃",
+            "−40℃",
+            "140℃"
+          ]
+        }
+      }
+    ],
+    "rika-530-32-06": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-32-06",
+          "subject": "理科",
+          "code": "530-32",
+          "unitId": "rika-530-32",
+          "unit": "530-32 状態変化と熱量・飽和水蒸気量と湿度",
+          "theme": "飽和水蒸気量と湿度",
+          "level": 1,
+          "conceptId": "530-32-飽和水蒸気量と湿度",
+          "type": "choice",
+          "prompt": "空気1㎥にふくむことができる水蒸気の限界の量は？",
+          "hint": "気温が高いほど大きくなるよ。",
+          "explanation": "空気1㎥に入る水蒸気の量には限りがあり、その量を飽和水蒸気量というよ。",
+          "answer": "飽和水蒸気量",
+          "options": [
+            "露点",
+            "熱量",
+            "湿度",
+            "飽和水蒸気量"
+          ]
+        }
+      }
+    ],
+    "rika-530-32-07": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-32-07",
+          "subject": "理科",
+          "code": "530-32",
+          "unitId": "rika-530-32",
+          "unit": "530-32 状態変化と熱量・飽和水蒸気量と湿度",
+          "theme": "飽和水蒸気量と湿度",
+          "level": 1,
+          "conceptId": "530-32-飽和水蒸気量と湿度",
+          "type": "choice",
+          "prompt": "空気を冷やして水滴ができ始める温度を何という？",
+          "hint": "金属のコップを冷やして調べられるよ。",
+          "explanation": "水滴がつき始める温度が露点で、そのときの湿度は100％だよ。",
+          "answer": "露点",
+          "options": [
+            "気温",
+            "露点",
+            "湿度",
+            "飽和水蒸気量"
+          ]
+        }
+      }
+    ],
+    "rika-530-32-08": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-32-08",
+          "subject": "理科",
+          "code": "530-32",
+          "unitId": "rika-530-32",
+          "unit": "530-32 状態変化と熱量・飽和水蒸気量と湿度",
+          "theme": "飽和水蒸気量と湿度",
+          "level": 1,
+          "conceptId": "530-32-飽和水蒸気量と湿度",
+          "type": "choice",
+          "prompt": "露点を調べる実験で金属のコップを使う理由は？",
+          "hint": "コップの中の水をゆっくり冷やすよ。",
+          "explanation": "金属は熱を伝えやすいので、表面に水滴がつき始めたときの水温で露点を調べられるよ。",
+          "answer": "熱を伝えやすいから",
+          "options": [
+            "熱を伝えやすいから",
+            "気温を上げるから",
+            "水蒸気の量を増やすから",
+            "湿度を下げるから"
+          ]
+        }
+      }
+    ],
+    "rika-530-32-09": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-32-09",
+          "subject": "理科",
+          "code": "530-32",
+          "unitId": "rika-530-32",
+          "unit": "530-32 状態変化と熱量・飽和水蒸気量と湿度",
+          "theme": "飽和水蒸気量と湿度",
+          "level": 1,
+          "conceptId": "530-32-飽和水蒸気量と湿度",
+          "type": "choice",
+          "prompt": "乾湿球湿度計で気温を示すのはどれ？",
+          "hint": "水でぬらしていない方だよ。",
+          "explanation": "乾球が気温を示すよ。湿球はガーゼの水が蒸発するときに熱をうばわれるよ。",
+          "answer": "乾球の温度",
+          "options": [
+            "湿球の温度",
+            "乾球と湿球の温度差",
+            "露点",
+            "乾球の温度"
+          ]
+        }
+      }
+    ],
+    "rika-530-32-10": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-32-10",
+          "subject": "理科",
+          "code": "530-32",
+          "unitId": "rika-530-32",
+          "unit": "530-32 状態変化と熱量・飽和水蒸気量と湿度",
+          "theme": "飽和水蒸気量と湿度",
+          "level": 1,
+          "conceptId": "530-32-飽和水蒸気量と湿度",
+          "type": "choice",
+          "prompt": "乾球と湿球の温度差が0℃のとき、湿度は？",
+          "hint": "湿度が低いほど差は大きいよ。",
+          "explanation": "湿度100％のとき、二つの温度は同じだよ。",
+          "answer": "100％",
+          "options": [
+            "100％",
+            "75％",
+            "0％",
+            "75.2％"
+          ]
+        }
+      }
+    ],
+    "rika-530-32-11": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-32-11",
+          "subject": "理科",
+          "code": "530-32",
+          "unitId": "rika-530-32",
+          "unit": "530-32 状態変化と熱量・飽和水蒸気量と湿度",
+          "theme": "状態変化と熱量",
+          "level": 1,
+          "conceptId": "530-32-状態変化と熱量",
+          "type": "number",
+          "prompt": "水100gの温度を10℃上げるよ。必要な熱量は何カロリー？（熱は外ににげないものとする。）",
+          "hint": "重さに上がる温度をかけよう。",
+          "explanation": "100×10＝1000カロリー。",
+          "answer": 1000,
+          "answerUnit": "カロリー"
+        }
+      }
+    ],
+    "rika-530-32-12": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-32-12",
+          "subject": "理科",
+          "code": "530-32",
+          "unitId": "rika-530-32",
+          "unit": "530-32 状態変化と熱量・飽和水蒸気量と湿度",
+          "theme": "状態変化と熱量",
+          "level": 1,
+          "conceptId": "530-32-状態変化と熱量",
+          "type": "number",
+          "prompt": "20℃の水80gを50℃にするよ。必要な熱量は何カロリー？（熱は外ににげないものとする。）",
+          "hint": "温度の差を使おう。",
+          "explanation": "80×(50−20)＝2400カロリー。",
+          "answer": 2400,
+          "answerUnit": "カロリー"
+        }
+      }
+    ],
+    "rika-530-32-13": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-32-13",
+          "subject": "理科",
+          "code": "530-32",
+          "unitId": "rika-530-32",
+          "unit": "530-32 状態変化と熱量・飽和水蒸気量と湿度",
+          "theme": "状態変化と熱量",
+          "level": 1,
+          "conceptId": "530-32-状態変化と熱量",
+          "type": "number",
+          "prompt": "0℃の氷50gを全部0℃の水にするよ。必要な熱量は何カロリー？（熱は外ににげないものとする。）",
+          "hint": "氷1gにつき80カロリーだよ。",
+          "explanation": "50×80＝4000カロリー。",
+          "answer": 4000,
+          "answerUnit": "カロリー"
+        }
+      }
+    ],
+    "rika-530-32-14": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-32-14",
+          "subject": "理科",
+          "code": "530-32",
+          "unitId": "rika-530-32",
+          "unit": "530-32 状態変化と熱量・飽和水蒸気量と湿度",
+          "theme": "状態変化と熱量",
+          "level": 1,
+          "conceptId": "530-32-状態変化と熱量",
+          "type": "number",
+          "prompt": "100℃の水10gを全部100℃の水蒸気にするよ。必要な熱量は何カロリー？（熱は外ににげないものとする。）",
+          "hint": "水1gにつき540カロリーだよ。",
+          "explanation": "10×540＝5400カロリー。",
+          "answer": 5400,
+          "answerUnit": "カロリー"
+        }
+      }
+    ],
+    "rika-530-32-15": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-32-15",
+          "subject": "理科",
+          "code": "530-32",
+          "unitId": "rika-530-32",
+          "unit": "530-32 状態変化と熱量・飽和水蒸気量と湿度",
+          "theme": "状態変化と熱量",
+          "level": 1,
+          "conceptId": "530-32-状態変化と熱量",
+          "type": "number",
+          "prompt": "−40℃の氷100gを0℃の氷にするよ。必要な熱量は何カロリー？（熱は外ににげないものとする。）",
+          "hint": "氷1gを1℃上げるには0.5カロリーだよ。",
+          "explanation": "100×40×0.5＝2000カロリー。",
+          "answer": 2000.0,
+          "answerUnit": "カロリー"
+        }
+      }
+    ],
+    "rika-530-32-16": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-32-16",
+          "subject": "理科",
+          "code": "530-32",
+          "unitId": "rika-530-32",
+          "unit": "530-32 状態変化と熱量・飽和水蒸気量と湿度",
+          "theme": "状態変化と熱量",
+          "level": 1,
+          "conceptId": "530-32-状態変化と熱量",
+          "type": "number",
+          "prompt": "100℃の水蒸気100gを140℃にするよ。必要な熱量は何カロリー？（熱は外ににげないものとする。）",
+          "hint": "水蒸気は水の半分の熱量で温度が上がるよ。",
+          "explanation": "100×(140−100)×0.5＝2000カロリー。",
+          "answer": 2000.0,
+          "answerUnit": "カロリー"
+        }
+      }
+    ],
+    "rika-530-32-17": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-32-17",
+          "subject": "理科",
+          "code": "530-32",
+          "unitId": "rika-530-32",
+          "unit": "530-32 状態変化と熱量・飽和水蒸気量と湿度",
+          "theme": "状態変化と熱量",
+          "level": 2,
+          "conceptId": "530-32-状態変化と熱量",
+          "type": "number",
+          "prompt": "0℃の氷20gを全部20℃の水にするよ。必要な熱量は何カロリー？（熱は外ににげないものとする。）",
+          "hint": "とかす熱と水を温める熱をたそう。",
+          "explanation": "20×80+20×20＝2000カロリー。",
+          "answer": 2000,
+          "answerUnit": "カロリー"
+        }
+      }
+    ],
+    "rika-530-32-18": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-32-18",
+          "subject": "理科",
+          "code": "530-32",
+          "unitId": "rika-530-32",
+          "unit": "530-32 状態変化と熱量・飽和水蒸気量と湿度",
+          "theme": "混ぜる計算",
+          "level": 1,
+          "conceptId": "530-32-混ぜる計算",
+          "type": "number",
+          "prompt": "20℃の水80gと70℃の水20gを混ぜると何℃？（熱は外ににげないものとする。）",
+          "hint": "重さと温度の積をたして、全体の重さで割ろう。",
+          "explanation": "(80×20+20×70)÷100＝30℃。",
+          "answer": 30.0,
+          "answerUnit": "℃"
+        }
+      }
+    ],
+    "rika-530-32-19": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-32-19",
+          "subject": "理科",
+          "code": "530-32",
+          "unitId": "rika-530-32",
+          "unit": "530-32 状態変化と熱量・飽和水蒸気量と湿度",
+          "theme": "混ぜる計算",
+          "level": 1,
+          "conceptId": "530-32-混ぜる計算",
+          "type": "number",
+          "prompt": "10℃の水100gと80℃の水100gを混ぜると何℃？（熱は外ににげないものとする。）",
+          "hint": "重さと温度の積をたして、全体の重さで割ろう。",
+          "explanation": "(100×10+100×80)÷200＝45℃。",
+          "answer": 45.0,
+          "answerUnit": "℃"
+        }
+      }
+    ],
+    "rika-530-32-20": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-32-20",
+          "subject": "理科",
+          "code": "530-32",
+          "unitId": "rika-530-32",
+          "unit": "530-32 状態変化と熱量・飽和水蒸気量と湿度",
+          "theme": "混ぜる計算",
+          "level": 2,
+          "conceptId": "530-32-混ぜる計算",
+          "type": "number",
+          "prompt": "20℃の水200gに水300gを混ぜると50℃になったよ。加えた水はもと何℃？（熱は外ににげないものとする。）",
+          "hint": "冷たい水が得た熱量を使おう。",
+          "explanation": "50+200×(50−20)÷300＝70℃。",
+          "answer": 70.0,
+          "answerUnit": "℃"
+        }
+      }
+    ],
+    "rika-530-32-21": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-32-21",
+          "subject": "理科",
+          "code": "530-32",
+          "unitId": "rika-530-32",
+          "unit": "530-32 状態変化と熱量・飽和水蒸気量と湿度",
+          "theme": "混ぜる計算",
+          "level": 2,
+          "conceptId": "530-32-混ぜる計算",
+          "type": "number",
+          "prompt": "10℃の水100gに80℃の水を何g混ぜると30℃になる？（熱は外ににげないものとする。）",
+          "hint": "冷たい水が得た熱量を、お湯の下がった温度で割ろう。",
+          "explanation": "100×(30−10)÷(80−30)＝40g。",
+          "answer": 40.0,
+          "answerUnit": "g"
+        }
+      }
+    ],
+    "rika-530-32-22": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-32-22",
+          "subject": "理科",
+          "code": "530-32",
+          "unitId": "rika-530-32",
+          "unit": "530-32 状態変化と熱量・飽和水蒸気量と湿度",
+          "theme": "飽和水蒸気量と湿度",
+          "level": 2,
+          "conceptId": "530-32-飽和水蒸気量と湿度",
+          "type": "number",
+          "prompt": "気温25℃、空気1㎥中の水蒸気は17.3g、飽和水蒸気量は1㎥あたり23.0g。湿度は何％？小数第2位を四捨五入し、小数第1位まで答えよう。",
+          "hint": "その気温の飽和水蒸気量で割ろう。",
+          "explanation": "17.3÷23.0×100≒75.2％。",
+          "answer": 75.2,
+          "answerUnit": "％"
+        }
+      }
+    ],
+    "rika-530-32-23": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-32-23",
+          "subject": "理科",
+          "code": "530-32",
+          "unitId": "rika-530-32",
+          "unit": "530-32 状態変化と熱量・飽和水蒸気量と湿度",
+          "theme": "飽和水蒸気量と湿度",
+          "level": 2,
+          "conceptId": "530-32-飽和水蒸気量と湿度",
+          "type": "number",
+          "prompt": "気温30℃、空気1㎥中の水蒸気は23g、飽和水蒸気量は1㎥あたり30.3g。湿度は何％？小数第2位を四捨五入し、小数第1位まで答えよう。",
+          "hint": "その気温の飽和水蒸気量で割ろう。",
+          "explanation": "23÷30.3×100≒75.9％。",
+          "answer": 75.9,
+          "answerUnit": "％"
+        }
+      }
+    ],
+    "rika-530-32-24": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-32-24",
+          "subject": "理科",
+          "code": "530-32",
+          "unitId": "rika-530-32",
+          "unit": "530-32 状態変化と熱量・飽和水蒸気量と湿度",
+          "theme": "飽和水蒸気量と湿度",
+          "level": 1,
+          "conceptId": "530-32-飽和水蒸気量と湿度",
+          "type": "number",
+          "prompt": "気温20℃、空気1㎥中の水蒸気は17.3g、飽和水蒸気量は1㎥あたり17.3g。湿度は何％？小数第2位を四捨五入し、小数第1位まで答えよう。",
+          "hint": "その気温の飽和水蒸気量で割ろう。",
+          "explanation": "17.3÷17.3×100＝100.0％。",
+          "answer": 100.0,
+          "answerUnit": "％"
+        }
+      }
+    ],
+    "rika-530-32-25": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-32-25",
+          "subject": "理科",
+          "code": "530-32",
+          "unitId": "rika-530-32",
+          "unit": "530-32 状態変化と熱量・飽和水蒸気量と湿度",
+          "theme": "飽和水蒸気量と湿度",
+          "level": 1,
+          "conceptId": "530-32-飽和水蒸気量と湿度",
+          "type": "number",
+          "prompt": "25℃で水蒸気17.3gをふくむ空気1㎥を15℃に冷やすよ。15℃の飽和水蒸気量は1㎥あたり12.8g。水滴は何gできる？",
+          "hint": "入りきらない分が水滴になるよ。",
+          "explanation": "17.3−12.8＝4.5g。",
+          "answer": 4.5,
+          "answerUnit": "g"
+        }
+      }
+    ],
+    "rika-530-33-01": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-33-01",
+          "subject": "理科",
+          "code": "530-33",
+          "unitId": "rika-530-33",
+          "unit": "530-33 天気とその変化",
+          "theme": "雲・気圧・前線",
+          "level": 1,
+          "conceptId": "530-33-雲・気圧・前線",
+          "type": "choice",
+          "prompt": "雲になって空に浮かんでいるものは？",
+          "hint": "露点に達したあとの変化だよ。",
+          "explanation": "雲は小さな水や氷の粒の集まりだよ。",
+          "answer": "小さな水や氷の粒",
+          "options": [
+            "小さな水や氷の粒",
+            "乾いた空気だけ",
+            "暖かい空気だけ",
+            "水蒸気だけ"
+          ]
+        }
+      }
+    ],
+    "rika-530-33-02": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-33-02",
+          "subject": "理科",
+          "code": "530-33",
+          "unitId": "rika-530-33",
+          "unit": "530-33 天気とその変化",
+          "theme": "雲・気圧・前線",
+          "level": 1,
+          "conceptId": "530-33-雲・気圧・前線",
+          "type": "choice",
+          "prompt": "入道雲、かみなり雲ともいうのは？",
+          "hint": "短時間に強い雨を降らせるよ。",
+          "explanation": "積乱雲は入道雲、乱層雲はあま雲ともいうよ。",
+          "answer": "積乱雲",
+          "options": [
+            "霜",
+            "積乱雲",
+            "霧",
+            "乱層雲"
+          ]
+        }
+      }
+    ],
+    "rika-530-33-03": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-33-03",
+          "subject": "理科",
+          "code": "530-33",
+          "unitId": "rika-530-33",
+          "unit": "530-33 天気とその変化",
+          "theme": "雲・気圧・前線",
+          "level": 2,
+          "conceptId": "530-33-雲・気圧・前線",
+          "type": "choice",
+          "prompt": "上昇した空気に雲ができるのはなぜ？",
+          "hint": "上空では気圧が低くなるよ。",
+          "explanation": "上昇した空気はふくらんで冷え、飽和水蒸気量が小さくなるよ。露点に達すると水滴ができ始めるよ。",
+          "answer": "空気がふくらんで冷え、露点に達するから",
+          "options": [
+            "空気がふくらんで冷え、露点に達するから",
+            "下降気流で空気が温まるから",
+            "空気が温まり飽和水蒸気量が増えるから",
+            "気圧が上がって空気が温まるから"
+          ]
+        }
+      }
+    ],
+    "rika-530-33-04": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-33-04",
+          "subject": "理科",
+          "code": "530-33",
+          "unitId": "rika-530-33",
+          "unit": "530-33 天気とその変化",
+          "theme": "雲・気圧・前線",
+          "level": 1,
+          "conceptId": "530-33-雲・気圧・前線",
+          "type": "choice",
+          "prompt": "小さな水の粒が地面近くに浮かんでいるものは？",
+          "hint": "葉にはついていないよ。",
+          "explanation": "地面近くに浮かぶと霧、葉などについた水滴は露だよ。",
+          "answer": "霧",
+          "options": [
+            "霧",
+            "雪",
+            "露",
+            "霜"
+          ]
+        }
+      }
+    ],
+    "rika-530-33-05": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-33-05",
+          "subject": "理科",
+          "code": "530-33",
+          "unitId": "rika-530-33",
+          "unit": "530-33 天気とその変化",
+          "theme": "雲・気圧・前線",
+          "level": 1,
+          "conceptId": "530-33-雲・気圧・前線",
+          "type": "choice",
+          "prompt": "0℃以下で水蒸気が直接氷になり、葉についたものは？",
+          "hint": "水滴を通らずに氷になるよ。",
+          "explanation": "水蒸気が直接氷になってつくのが霜だよ。",
+          "answer": "霜",
+          "options": [
+            "雨",
+            "霜",
+            "霧",
+            "露"
+          ]
+        }
+      }
+    ],
+    "rika-530-33-06": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-33-06",
+          "subject": "理科",
+          "code": "530-33",
+          "unitId": "rika-530-33",
+          "unit": "530-33 天気とその変化",
+          "theme": "雲・気圧・前線",
+          "level": 1,
+          "conceptId": "530-33-雲・気圧・前線",
+          "type": "choice",
+          "prompt": "1気圧は何ヘクトパスカル？",
+          "hint": "等圧線の基準の1000より少し大きいよ。",
+          "explanation": "1気圧は1013ヘクトパスカルで、山頂はふもとより気圧が低いよ。",
+          "answer": "1013",
+          "options": [
+            "17",
+            "1013",
+            "4",
+            "1000"
+          ]
+        }
+      }
+    ],
+    "rika-530-33-07": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-33-07",
+          "subject": "理科",
+          "code": "530-33",
+          "unitId": "rika-530-33",
+          "unit": "530-33 天気とその変化",
+          "theme": "雲・気圧・前線",
+          "level": 1,
+          "conceptId": "530-33-雲・気圧・前線",
+          "type": "choice",
+          "prompt": "等圧線を1000ヘクトパスカルを基準に引くとき、何ヘクトパスカルごとに引く？",
+          "hint": "風力の段階の数とはちがうよ。",
+          "explanation": "等圧線は4ヘクトパスカルごとに引くよ。線の間がせまいほど風は強いよ。",
+          "answer": "4",
+          "options": [
+            "16",
+            "4",
+            "10",
+            "12"
+          ]
+        }
+      }
+    ],
+    "rika-530-33-08": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-33-08",
+          "subject": "理科",
+          "code": "530-33",
+          "unitId": "rika-530-33",
+          "unit": "530-33 天気とその変化",
+          "theme": "雲・気圧・前線",
+          "level": 1,
+          "conceptId": "530-33-雲・気圧・前線",
+          "type": "choice",
+          "prompt": "日本付近で高気圧の中心から風はどう動く？",
+          "hint": "高気圧には下降気流があるよ。",
+          "explanation": "高気圧からは時計回りに風が吹き出すよ。",
+          "answer": "時計回りに吹き出す",
+          "options": [
+            "反時計回りに吹き出す",
+            "時計回りに吹き込む",
+            "反時計回りに吹き込む",
+            "時計回りに吹き出す"
+          ]
+        }
+      }
+    ],
+    "rika-530-33-09": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-33-09",
+          "subject": "理科",
+          "code": "530-33",
+          "unitId": "rika-530-33",
+          "unit": "530-33 天気とその変化",
+          "theme": "雲・気圧・前線",
+          "level": 1,
+          "conceptId": "530-33-雲・気圧・前線",
+          "type": "choice",
+          "prompt": "日本付近の低気圧に向かう風の動きは？",
+          "hint": "地表の風は高気圧から低気圧へ向かうよ。",
+          "explanation": "低気圧には反時計回りに風が吹き込み、上昇気流ができるよ。",
+          "answer": "反時計回りに吹き込む",
+          "options": [
+            "反時計回りに吹き込む",
+            "時計回りに吹き出す",
+            "反時計回りに吹き出す",
+            "時計回りに吹き込む"
+          ]
+        }
+      }
+    ],
+    "rika-530-33-10": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-33-10",
+          "subject": "理科",
+          "code": "530-33",
+          "unitId": "rika-530-33",
+          "unit": "530-33 天気とその変化",
+          "theme": "雲・気圧・前線",
+          "level": 1,
+          "conceptId": "530-33-雲・気圧・前線",
+          "type": "choice",
+          "prompt": "寒気が暖気を押し上げ、積乱雲ができる前線は？",
+          "hint": "短時間に強い雨が降るよ。",
+          "explanation": "寒冷前線では積乱雲ができ、短い時間に激しい雨が降るよ。",
+          "answer": "寒冷前線",
+          "options": [
+            "停滞前線",
+            "寒冷前線",
+            "梅雨前線",
+            "温暖前線"
+          ]
+        }
+      }
+    ],
+    "rika-530-33-11": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-33-11",
+          "subject": "理科",
+          "code": "530-33",
+          "unitId": "rika-530-33",
+          "unit": "530-33 天気とその変化",
+          "theme": "雲・気圧・前線",
+          "level": 2,
+          "conceptId": "530-33-雲・気圧・前線",
+          "type": "choice",
+          "prompt": "温暖前線でできる雲と雨のふり方の組み合わせは？",
+          "hint": "暖気が寒気の上にのるよ。",
+          "explanation": "温暖前線では乱層雲ができ、あまり強くない雨が長く続くよ。",
+          "answer": "乱層雲・長く弱い雨",
+          "options": [
+            "積乱雲・短く激しい雨",
+            "乱層雲・長く弱い雨",
+            "積乱雲・長く弱い雨",
+            "乱層雲・短く激しい雨"
+          ]
+        }
+      }
+    ],
+    "rika-530-33-12": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-33-12",
+          "subject": "理科",
+          "code": "530-33",
+          "unitId": "rika-530-33",
+          "unit": "530-33 天気とその変化",
+          "theme": "雲・気圧・前線",
+          "level": 2,
+          "conceptId": "530-33-雲・気圧・前線",
+          "type": "choice",
+          "prompt": "低気圧の西側、東側の順に前線を選ぼう。",
+          "hint": "西側には寒気が暖気を押し上げる前線があるよ。",
+          "explanation": "西に寒冷前線、東に温暖前線がのびるよ。",
+          "answer": "寒冷前線・温暖前線",
+          "options": [
+            "温暖前線・停滞前線",
+            "停滞前線・寒冷前線",
+            "寒冷前線・温暖前線",
+            "温暖前線・寒冷前線"
+          ]
+        }
+      }
+    ],
+    "rika-530-33-13": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-33-13",
+          "subject": "理科",
+          "code": "530-33",
+          "unitId": "rika-530-33",
+          "unit": "530-33 天気とその変化",
+          "theme": "季節と天気",
+          "level": 1,
+          "conceptId": "530-33-季節と天気",
+          "type": "choice",
+          "prompt": "冬に日本にやってくる冷たく乾いた気団は？",
+          "hint": "北西の季節風が吹く季節だよ。",
+          "explanation": "冬のシベリア気団は冷たく乾いているよ。",
+          "answer": "シベリア気団",
+          "options": [
+            "長江気団",
+            "シベリア気団",
+            "オホーツク海気団",
+            "小笠原気団"
+          ]
+        }
+      }
+    ],
+    "rika-530-33-14": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-33-14",
+          "subject": "理科",
+          "code": "530-33",
+          "unitId": "rika-530-33",
+          "unit": "530-33 天気とその変化",
+          "theme": "季節と天気",
+          "level": 1,
+          "conceptId": "530-33-季節と天気",
+          "type": "choice",
+          "prompt": "春と秋に見られる暖かく乾いた気団は？",
+          "hint": "揚子江気団ともいうよ。",
+          "explanation": "長江気団は暖かく乾き、小笠原気団は暖かくしめっているよ。",
+          "answer": "長江気団",
+          "options": [
+            "シベリア気団",
+            "長江気団",
+            "小笠原気団",
+            "オホーツク海気団"
+          ]
+        }
+      }
+    ],
+    "rika-530-33-15": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-33-15",
+          "subject": "理科",
+          "code": "530-33",
+          "unitId": "rika-530-33",
+          "unit": "530-33 天気とその変化",
+          "theme": "季節と天気",
+          "level": 2,
+          "conceptId": "530-33-季節と天気",
+          "type": "choice",
+          "prompt": "梅雨前線をはさんで向かい合う気団は？",
+          "hint": "どちらもしめっているよ。",
+          "explanation": "冷たいオホーツク海気団と暖かい小笠原気団の間に停滞前線ができるよ。",
+          "answer": "オホーツク海気団と小笠原気団",
+          "options": [
+            "シベリア気団とオホーツク海気団",
+            "オホーツク海気団と小笠原気団",
+            "長江気団と小笠原気団",
+            "シベリア気団と長江気団"
+          ]
+        }
+      }
+    ],
+    "rika-530-33-16": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-33-16",
+          "subject": "理科",
+          "code": "530-33",
+          "unitId": "rika-530-33",
+          "unit": "530-33 天気とその変化",
+          "theme": "季節と天気",
+          "level": 1,
+          "conceptId": "530-33-季節と天気",
+          "type": "choice",
+          "prompt": "冬の気圧配置と季節風の組み合わせは？",
+          "hint": "日本海側では雪が降るよ。",
+          "explanation": "冬は西高東低で北西の風が吹き、太平洋側は晴れて乾くよ。",
+          "answer": "西高東低・北西",
+          "options": [
+            "西高東低・南東",
+            "西高東低・北西",
+            "南高北低・北西",
+            "南高北低・南東"
+          ]
+        }
+      }
+    ],
+    "rika-530-33-17": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-33-17",
+          "subject": "理科",
+          "code": "530-33",
+          "unitId": "rika-530-33",
+          "unit": "530-33 天気とその変化",
+          "theme": "季節と天気",
+          "level": 1,
+          "conceptId": "530-33-季節と天気",
+          "type": "choice",
+          "prompt": "夏の日本で南高北低のとき、季節風はどの方角から吹く？",
+          "hint": "冬の北西と反対だよ。",
+          "explanation": "夏は南東の風が吹き、蒸し暑い晴天になるよ。",
+          "answer": "南東",
+          "options": [
+            "南東",
+            "東",
+            "西",
+            "北西"
+          ]
+        }
+      }
+    ],
+    "rika-530-33-18": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-33-18",
+          "subject": "理科",
+          "code": "530-33",
+          "unitId": "rika-530-33",
+          "unit": "530-33 天気とその変化",
+          "theme": "季節と天気",
+          "level": 1,
+          "conceptId": "530-33-季節と天気",
+          "type": "choice",
+          "prompt": "春や秋に天気が西から東へ変わるのは、どの風の影響？",
+          "hint": "移動性高気圧と低気圧が交互に通るよ。",
+          "explanation": "偏西風の影響で天気は西から東へ移るよ。",
+          "answer": "偏西風",
+          "options": [
+            "南東の季節風",
+            "北西の季節風",
+            "北風",
+            "偏西風"
+          ]
+        }
+      }
+    ],
+    "rika-530-33-19": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-33-19",
+          "subject": "理科",
+          "code": "530-33",
+          "unitId": "rika-530-33",
+          "unit": "530-33 天気とその変化",
+          "theme": "季節と天気",
+          "level": 1,
+          "conceptId": "530-33-季節と天気",
+          "type": "choice",
+          "prompt": "熱帯低気圧を台風と呼ぶのは、中心付近の最大風速が毎秒約何メートル以上のとき？",
+          "hint": "台風の厚さ約15キロメートルと区別しよう。",
+          "explanation": "中心付近の最大風速が毎秒約17メートル以上になると台風だよ。",
+          "answer": "17",
+          "options": [
+            "12",
+            "10",
+            "15",
+            "17"
+          ]
+        }
+      }
+    ],
+    "rika-530-33-20": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-33-20",
+          "subject": "理科",
+          "code": "530-33",
+          "unitId": "rika-530-33",
+          "unit": "530-33 天気とその変化",
+          "theme": "季節と天気",
+          "level": 2,
+          "conceptId": "530-33-季節と天気",
+          "type": "choice",
+          "prompt": "8〜9月ごろ、台風は何に沿って北上し、何の影響で東へ曲がる？",
+          "hint": "夏に発達する、暖かくしめった気団だよ。",
+          "explanation": "小笠原気団のへりに沿って北上し、偏西風で東へ向きを変えるよ。",
+          "answer": "小笠原気団のへり・偏西風",
+          "options": [
+            "シベリア気団のへり・偏西風",
+            "長江気団のへり・南東の季節風",
+            "小笠原気団のへり・北西の季節風",
+            "小笠原気団のへり・偏西風"
+          ]
+        }
+      }
+    ],
+    "rika-530-33-21": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-33-21",
+          "subject": "理科",
+          "code": "530-33",
+          "unitId": "rika-530-33",
+          "unit": "530-33 天気とその変化",
+          "theme": "天気の観測",
+          "level": 1,
+          "conceptId": "530-33-天気の観測",
+          "type": "choice",
+          "prompt": "天気記号で「○の中に縦線」は何を表す？",
+          "hint": "○だけなら快晴だよ。",
+          "explanation": "○に縦線が晴れ、○に×が雪だよ。",
+          "answer": "晴れ",
+          "options": [
+            "くもり",
+            "雪",
+            "快晴",
+            "晴れ"
+          ]
+        }
+      }
+    ],
+    "rika-530-33-22": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-33-22",
+          "subject": "理科",
+          "code": "530-33",
+          "unitId": "rika-530-33",
+          "unit": "530-33 天気とその変化",
+          "theme": "天気の観測",
+          "level": 1,
+          "conceptId": "530-33-天気の観測",
+          "type": "choice",
+          "prompt": "天気記号の◎は何を表す？",
+          "hint": "雨は黒くぬった丸だよ。",
+          "explanation": "◎はくもり、●は雨、○は快晴だよ。",
+          "answer": "くもり",
+          "options": [
+            "雨",
+            "晴れ",
+            "快晴",
+            "くもり"
+          ]
+        }
+      }
+    ],
+    "rika-530-33-23": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-33-23",
+          "subject": "理科",
+          "code": "530-33",
+          "unitId": "rika-530-33",
+          "unit": "530-33 天気とその変化",
+          "theme": "天気の観測",
+          "level": 1,
+          "conceptId": "530-33-天気の観測",
+          "type": "choice",
+          "prompt": "雨も雪も降っていないとき、雲量8の天気は？",
+          "hint": "くもりは雲量9からだよ。",
+          "explanation": "雲量0〜1は快晴、2〜8は晴れ、9〜10はくもりだよ。",
+          "answer": "晴れ",
+          "options": [
+            "快晴",
+            "くもり",
+            "雨",
+            "晴れ"
+          ]
+        }
+      }
+    ],
+    "rika-530-33-24": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-33-24",
+          "subject": "理科",
+          "code": "530-33",
+          "unitId": "rika-530-33",
+          "unit": "530-33 天気とその変化",
+          "theme": "天気の観測",
+          "level": 1,
+          "conceptId": "530-33-天気の観測",
+          "type": "choice",
+          "prompt": "北から吹いてくる風の風向は？",
+          "hint": "風が来る方角を答えるよ。",
+          "explanation": "風向は風が吹いてくる方角で、北風は北から吹くよ。",
+          "answer": "北",
+          "options": [
+            "東",
+            "西",
+            "南",
+            "北"
+          ]
+        }
+      }
+    ],
+    "rika-530-33-25": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-33-25",
+          "subject": "理科",
+          "code": "530-33",
+          "unitId": "rika-530-33",
+          "unit": "530-33 天気とその変化",
+          "theme": "天気の観測",
+          "level": 1,
+          "conceptId": "530-33-天気の観測",
+          "type": "choice",
+          "prompt": "風速は何分間の平均で表す？",
+          "hint": "瞬間風速とはちがうよ。",
+          "explanation": "風速は10分間の平均で表すよ。",
+          "answer": "10分",
+          "options": [
+            "10分",
+            "16分",
+            "13分",
+            "12分"
+          ]
+        }
+      }
+    ],
+    "rika-530-33-26": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-33-26",
+          "subject": "理科",
+          "code": "530-33",
+          "unitId": "rika-530-33",
+          "unit": "530-33 天気とその変化",
+          "theme": "天気の観測",
+          "level": 1,
+          "conceptId": "530-33-天気の観測",
+          "type": "choice",
+          "prompt": "風力は0から12までの何段階？",
+          "hint": "0も一つに数えるよ。",
+          "explanation": "風力は13段階で、0なら風向と風力の記号はつけないよ。",
+          "answer": "13段階",
+          "options": [
+            "12段階",
+            "10段階",
+            "13段階",
+            "16段階"
+          ]
+        }
+      }
+    ],
+    "rika-530-33-27": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-33-27",
+          "subject": "理科",
+          "code": "530-33",
+          "unitId": "rika-530-33",
+          "unit": "530-33 天気とその変化",
+          "theme": "天気の観測",
+          "level": 1,
+          "conceptId": "530-33-天気の観測",
+          "type": "choice",
+          "prompt": "転倒ます型雨量計のますは、雨量が何ミリメートルになると傾く？",
+          "hint": "1ミリメートルの半分だよ。",
+          "explanation": "雨量はたまった雨水の深さで、ますは0.5ミリメートルで傾くよ。",
+          "answer": "0.5",
+          "options": [
+            "4",
+            "10",
+            "12",
+            "0.5"
+          ]
+        }
+      }
+    ],
+    "rika-530-33-28": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-33-28",
+          "subject": "理科",
+          "code": "530-33",
+          "unitId": "rika-530-33",
+          "unit": "530-33 天気とその変化",
+          "theme": "天気の観測",
+          "level": 1,
+          "conceptId": "530-33-天気の観測",
+          "type": "choice",
+          "prompt": "全国約1300か所の自動気象観測所を何と呼ぶ？",
+          "hint": "地上で観測するよ。",
+          "explanation": "アメダスは観測所で、ひまわりは赤道の上空にある気象衛星だよ。",
+          "answer": "アメダス",
+          "options": [
+            "アメダス",
+            "風見鶏",
+            "吹き流し",
+            "ひまわり"
+          ]
+        }
+      }
+    ],
+    "rika-530-33-29": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-33-29",
+          "subject": "理科",
+          "code": "530-33",
+          "unitId": "rika-530-33",
+          "unit": "530-33 天気とその変化",
+          "theme": "天気の観測",
+          "level": 1,
+          "conceptId": "530-33-天気の観測",
+          "type": "choice",
+          "prompt": "最低気温が25℃以上になる夜を何という？",
+          "hint": "最高気温ではなく最低気温を見るよ。",
+          "explanation": "熱帯夜は最低気温が25℃以上、夏日は最高気温が25℃以上だよ。",
+          "answer": "熱帯夜",
+          "options": [
+            "真夏日",
+            "猛暑日",
+            "熱帯夜",
+            "夏日"
+          ]
+        }
+      }
+    ],
+    "rika-530-33-30": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "530-31〜33 基礎問題",
+        "question": {
+          "id": "rika-530-33-30",
+          "subject": "理科",
+          "code": "530-33",
+          "unitId": "rika-530-33",
+          "unit": "530-33 天気とその変化",
+          "theme": "天気の観測",
+          "level": 2,
+          "conceptId": "530-33-天気の観測",
+          "type": "choice",
+          "prompt": "最低気温が0℃未満の日、最高気温が0℃未満の日の順に選ぼう。",
+          "hint": "一日でいちばん暖かくても0℃未満なら真冬日だよ。",
+          "explanation": "冬日は最低気温、真冬日は最高気温が0℃未満の日だよ。",
+          "answer": "冬日・真冬日",
+          "options": [
+            "真冬日・熱帯夜",
+            "真冬日・冬日",
+            "冬日・夏日",
+            "冬日・真冬日"
+          ]
+        }
+      }
     ]
   },
   "mock-focus-review.html": {

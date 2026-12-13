@@ -100,7 +100,9 @@ try:
    const assert=(x,m)=>{if(!x)throw Error(m);};
    assert(QUESTIONS.filter(q=>q.id.startsWith('ys2-')).length===47,'47 originals preserved');
    assert(QUESTIONS.filter(q=>q.id.startsWith('microscope-')).length===20,'20 microscope questions preserved');
-   const prior=QUESTIONS.filter(q=>q.unitId!=='rika-lever');
+   const nonLever=QUESTIONS.filter(q=>q.unitId!=='rika-lever');
+   const prior=nonLever.filter(q=>!['rika-530-31','rika-530-32','rika-530-33'].includes(q.unitId));
+   assert(nonLever.length-prior.length===85,'85 new science questions');
    assert(prior.filter(q=>q.id.startsWith('medaka-')).length===17&&prior.length===84,'17 medaka questions preserved');
    window.mk=(q,at,correct=false,hintUsed=false)=>{
     const response=correct?q.answer:q.type==='number'?q.answer+1:q.options.find(o=>o!==q.answer);
@@ -108,11 +110,11 @@ try:
      unit:q.unit,type:q.type,question:q.prompt,response,inputRaw:String(response),expected:q.answer,
      correct,answeredAt:at,timezoneOffset:0,localDay:at.slice(0,10),hintUsed:q.type==='recall'?(!correct||hintUsed):hintUsed,mode:'normal',explanation:q.explanation,...(q.type==='recall'?{recallOutcome:correct?(hintUsed?'assisted':'unaided'):'incorrect',firstResponse:correct&&!hintUsed?q.answer:q.options.find(o=>o!==q.answer)}:{})});
    };
-   for(const q of prior){
+   for(const q of nonLever){
     const a=mk(q,'2026-09-01T14:59:00.000Z'),b=mk(q,'2026-09-01T15:00:00.000Z');
     state.events=[a,b];const snapshot=JSON.stringify(state);
     assert(weaknesses().length===0,'30-day extraction expires');
-    assert(retention()[0].status==='weak'&&scienceWeak().length===1,'all 47 old weaknesses retained');
+    assert(retention()[0].status==='weak'&&scienceWeak().length===1,'weakness retained for '+q.id);
     assert(JSON.stringify(state)===snapshot,'adapter mutates history');
     assert(typeof data.events[0].response===(q.type==='number'?'number':'string'),'typed response');
     const c=mk(q,'2026-09-02T14:59:00.000Z',true);

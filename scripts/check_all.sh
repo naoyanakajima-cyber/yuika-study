@@ -37,6 +37,7 @@ run tests/spaced_daily.py python tests/spaced_daily.py
 run tests/history_compat.py python tests/history_compat.py
 run tests/edo.py python tests/edo.py
 run tests/edo_basics.mjs node tests/edo_basics.mjs
+run tests/unit_basics.py python tests/unit_basics.py
 run tests/medaka.py python tests/medaka.py
 run tests/lever.py python tests/lever.py
 run tests/math_passage.py python tests/math_passage.py
