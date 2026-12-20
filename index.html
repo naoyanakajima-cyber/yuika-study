@@ -1656,6 +1656,7 @@ function HomeScreen({ onSelectUnit, onSettings, onHistory }) {
  return <Wrapper>
   <header className="home-top"><h1>ゆいかの学習帳</h1><div className="home-actions"><button onClick={onHistory}><LineIcon name="chart"/>きろく</button><button onClick={onSettings}><LineIcon name="settings"/>設定</button></div></header>
   <section className="daily-panel"><div><h2>今日の5問</h2><p>{breakdown}</p><p>前回の単元から（問数は単元の設定）</p></div><button aria-label="今日の5問をはじめる" onClick={startHomeDaily}>はじめる <LineIcon name="arrow"/></button></section>
+  {['すべて','理科'].includes(subject) && <section className="monthly-panel" style={{background:"#E4F5F2",color:"var(--science-text)",padding:18,borderRadius:20,display:"flex",alignItems:"center",justifyContent:"space-between",flexWrap:"wrap",gap:10,marginBottom:22}}><div><h2 style={{margin:0,fontSize:20}}>理科 マンスリー対策</h2><p style={{margin:0}}>単元練習・応用15問・15分模試</p></div><button style={{background:"var(--science-text)",color:"white",padding:"12px 22px"}} onClick={()=>window.YuikaMonthly.open()}>開く <LineIcon name="arrow"/></button></section>}
   <nav className="subject-chips" aria-label="教科の切り替え">{['すべて','社会','理科','算数','国語'].map(subj=><button key={subj} style={subjectStyle(subj)} aria-pressed={subject===subj} onClick={()=>setSubject(subj)}>{subj}</button>)}</nav>
   <div className="unit-grid">{UNITS.filter(u=>subject==='すべて'||u.subject===subject).map(u=>{const subj=u.subject;return <button className="unit-card" key={u.id} style={subjectStyle(subj)} onClick={()=>u.externalPage?window.YuikaParent.navigate(u.externalPage):onSelectUnit(u)}><span className="unit-subject">{subj}</span><span className="unit-name">{u.name}</span><span className="unit-progress">{progress(u)}</span></button>;})}</div>
  </Wrapper>;
@@ -1948,5 +1949,6 @@ function App() {
     const root = ReactDOM.createRoot(document.getElementById("root"));
     root.render(React.createElement(App));
   </script>
+  <script src="monthly.js"></script>
 </body>
 </html>
