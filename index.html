@@ -107,7 +107,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 
 </script>
 <!-- YUIKA_PARENT_END -->
-<script src="assets/design.js"></script><script src="assets/progress.js"></script>
+<script src="assets/recall.js"></script><script src="assets/design.js"></script><script src="assets/progress.js"></script>
 </head>
 <body>
 <!-- YUIKA_REPORTS_BEGIN -->
@@ -1099,6 +1099,7 @@ function OrderQ({ q, onAnswer }) {
 }
 
 function FillQ({ q, onAnswer }) {
+  const [blanks]=useState(()=>q.blanks.map(b=>({...b,options:shuffle(b.options)})));
   const [ans, setAns] = useState({});
   const [done, setDone] = useState(false);
   useEffect(() => { setAns({}); setDone(false); }, [q.id]);
@@ -1116,7 +1117,7 @@ function FillQ({ q, onAnswer }) {
           fontWeight:700,minWidth:70,textAlign:"center"}}>{ans[q.blanks[i].id]||q.blanks[i].id}</span>
       )}</span>))}
     </div>
-    {q.blanks.map(b=>(<div key={b.id} style={{marginBottom:14}}>
+    {blanks.map(b=>(<div key={b.id} style={{marginBottom:14}}>
       <div style={{fontSize:13,fontWeight:700,marginBottom:6,color:T.textDim,fontFamily:"'Noto Sans JP',sans-serif"}}>{b.id} を選ぼう：</div>
       <div style={{display:"flex",gap:8,flexWrap:"wrap"}}>{b.options.map(o=>(
         <button key={o} onClick={()=>sel(b.id,o)} disabled={done} style={{
@@ -1158,22 +1159,24 @@ function MatchQ({ q, onAnswer }) {
 }
 
 function McQ({ q, onAnswer }) {
+  const [order]=useState(()=>shuffle(q.options.map((_,i)=>i)));
   const [sel, setSel] = useState(null);
   const [done, setDone] = useState(false);
   useEffect(() => { setSel(null); setDone(false); }, [q.id]);
   const check = () => { setDone(true); onAnswer(q.options[sel].correct?"correct":"wrong"); };
   const dunno = () => { setSel(q.options.findIndex(o=>o.correct)); setDone(true); onAnswer("dunno"); };
   return (<div>
-    {q.options.map((o,i)=>(<div key={i} onClick={()=>{if(!done)setSel(i);}} style={{
+    {order.map(i=>(<div key={i} onClick={()=>{if(!done)setSel(i);}} style={{
       padding:"14px 16px",margin:"8px 0",borderRadius:12,fontSize:15,fontFamily:"'Noto Sans JP',sans-serif",color:T.text,cursor:done?"default":"pointer",
-      border:`2px solid ${sel===i?(done?o.correct?T.correct:T.wrong:T.dunno):done&&o.correct?T.correct:T.textMuted}`,
-      background:sel===i?(done?o.correct?`${T.correct}22`:`${T.wrong}22`:`${T.dunno}22`):done&&o.correct?`${T.correct}22`:"transparent"
-    }}>{o.text}</div>))}
+      border:`2px solid ${sel===i?(done?q.options[i].correct?T.correct:T.wrong:T.dunno):done&&q.options[i].correct?T.correct:T.textMuted}`,
+      background:sel===i?(done?q.options[i].correct?`${T.correct}22`:`${T.wrong}22`:`${T.dunno}22`):done&&q.options[i].correct?`${T.correct}22`:"transparent"
+    }}>{q.options[i].text}</div>))}
     {!done && <><button onClick={check} disabled={sel===null} style={{...btnPrimary,opacity:sel===null?0.5:1}}>答え合わせ</button><button onClick={dunno} style={btnDunno}> わからない（正解を見る）</button></>}
   </div>);
 }
 
 function MsQ({ q, onAnswer }) {
+  const [order]=useState(()=>shuffle(q.options.map((_,i)=>i)));
   const [sel, setSel] = useState(new Set());
   const [done, setDone] = useState(false);
   useEffect(() => { setSel(new Set()); setDone(false); }, [q.id]);
@@ -1182,15 +1185,15 @@ function MsQ({ q, onAnswer }) {
   const dunno = () => { const c=new Set(); q.options.forEach((o,i)=>{if(o.correct)c.add(i);}); setSel(c); setDone(true); onAnswer("dunno"); };
   return (<div>
     <p style={{fontSize:13,color:T.textDim,marginBottom:8,fontFamily:"'Noto Sans JP',sans-serif"}}>※ あてはまるものをすべてタップ</p>
-    {q.options.map((o,i)=>(<div key={i} onClick={()=>tog(i)} style={{
+    {order.map(i=>(<div key={i} onClick={()=>tog(i)} style={{
       padding:"14px 16px",margin:"8px 0",borderRadius:12,fontSize:15,fontFamily:"'Noto Sans JP',sans-serif",color:T.text,
       cursor:done?"default":"pointer",display:"flex",alignItems:"center",gap:10,
-      border:`2px solid ${done?o.correct?T.correct:sel.has(i)?T.wrong:T.textMuted:sel.has(i)?T.dunno:T.textMuted}`,
-      background:done?o.correct?`${T.correct}22`:sel.has(i)?`${T.wrong}22`:"transparent":sel.has(i)?`${T.dunno}22`:"transparent"
+      border:`2px solid ${done?q.options[i].correct?T.correct:sel.has(i)?T.wrong:T.textMuted:sel.has(i)?T.dunno:T.textMuted}`,
+      background:done?q.options[i].correct?`${T.correct}22`:sel.has(i)?`${T.wrong}22`:"transparent":sel.has(i)?`${T.dunno}22`:"transparent"
     }}>
       <span style={{width:22,height:22,borderRadius:6,border:`2px solid ${sel.has(i)?T.dunno:T.textMuted}`,background:sel.has(i)?T.dunno:"transparent",
         display:"flex",alignItems:"center",justifyContent:"center",color:T.bg,fontSize:14,fontWeight:700,flexShrink:0}}>{sel.has(i)?<LineIcon name="check"/>:""}</span>
-      {o.text}
+      {q.options[i].text}
     </div>))}
     {!done && <><button onClick={check} style={btnPrimary}>答え合わせ</button><button onClick={dunno} style={btnDunno}> わからない（正解を見る）</button></>}
   </div>);
@@ -1199,6 +1202,11 @@ function MsQ({ q, onAnswer }) {
 // ============================================================
 //  QUIZ SCREEN
 // ============================================================
+function ThinkFirst({children}){
+  const [shown,setShown]=useState(false);
+  return shown?children:<div><p>まず選択肢を見ずに、答えを思い浮かべよう。</p>
+    <button style={btnPrimary} onClick={()=>setShown(true)}>選択肢をみる</button></div>;
+}
 function QuizScreen({ unit, onBack, email, onSessionSaved }) {
   const [idx, setIdx] = useState(0);
   const [results, setResults] = useState([]);
@@ -1227,6 +1235,7 @@ function QuizScreen({ unit, onBack, email, onSessionSaved }) {
   };
 
   const handleAnswer = (result) => {
+    window.YuikaRecall.record(unit.subject,'quiz/'+unit.id+'/'+q.id,result==='correct');
     const sec = Math.round((Date.now()-qStart)/1000);
     setResults(p=>[...p,{id:q.id,result,sec}]);
     if (result==="correct") {
@@ -1344,12 +1353,14 @@ function QuizScreen({ unit, onBack, email, onSessionSaved }) {
             <tbody>{q.table.rows.map((row,i)=><tr key={i}>{row.map((cell,j)=>j===0?<th key={j} scope="row" style={{border:`1px solid ${T.textMuted}`,padding:"8px 10px"}}>{cell}</th>:<td key={j} style={{border:`1px solid ${T.textMuted}`,padding:"8px 10px"}}>{cell}</td>)}</tr>)}</tbody>
           </table>
         </div>}
+        <ThinkFirst key={idx+":"+q.id}>
         <div style={{fontSize:13,color:T.dunno,background:`${T.dunno}11`,borderRadius:8,padding:"8px 12px",marginBottom:16,border:`1px solid ${T.dunno}33`}}> {q.hint}</div>
         {q.type==="order"&&<OrderQ q={q} onAnswer={handleAnswer}/>}
         {q.type==="fill_blanks"&&<FillQ q={q} onAnswer={handleAnswer}/>}
         {q.type==="matching"&&<MatchQ q={q} onAnswer={handleAnswer}/>}
         {q.type==="multi_choice"&&<McQ q={q} onAnswer={handleAnswer}/>}
         {q.type==="multi_select"&&<MsQ q={q} onAnswer={handleAnswer}/>}
+        </ThinkFirst>
         {showExp&&(<div style={{marginTop:20,background:lastR==="correct"?`${T.correct}11`:lastR==="dunno"?`${T.dunno}11`:`${T.wrong}11`,borderRadius:14,padding:18,border:`1px solid ${lastR==="correct"?`${T.correct}33`:lastR==="dunno"?`${T.dunno}33`:`${T.wrong}33`}`}}>
           <div style={{fontSize:16,fontWeight:700,marginBottom:8,color:lastR==="correct"?T.correct:lastR==="dunno"?T.dunno:T.wrong,fontFamily:"'Zen Maru Gothic',sans-serif"}}>
             {lastR==="correct"?" 正解！":lastR==="dunno"?" わからなかった → 覚えよう！":" おしい！"}
@@ -1404,6 +1415,7 @@ function FlashScreen({ unit, onBack, email, onSessionSaved }) {
 
   const handleRes = (knew) => {
     const card = cards[ci];
+    window.YuikaRecall.record(unit.subject,"card/"+unit.id+"/"+card.q,knew);
     const sec = Math.round((Date.now()-cardStart)/1000);
     if (retry===0) {
       firstRoundLog.current.push(flashAnswer(card, knew));
@@ -1658,6 +1670,12 @@ function HomeScreen({ onSelectUnit, onSettings, onHistory }) {
   <section className="daily-panel"><div><h2>今日の5問</h2><p>{breakdown}</p><p>前回の単元から（問数は単元の設定）</p></div><button aria-label="今日の5問をはじめる" onClick={startHomeDaily}>はじめる <LineIcon name="arrow"/></button></section>
   {['すべて','理科'].includes(subject) && <section className="monthly-panel" style={{background:"#E4F5F2",color:"var(--science-text)",padding:18,borderRadius:20,display:"flex",alignItems:"center",justifyContent:"space-between",flexWrap:"wrap",gap:10,marginBottom:22}}><div><h2 style={{margin:0,fontSize:20}}>理科 マンスリー対策</h2><p style={{margin:0}}>単元練習・応用15問・15分模試</p></div><button style={{background:"var(--science-text)",color:"white",padding:"12px 22px"}} onClick={()=>window.YuikaMonthly.open()}>開く <LineIcon name="arrow"/></button></section>}
   <nav className="subject-chips" aria-label="教科の切り替え">{['すべて','社会','理科','算数','国語'].map(subj=><button key={subj} style={subjectStyle(subj)} aria-pressed={subject===subj} onClick={()=>setSubject(subj)}>{subj}</button>)}</nav>
+  <section style={{background:'#edf5f4',color:'#164846',padding:16,borderRadius:18,margin:'12px 0'}}>
+    <strong>自分の言葉で説明しよう</strong>
+    <p>言いかえ問題・まちがいの理由を一文で</p>
+    <button style={btnPrimary} onClick={()=>window.YuikaRecall.open(subject)}>記述に挑戦する</button>
+    <button style={{...btnPrimary,marginTop:8,background:'#20514f'}} onClick={()=>window.YuikaRecall.open('stats')}>翌日チェックを見る</button>
+  </section>
   <div className="unit-grid">{UNITS.filter(u=>subject==='すべて'||u.subject===subject).map(u=>{const subj=u.subject;return <button className="unit-card" key={u.id} style={subjectStyle(subj)} onClick={()=>u.externalPage?window.YuikaParent.navigate(u.externalPage):onSelectUnit(u)}><span className="unit-subject">{subj}</span><span className="unit-name">{u.name}</span><span className="unit-progress">{progress(u)}</span></button>;})}</div>
  </Wrapper>;
 }
@@ -1821,6 +1839,7 @@ function HistoryScreen({ onBack }) {
       <div style={{textAlign:"center",marginBottom:24}}>
         <div style={{fontSize:11,color:T.textMuted,letterSpacing:3,marginBottom:4}}>学 習 き ろ く</div>
         <div style={{fontSize:20,fontWeight:900,color:T.text,fontFamily:"'Zen Maru Gothic',sans-serif"}}>ゆいかの成績</div>
+        <button style={btnPrimary} onClick={()=>window.YuikaRecall.open('stats')}>翌日チェックを見る</button>
       </div>
 
       {/* Summary cards */}

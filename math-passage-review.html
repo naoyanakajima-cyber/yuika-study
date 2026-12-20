@@ -99,7 +99,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 
 </script>
 <!-- YUIKA_PARENT_END -->
-<script src="assets/design.js"></script>
+<script src="assets/recall.js"></script><script src="assets/design.js"></script>
 <style>
 :root[data-subject="math"] { --subject: var(--math); --subject-text: var(--math); --pale: #EAF0FC; }
 #main { max-width: 760px; margin: auto; padding: 16px; }
@@ -779,6 +779,7 @@ function quiz() {
 
   const input = document.getElementById('numeric');
   const check = document.getElementById('check');
+  window.YuikaRecall.gate(main);
   const choices = main.querySelectorAll('[data-choice]');
   choices.forEach(control => {
     control.onclick = () => {
@@ -806,6 +807,7 @@ function quiz() {
     }
     document.getElementById('error').textContent = '';
     const correct = value === q.answer;
+    window.YuikaRecall.record('算数','passage/'+q.id,correct);
     const tag = unknown ? 'わからない' : correct ? '' : numeric ? q.wrongValues[value] ?? '計算・立式を見直す' : q.optionTags[value];
     const unit = q.answerUnit || '';
     const decimalHint = !unknown && numeric && unit === 'm' && !Number.isInteger(value)
