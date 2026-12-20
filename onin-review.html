@@ -98,7 +98,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 
 </script>
 <!-- YUIKA_PARENT_END -->
-<script src="assets/design.js"></script>
+<script src="assets/recall.js"></script><script src="assets/design.js"></script>
 </head><body>
 <!-- YUIKA_REPORTS_BEGIN -->
 <script>
@@ -881,6 +881,7 @@ function quiz(){
  main.innerHTML=`<div class="quiz"><div class="row between"><button id="end" class="small">← いったんおしまい</button><span>${s.index+1} / ${s.qs.length}問</span></div><div class="progress"><span style="width:${s.index/s.qs.length*100}%"></span></div><section class="card"><span class="tag">${q.unit}</span><span class="tag">難度${q.level}</span>${v!=='normal'?`<span class="tag">${VARIANTS[v]}の確認</span>`:''}${q.source!=='教材準拠'?`<span class="tag">${q.source}</span>`:''}<h1 class="question">${esc(promptOf(q,v))}</h1>${q.type==='text'?`<label class="field">${v==='yomi'?'ひらがなで入力':v==='kanji'?'正式な表記で入力（漢字の用語は漢字で）':'答えを入力（読みもOK・名前は最後まで）'}<input id="response" type="text" autocomplete="off" maxlength="200" placeholder="ここに答えを入力"></label>`:`<div class="stack">${s.options.map((o,i)=>`<button class="option" data-choice="${i}" aria-pressed="false"><span>${String.fromCharCode(65+i)}</span>${esc(o)}</button>`).join('')}</div>`}
 <div id="error" class="error" role="alert"></div><div class="actions"><button id="check" class="primary">答え合わせ</button><button type="button" id="unknown">わからない</button><button id="hint">ヒントを見る</button></div><div id="hintbox" hidden class="note"></div><div id="feedback" aria-live="polite"></div></section></div>`;
  document.getElementById('end').onclick=()=>go('home');
+ window.YuikaRecall.gate(main,false);
  main.querySelectorAll('[data-choice]').forEach(b=>b.onclick=()=>{if(s.answered)return;s.selected=s.options[Number(b.dataset.choice)];main.querySelectorAll('[data-choice]').forEach(x=>x.setAttribute('aria-pressed',x===b));});
  document.getElementById('hint').onclick=()=>{s.hint=true;const el=document.getElementById('hintbox');el.hidden=false;el.textContent=v==='yomi'?`意味：${q.prompt}`:q.hint;document.getElementById('hint').disabled=true;};
  document.getElementById('check').onclick=()=>submit();
@@ -893,6 +894,7 @@ function submit(unknown=false){
  if(q.type==='text'?!response.trim():response===null){document.getElementById('error').textContent='答えを入力・選択してから確認しよう。';return;}
  s.answered=true;document.getElementById('error').textContent='';const now=new Date();
  const e=validateEvent({questionVersion:currentQuestionVersion(q),id:uuid(),sessionId:s.id,questionId:q.id,unitId:UNIT_ID,version:VERSION,unit:q.unit,course:q.course,question:promptOf(q,v),response,expected:expectedOf(q,v),explanation:q.explanation,correct:grade(q,response,v),variant:v,mode:s.mode,hint:s.hint,at:now.toISOString(),offset:now.getTimezoneOffset(),day:day(now.toISOString(),now.getTimezoneOffset())});
+ window.YuikaRecall.record('社会','onin-review.html/'+q.id+(e.variant?'/'+e.variant:''),e.type==='recall'?e.recallOutcome==='unaided':e.correct);
  data.events.push(e);s.results.push(e);const saved=save();main.querySelectorAll('[data-choice],#response,#hint,#unknown,#check').forEach(el=>el.disabled=true);
  const kanaOnly=v==='kanji'&&!e.correct&&grade(q,response,'normal');
  document.getElementById('feedback').innerHTML=`<div class="answerbox ${e.correct?'':'again'}"><h2>${e.correct?'できたね！':(kanaOnly?'読みは合っているよ。漢字も確認しよう':'ここをいっしょに見てみよう')}</h2><p>あなたの答え：<b>${esc(response)}</b></p><p>① 正解：<b>${esc(shownAnswer(q,v))}</b></p><p>② なぜ？ ${esc(q.explanation)}</p><p>③ 覚え方：${esc(q.pitfall)}</p><small>${saved?'回答を保存しました':'回答は一時保持です。閉じる前にJSONを書き出してください。'}</small></div><button id="next" class="primary wide" style="margin-top:15px">${s.index+1===s.qs.length?'今回のふりかえり →':'次の問題へ →'}</button>`;

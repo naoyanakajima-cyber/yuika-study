@@ -163,8 +163,14 @@ function open(){
     if(end)tick();
     if(!active)return;
     line(q.question,'h3');
-    for(const choice of [...q.choices,'わからない']){
-      button(choice,()=>{
+    const choices=[];
+    const reveal=button('まず考えてから選択肢をみる',()=>{
+      reveal.remove();
+      choices.forEach(el=>el.style.display='block');
+      choices[0].focus();
+    });
+    for(const choice of [...shuffle(q.choices),'わからない']){
+      const option=button(choice,()=>{
         if(end&&Date.now()>=end)return finish();
         answers[index]=choice;
         if(end){
@@ -180,7 +186,11 @@ function open(){
           if(index+1<questions.length)button('ここまでを採点',finish);
         }
       },answers[index]===choice);
+      if(choice!=='わからない' && !answers[index]){
+        choices.push(option);option.style.display='none';
+      }
     }
+    if(answers[index])reveal.remove();
     if(end){
       if(index)button('前へ',()=>{index--;show();});
       if(index+1<questions.length)button('次へ',()=>{index++;show();});
@@ -202,6 +212,7 @@ function open(){
       ...q,response:answers[i]??'未回答',correct:answers[i]===q.expected,
       kind:first[q.id]===undefined?'未表示':first[q.id]?'初見':'復習'
     }));
+    for(const r of rows)if(r.response!=='未回答')window.YuikaRecall.record('理科','monthly/'+r.id,r.correct);
     const h={at:new Date().toISOString(),mode,rows};
     result(h);
     try{
