@@ -9719,6 +9719,1318 @@
           ]
         }
       }
+    ],
+    "pulley-zu-01": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸（図で解く）: 図つきの新単元",
+        "question": {
+          "id": "pulley-zu-01",
+          "subject": "理科",
+          "code": "pulley-zu",
+          "unitId": "rika-pulley-zu",
+          "unit": "滑車と輪軸（図で解く）",
+          "theme": "見分け",
+          "level": 1,
+          "conceptId": "pulley-zu-見分け",
+          "stage": 0,
+          "stageName": "見分け",
+          "source": "オリジナル問題・自作模式図",
+          "type": "choice",
+          "prompt": "図の滑車は、天井に取りつけられていて動かないよ。この滑車を何という？",
+          "hint": "滑車がおもりといっしょに上がるかどうかを見よう。",
+          "steps": [
+            "滑車は天井に取りつけられていて、その場で回るだけ。",
+            "動かない滑車を定滑車という。"
+          ],
+          "explanation": "滑車は天井に取りつけられていて、その場で回るだけ。 動かない滑車を定滑車という。",
+          "answer": "定滑車",
+          "options": [
+            "定滑車",
+            "動滑車",
+            "輪軸",
+            "てこ"
+          ],
+          "figure": {
+            "kind": "fixed",
+            "load": 200,
+            "wheel": 0,
+            "ask": null,
+            "forces": {
+              "rope": 200,
+              "hand": 200,
+              "ceiling": 400
+            }
+          }
+        }
+      }
+    ],
+    "pulley-zu-02": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸（図で解く）: 図つきの新単元",
+        "question": {
+          "id": "pulley-zu-02",
+          "subject": "理科",
+          "code": "pulley-zu",
+          "unitId": "rika-pulley-zu",
+          "unit": "滑車と輪軸（図で解く）",
+          "theme": "見分け",
+          "level": 1,
+          "conceptId": "pulley-zu-見分け",
+          "stage": 0,
+          "stageName": "見分け",
+          "source": "オリジナル問題・自作模式図",
+          "type": "choice",
+          "prompt": "図の滑車は、おもりといっしょに上がるよ。この滑車を何という？",
+          "hint": "滑車の軸におもりがついているよ。",
+          "steps": [
+            "おもりは滑車の軸につるされている。",
+            "ひもを引くと、滑車ごとおもりが上がる。",
+            "いっしょに動く滑車を動滑車という。"
+          ],
+          "explanation": "おもりは滑車の軸につるされている。 ひもを引くと、滑車ごとおもりが上がる。 いっしょに動く滑車を動滑車という。",
+          "answer": "動滑車",
+          "options": [
+            "動滑車",
+            "定滑車",
+            "輪軸",
+            "てこ"
+          ],
+          "figure": {
+            "kind": "movable",
+            "load": 200,
+            "wheel": 0,
+            "ask": null,
+            "forces": {
+              "rope": 100,
+              "hand": 100,
+              "anchor": 100
+            }
+          }
+        }
+      }
+    ],
+    "pulley-zu-03": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸（図で解く）: 図つきの新単元",
+        "question": {
+          "id": "pulley-zu-03",
+          "subject": "理科",
+          "code": "pulley-zu",
+          "unitId": "rika-pulley-zu",
+          "unit": "滑車と輪軸（図で解く）",
+          "theme": "見分け",
+          "level": 1,
+          "conceptId": "pulley-zu-見分け",
+          "stage": 0,
+          "stageName": "見分け",
+          "source": "オリジナル問題・自作模式図",
+          "type": "choice",
+          "prompt": "図のように、半径のちがう輪が同じ軸についていて、いっしょに回る道具を何という？",
+          "hint": "大きい輪と小さい輪が同じ軸で回るよ。",
+          "steps": [
+            "半径のちがう2つの輪が1つの軸についている。",
+            "1つの輪を回すと全体がいっしょに回る。",
+            "これを輪軸という。"
+          ],
+          "explanation": "半径のちがう2つの輪が1つの軸についている。 1つの輪を回すと全体がいっしょに回る。 これを輪軸という。",
+          "answer": "輪軸",
+          "options": [
+            "輪軸",
+            "定滑車",
+            "動滑車",
+            "組み合わせ滑車"
+          ],
+          "figure": {
+            "kind": "wheel",
+            "ask": null,
+            "wheels": [
+              {
+                "r": 15,
+                "side": "left",
+                "load": 50
+              },
+              {
+                "r": 5,
+                "side": "right",
+                "load": 150
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "pulley-zu-04": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸（図で解く）: 図つきの新単元",
+        "question": {
+          "id": "pulley-zu-04",
+          "subject": "理科",
+          "code": "pulley-zu",
+          "unitId": "rika-pulley-zu",
+          "unit": "滑車と輪軸（図で解く）",
+          "theme": "見分け",
+          "level": 1,
+          "conceptId": "pulley-zu-見分け",
+          "stage": 0,
+          "stageName": "見分け",
+          "source": "オリジナル問題・自作模式図",
+          "type": "choice",
+          "prompt": "図の動滑車で、おもりと滑車を支えているひもは何本？",
+          "hint": "滑車の左と右から上にのびるひもを数えよう。",
+          "steps": [
+            "滑車の左側のひもは天井につながっている。",
+            "右側のひもは手で引いている。",
+            "おもりと滑車は左右2本のひもで支えられている。だから引く力は半分になる。"
+          ],
+          "explanation": "滑車の左側のひもは天井につながっている。 右側のひもは手で引いている。 おもりと滑車は左右2本のひもで支えられている。だから引く力は半分になる。",
+          "answer": "2本",
+          "options": [
+            "2本",
+            "1本",
+            "3本",
+            "4本"
+          ],
+          "figure": {
+            "kind": "movable",
+            "load": 200,
+            "wheel": 0,
+            "ask": "count",
+            "forces": {
+              "rope": 100,
+              "hand": 100,
+              "anchor": 100
+            }
+          }
+        }
+      }
+    ],
+    "pulley-zu-05": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸（図で解く）: 図つきの新単元",
+        "question": {
+          "id": "pulley-zu-05",
+          "subject": "理科",
+          "code": "pulley-zu",
+          "unitId": "rika-pulley-zu",
+          "unit": "滑車と輪軸（図で解く）",
+          "theme": "見分け",
+          "level": 1,
+          "conceptId": "pulley-zu-見分け",
+          "stage": 0,
+          "stageName": "見分け",
+          "source": "オリジナル問題・自作模式図",
+          "type": "choice",
+          "prompt": "図の組み合わせ滑車で、下の動滑車（太線のわく）を支えているひもは何本？",
+          "hint": "手で引くひもは数えないよ。下のわくから上にのびるひもを数えよう。",
+          "steps": [
+            "下のわくについている動滑車から、上にのびるひもを左から数える。",
+            "手で引くひもは、わくを直接支えていないので数えない。",
+            "わくを支えているひもは4本。"
+          ],
+          "explanation": "下のわくについている動滑車から、上にのびるひもを左から数える。 手で引くひもは、わくを直接支えていないので数えない。 わくを支えているひもは4本。",
+          "answer": "4本",
+          "options": [
+            "4本",
+            "3本",
+            "5本",
+            "2本"
+          ],
+          "figure": {
+            "kind": "block",
+            "load": 120,
+            "n": 4,
+            "ask": "count",
+            "forces": {
+              "rope": 30,
+              "hand": 30
+            }
+          }
+        }
+      }
+    ],
+    "pulley-zu-06": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸（図で解く）: 図つきの新単元",
+        "question": {
+          "id": "pulley-zu-06",
+          "subject": "理科",
+          "code": "pulley-zu",
+          "unitId": "rika-pulley-zu",
+          "unit": "滑車と輪軸（図で解く）",
+          "theme": "見分け",
+          "level": 1,
+          "conceptId": "pulley-zu-見分け",
+          "stage": 0,
+          "stageName": "見分け",
+          "source": "オリジナル問題・自作模式図",
+          "type": "choice",
+          "prompt": "図の定滑車で、手でひもを20cm引くと、おもりは何cm上がる？",
+          "hint": "定滑車は力の向きを変えるだけだよ。",
+          "steps": [
+            "定滑車は回るだけで、滑車は動かない。",
+            "手側のひもが20cm下がると、おもり側のひもが20cm上がる。",
+            "定滑車では、引く長さとおもりの動く長さは同じ。"
+          ],
+          "explanation": "定滑車は回るだけで、滑車は動かない。 手側のひもが20cm下がると、おもり側のひもが20cm上がる。 定滑車では、引く長さとおもりの動く長さは同じ。",
+          "answer": "20cm",
+          "options": [
+            "20cm",
+            "10cm",
+            "40cm",
+            "動かない"
+          ],
+          "figure": {
+            "kind": "fixed",
+            "load": 200,
+            "wheel": 0,
+            "ask": "loadMove",
+            "forces": {
+              "rope": 200,
+              "hand": 200,
+              "ceiling": 400
+            },
+            "pull": 20
+          }
+        }
+      }
+    ],
+    "pulley-zu-07": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸（図で解く）: 図つきの新単元",
+        "question": {
+          "id": "pulley-zu-07",
+          "subject": "理科",
+          "code": "pulley-zu",
+          "unitId": "rika-pulley-zu",
+          "unit": "滑車と輪軸（図で解く）",
+          "theme": "定滑車",
+          "level": 1,
+          "conceptId": "pulley-zu-定滑車",
+          "stage": 1,
+          "stageName": "定滑車・動滑車",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の定滑車で、200gのおもりを持ち上げるよ。手で引く力は何g？（滑車の重さは考えない。）",
+          "hint": "1本のひもは、どこでも同じ力で引っぱられているよ。",
+          "steps": [
+            "おもり側のひもは200gで引かれている。",
+            "1本のひもなので、手側のひもも同じ200g。",
+            "定滑車は向きを変えるだけ。引く力は200g。"
+          ],
+          "explanation": "おもり側のひもは200gで引かれている。 1本のひもなので、手側のひもも同じ200g。 定滑車は向きを変えるだけ。引く力は200g。",
+          "answer": 200,
+          "answerUnit": "g",
+          "figure": {
+            "kind": "fixed",
+            "load": 200,
+            "wheel": 0,
+            "ask": "hand",
+            "forces": {
+              "rope": 200,
+              "hand": 200,
+              "ceiling": 400
+            }
+          }
+        }
+      }
+    ],
+    "pulley-zu-08": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸（図で解く）: 図つきの新単元",
+        "question": {
+          "id": "pulley-zu-08",
+          "subject": "理科",
+          "code": "pulley-zu",
+          "unitId": "rika-pulley-zu",
+          "unit": "滑車と輪軸（図で解く）",
+          "theme": "定滑車",
+          "level": 1,
+          "conceptId": "pulley-zu-定滑車",
+          "stage": 1,
+          "stageName": "定滑車・動滑車",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の定滑車で、200gのおもりを支えているよ。天井にかかる力は何g？（滑車の重さは考えない。）",
+          "hint": "滑車を下に引っぱっているひもは、左と右の2本だよ。",
+          "steps": [
+            "おもり側のひもが200gで滑車を下に引く。",
+            "手側のひもも200gで滑車を下に引く。",
+            "天井は両方を支えるので、200＋200＝400g。"
+          ],
+          "explanation": "おもり側のひもが200gで滑車を下に引く。 手側のひもも200gで滑車を下に引く。 天井は両方を支えるので、200＋200＝400g。",
+          "answer": 400,
+          "answerUnit": "g",
+          "figure": {
+            "kind": "fixed",
+            "load": 200,
+            "wheel": 0,
+            "ask": "ceiling",
+            "forces": {
+              "rope": 200,
+              "hand": 200,
+              "ceiling": 400
+            }
+          }
+        }
+      }
+    ],
+    "pulley-zu-09": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸（図で解く）: 図つきの新単元",
+        "question": {
+          "id": "pulley-zu-09",
+          "subject": "理科",
+          "code": "pulley-zu",
+          "unitId": "rika-pulley-zu",
+          "unit": "滑車と輪軸（図で解く）",
+          "theme": "定滑車",
+          "level": 1,
+          "conceptId": "pulley-zu-定滑車",
+          "stage": 1,
+          "stageName": "定滑車・動滑車",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の定滑車は1個50gだよ。200gのおもりを支えるとき、天井にかかる力は何g？",
+          "hint": "ひも2本の力に、滑車の重さもたそう。",
+          "steps": [
+            "おもり側200g、手側200gで、ひもが滑車を下に引く。",
+            "天井は滑車の重さ50gも支えている。",
+            "200＋200＋50＝450g。"
+          ],
+          "explanation": "おもり側200g、手側200gで、ひもが滑車を下に引く。 天井は滑車の重さ50gも支えている。 200＋200＋50＝450g。",
+          "answer": 450,
+          "answerUnit": "g",
+          "figure": {
+            "kind": "fixed",
+            "load": 200,
+            "wheel": 50,
+            "ask": "ceiling",
+            "forces": {
+              "rope": 200,
+              "hand": 200,
+              "ceiling": 450
+            }
+          }
+        }
+      }
+    ],
+    "pulley-zu-10": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸（図で解く）: 図つきの新単元",
+        "question": {
+          "id": "pulley-zu-10",
+          "subject": "理科",
+          "code": "pulley-zu",
+          "unitId": "rika-pulley-zu",
+          "unit": "滑車と輪軸（図で解く）",
+          "theme": "動滑車",
+          "level": 1,
+          "conceptId": "pulley-zu-動滑車",
+          "stage": 1,
+          "stageName": "定滑車・動滑車",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の動滑車に200gのおもりをつけたよ。手で引く力は何g？（滑車の重さは考えない。）",
+          "hint": "おもりを支えているひもは何本かな。",
+          "steps": [
+            "おもりは左右2本のひもで支えられている。",
+            "1本のひもなので、2本とも同じ力。",
+            "200÷2＝100g。"
+          ],
+          "explanation": "おもりは左右2本のひもで支えられている。 1本のひもなので、2本とも同じ力。 200÷2＝100g。",
+          "answer": 100,
+          "answerUnit": "g",
+          "figure": {
+            "kind": "movable",
+            "load": 200,
+            "wheel": 0,
+            "ask": "hand",
+            "forces": {
+              "rope": 100,
+              "hand": 100,
+              "anchor": 100
+            }
+          }
+        }
+      }
+    ],
+    "pulley-zu-11": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸（図で解く）: 図つきの新単元",
+        "question": {
+          "id": "pulley-zu-11",
+          "subject": "理科",
+          "code": "pulley-zu",
+          "unitId": "rika-pulley-zu",
+          "unit": "滑車と輪軸（図で解く）",
+          "theme": "動滑車",
+          "level": 1,
+          "conceptId": "pulley-zu-動滑車",
+          "stage": 1,
+          "stageName": "定滑車・動滑車",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の動滑車に200gのおもりをつけたよ。天井（ひもを結んだところ）にかかる力は何g？（滑車の重さは考えない。）",
+          "hint": "天井につながっているひもは、左の1本だけだよ。",
+          "steps": [
+            "おもりは左右2本のひもで支えられていて、1本あたり200÷2＝100g。",
+            "天井につながっているのは左の1本だけ。",
+            "だから天井にかかる力は100g。右の1本は手が支えている。"
+          ],
+          "explanation": "おもりは左右2本のひもで支えられていて、1本あたり200÷2＝100g。 天井につながっているのは左の1本だけ。 だから天井にかかる力は100g。右の1本は手が支えている。",
+          "answer": 100,
+          "answerUnit": "g",
+          "figure": {
+            "kind": "movable",
+            "load": 200,
+            "wheel": 0,
+            "ask": "anchor",
+            "forces": {
+              "rope": 100,
+              "hand": 100,
+              "anchor": 100
+            }
+          }
+        }
+      }
+    ],
+    "pulley-zu-12": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸（図で解く）: 図つきの新単元",
+        "question": {
+          "id": "pulley-zu-12",
+          "subject": "理科",
+          "code": "pulley-zu",
+          "unitId": "rika-pulley-zu",
+          "unit": "滑車と輪軸（図で解く）",
+          "theme": "動滑車",
+          "level": 1,
+          "conceptId": "pulley-zu-動滑車",
+          "stage": 1,
+          "stageName": "定滑車・動滑車",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の動滑車は50gだよ。200gのおもりを持ち上げるとき、手で引く力は何g？",
+          "hint": "動滑車は、おもりといっしょに持ち上げるよ。",
+          "steps": [
+            "持ち上げるのは、おもりと動滑車。200＋50＝250g。",
+            "それを左右2本のひもで支える。",
+            "250÷2＝125g。"
+          ],
+          "explanation": "持ち上げるのは、おもりと動滑車。200＋50＝250g。 それを左右2本のひもで支える。 250÷2＝125g。",
+          "answer": 125,
+          "answerUnit": "g",
+          "figure": {
+            "kind": "movable",
+            "load": 200,
+            "wheel": 50,
+            "ask": "hand",
+            "forces": {
+              "rope": 125,
+              "hand": 125,
+              "anchor": 125
+            }
+          }
+        }
+      }
+    ],
+    "pulley-zu-13": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸（図で解く）: 図つきの新単元",
+        "question": {
+          "id": "pulley-zu-13",
+          "subject": "理科",
+          "code": "pulley-zu",
+          "unitId": "rika-pulley-zu",
+          "unit": "滑車と輪軸（図で解く）",
+          "theme": "動滑車",
+          "level": 1,
+          "conceptId": "pulley-zu-動滑車",
+          "stage": 1,
+          "stageName": "定滑車・動滑車",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の動滑車で、おもりを20cm上げるよ。手でひもを何cm引く？（滑車の重さは考えない。）",
+          "hint": "左右2本のひもが、それぞれ20cmずつ短くならないといけないよ。",
+          "steps": [
+            "おもりが20cm上がると、左右のひもがどちらも20cm短くなる。",
+            "左は天井に結んであるので、その分も手側から引く。",
+            "20×2＝40cm。力が半分になる代わりに、引く長さは2倍。"
+          ],
+          "explanation": "おもりが20cm上がると、左右のひもがどちらも20cm短くなる。 左は天井に結んであるので、その分も手側から引く。 20×2＝40cm。力が半分になる代わりに、引く長さは2倍。",
+          "answer": 40,
+          "answerUnit": "cm",
+          "figure": {
+            "kind": "movable",
+            "load": 200,
+            "wheel": 0,
+            "ask": "handMove",
+            "forces": {
+              "rope": 100,
+              "hand": 100,
+              "anchor": 100
+            },
+            "lift": 20
+          }
+        }
+      }
+    ],
+    "pulley-zu-14": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸（図で解く）: 図つきの新単元",
+        "question": {
+          "id": "pulley-zu-14",
+          "subject": "理科",
+          "code": "pulley-zu",
+          "unitId": "rika-pulley-zu",
+          "unit": "滑車と輪軸（図で解く）",
+          "theme": "1本のひも",
+          "level": 1,
+          "conceptId": "pulley-zu-1本のひも",
+          "stage": 2,
+          "stageName": "組み合わせ滑車",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図のように1本のひもで、定滑車1個と動滑車1個を組み合わせたよ。120gのおもりを持ち上げるとき、手で引く力は何g？（滑車の重さは考えない。）",
+          "hint": "下のわく（動滑車）を支えているひもの本数を数えよう。",
+          "steps": [
+            "下のわくを支えているひもは2本。",
+            "1本のひもなので、どの部分も同じ力。",
+            "120÷2＝60g。"
+          ],
+          "explanation": "下のわくを支えているひもは2本。 1本のひもなので、どの部分も同じ力。 120÷2＝60g。",
+          "answer": 60,
+          "answerUnit": "g",
+          "figure": {
+            "kind": "block",
+            "load": 120,
+            "n": 2,
+            "ask": "hand",
+            "forces": {
+              "rope": 60,
+              "hand": 60
+            }
+          }
+        }
+      }
+    ],
+    "pulley-zu-15": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸（図で解く）: 図つきの新単元",
+        "question": {
+          "id": "pulley-zu-15",
+          "subject": "理科",
+          "code": "pulley-zu",
+          "unitId": "rika-pulley-zu",
+          "unit": "滑車と輪軸（図で解く）",
+          "theme": "1本のひも",
+          "level": 1,
+          "conceptId": "pulley-zu-1本のひも",
+          "stage": 2,
+          "stageName": "組み合わせ滑車",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図のように1本のひもで、定滑車2個と動滑車1個を組み合わせたよ。120gのおもりを持ち上げるとき、手で引く力は何g？（滑車の重さは考えない。）",
+          "hint": "下のわく（動滑車）を支えているひもの本数を数えよう。",
+          "steps": [
+            "下のわくを支えているひもは3本。",
+            "1本のひもなので、どの部分も同じ力。",
+            "120÷3＝40g。"
+          ],
+          "explanation": "下のわくを支えているひもは3本。 1本のひもなので、どの部分も同じ力。 120÷3＝40g。",
+          "answer": 40,
+          "answerUnit": "g",
+          "figure": {
+            "kind": "block",
+            "load": 120,
+            "n": 3,
+            "ask": "hand",
+            "forces": {
+              "rope": 40,
+              "hand": 40
+            }
+          }
+        }
+      }
+    ],
+    "pulley-zu-16": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸（図で解く）: 図つきの新単元",
+        "question": {
+          "id": "pulley-zu-16",
+          "subject": "理科",
+          "code": "pulley-zu",
+          "unitId": "rika-pulley-zu",
+          "unit": "滑車と輪軸（図で解く）",
+          "theme": "1本のひも",
+          "level": 1,
+          "conceptId": "pulley-zu-1本のひも",
+          "stage": 2,
+          "stageName": "組み合わせ滑車",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図のように1本のひもで、定滑車2個と動滑車2個を組み合わせたよ。120gのおもりを持ち上げるとき、手で引く力は何g？（滑車の重さは考えない。）",
+          "hint": "下のわく（動滑車）を支えているひもの本数を数えよう。",
+          "steps": [
+            "下のわくを支えているひもは4本。",
+            "1本のひもなので、どの部分も同じ力。",
+            "120÷4＝30g。"
+          ],
+          "explanation": "下のわくを支えているひもは4本。 1本のひもなので、どの部分も同じ力。 120÷4＝30g。",
+          "answer": 30,
+          "answerUnit": "g",
+          "figure": {
+            "kind": "block",
+            "load": 120,
+            "n": 4,
+            "ask": "hand",
+            "forces": {
+              "rope": 30,
+              "hand": 30
+            }
+          }
+        }
+      }
+    ],
+    "pulley-zu-17": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸（図で解く）: 図つきの新単元",
+        "question": {
+          "id": "pulley-zu-17",
+          "subject": "理科",
+          "code": "pulley-zu",
+          "unitId": "rika-pulley-zu",
+          "unit": "滑車と輪軸（図で解く）",
+          "theme": "1本のひも",
+          "level": 1,
+          "conceptId": "pulley-zu-1本のひも",
+          "stage": 2,
+          "stageName": "組み合わせ滑車",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の組み合わせ滑車で、120gのおもりを20cm上げるよ。手でひもを何cm引く？（滑車の重さは考えない。）",
+          "hint": "支えているひもの1本1本が、20cmずつ短くなるよ。",
+          "steps": [
+            "下のわくを支えているひもは4本。",
+            "おもりが20cm上がると、4本がそれぞれ20cm短くなる。",
+            "20×4＝80cm。力は1/4、引く長さは4倍。"
+          ],
+          "explanation": "下のわくを支えているひもは4本。 おもりが20cm上がると、4本がそれぞれ20cm短くなる。 20×4＝80cm。力は1/4、引く長さは4倍。",
+          "answer": 80,
+          "answerUnit": "cm",
+          "figure": {
+            "kind": "block",
+            "load": 120,
+            "n": 4,
+            "ask": "handMove",
+            "forces": {
+              "rope": 30,
+              "hand": 30
+            },
+            "lift": 20
+          }
+        }
+      }
+    ],
+    "pulley-zu-18": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸（図で解く）: 図つきの新単元",
+        "question": {
+          "id": "pulley-zu-18",
+          "subject": "理科",
+          "code": "pulley-zu",
+          "unitId": "rika-pulley-zu",
+          "unit": "滑車と輪軸（図で解く）",
+          "theme": "別々のひも",
+          "level": 1,
+          "conceptId": "pulley-zu-別々のひも",
+          "stage": 2,
+          "stageName": "組み合わせ滑車",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図のように、別々のひもで動滑車を2個つないだよ。80gのおもりを持ち上げるとき、手で引く力は何g？（滑車の重さは考えない。）",
+          "hint": "下の動滑車から順に、半分、半分と考えよう。",
+          "steps": [
+            "いちばん下の動滑車：80÷2＝40g。",
+            "上の動滑車は40gで引かれるので、40÷2＝20g。",
+            "手で引く力は20g。1本のひもの組み合わせと考え方がちがうので注意。"
+          ],
+          "explanation": "いちばん下の動滑車：80÷2＝40g。 上の動滑車は40gで引かれるので、40÷2＝20g。 手で引く力は20g。1本のひもの組み合わせと考え方がちがうので注意。",
+          "answer": 20,
+          "answerUnit": "g",
+          "figure": {
+            "kind": "chain",
+            "load": 80,
+            "k": 2,
+            "wheel": 0,
+            "ask": "hand",
+            "forces": {
+              "ropes": [
+                40,
+                20
+              ],
+              "hand": 20
+            }
+          }
+        }
+      }
+    ],
+    "pulley-zu-19": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸（図で解く）: 図つきの新単元",
+        "question": {
+          "id": "pulley-zu-19",
+          "subject": "理科",
+          "code": "pulley-zu",
+          "unitId": "rika-pulley-zu",
+          "unit": "滑車と輪軸（図で解く）",
+          "theme": "別々のひも",
+          "level": 1,
+          "conceptId": "pulley-zu-別々のひも",
+          "stage": 2,
+          "stageName": "組み合わせ滑車",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の組み合わせ滑車で、80gのおもりを10cm上げるよ。手でひもを何cm引く？（滑車の重さは考えない。）",
+          "hint": "動滑車1個ごとに、引く長さは2倍になるよ。",
+          "steps": [
+            "下の動滑車を10cm上げるには、そのひもを10×2＝20cm引く。",
+            "上の動滑車を20cm上げるには、20×2＝40cm引く。",
+            "手で引く長さは40cm。"
+          ],
+          "explanation": "下の動滑車を10cm上げるには、そのひもを10×2＝20cm引く。 上の動滑車を20cm上げるには、20×2＝40cm引く。 手で引く長さは40cm。",
+          "answer": 40,
+          "answerUnit": "cm",
+          "figure": {
+            "kind": "chain",
+            "load": 80,
+            "k": 2,
+            "wheel": 0,
+            "ask": "handMove",
+            "forces": {
+              "ropes": [
+                40,
+                20
+              ],
+              "hand": 20
+            },
+            "lift": 10
+          }
+        }
+      }
+    ],
+    "pulley-zu-20": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸（図で解く）: 図つきの新単元",
+        "question": {
+          "id": "pulley-zu-20",
+          "subject": "理科",
+          "code": "pulley-zu",
+          "unitId": "rika-pulley-zu",
+          "unit": "滑車と輪軸（図で解く）",
+          "theme": "別々のひも",
+          "level": 1,
+          "conceptId": "pulley-zu-別々のひも",
+          "stage": 2,
+          "stageName": "組み合わせ滑車",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図のように、別々のひもで動滑車を3個つないだよ。120gのおもりを持ち上げるとき、手で引く力は何g？（滑車の重さは考えない。）",
+          "hint": "下から順に÷2を3回くり返そう。",
+          "steps": [
+            "いちばん下：120÷2＝60g。",
+            "まん中：60÷2＝30g。",
+            "いちばん上：30÷2＝15g。手で引く力は15g。"
+          ],
+          "explanation": "いちばん下：120÷2＝60g。 まん中：60÷2＝30g。 いちばん上：30÷2＝15g。手で引く力は15g。",
+          "answer": 15,
+          "answerUnit": "g",
+          "figure": {
+            "kind": "chain",
+            "load": 120,
+            "k": 3,
+            "wheel": 0,
+            "ask": "hand",
+            "forces": {
+              "ropes": [
+                60,
+                30,
+                15
+              ],
+              "hand": 15
+            }
+          }
+        }
+      }
+    ],
+    "pulley-zu-21": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸（図で解く）: 図つきの新単元",
+        "question": {
+          "id": "pulley-zu-21",
+          "subject": "理科",
+          "code": "pulley-zu",
+          "unitId": "rika-pulley-zu",
+          "unit": "滑車と輪軸（図で解く）",
+          "theme": "輪軸",
+          "level": 1,
+          "conceptId": "pulley-zu-輪軸",
+          "stage": 3,
+          "stageName": "輪軸",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の輪軸で、半径15cmの輪に50gのおもりをつけたよ。半径5cmの輪に何gのおもりをつけるとつり合う？",
+          "hint": "力×半径が左右で等しくなるよ。",
+          "steps": [
+            "左：50×15＝750。",
+            "右：□×5＝750。",
+            "□＝750÷5＝150g。小さい輪には大きい力が必要。"
+          ],
+          "explanation": "左：50×15＝750。 右：□×5＝750。 □＝750÷5＝150g。小さい輪には大きい力が必要。",
+          "answer": 150,
+          "answerUnit": "g",
+          "figure": {
+            "kind": "wheel",
+            "ask": "load",
+            "wheels": [
+              {
+                "r": 15,
+                "side": "left",
+                "load": 50
+              },
+              {
+                "r": 5,
+                "side": "right",
+                "load": null
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "pulley-zu-22": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸（図で解く）: 図つきの新単元",
+        "question": {
+          "id": "pulley-zu-22",
+          "subject": "理科",
+          "code": "pulley-zu",
+          "unitId": "rika-pulley-zu",
+          "unit": "滑車と輪軸（図で解く）",
+          "theme": "輪軸",
+          "level": 1,
+          "conceptId": "pulley-zu-輪軸",
+          "stage": 3,
+          "stageName": "輪軸",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の輪軸はつり合っているよ。小さい輪のおもりを30cm上げるには、大きい輪のひもを何cm引けばいい？",
+          "hint": "ひもが動く長さは、輪の半径に比例するよ。",
+          "steps": [
+            "半径の比は、大きい輪：小さい輪＝15：5＝3：1。",
+            "ひもが動く長さも3：1になる。",
+            "30×3＝90cm。力は1/3だけど、引く長さは3倍。"
+          ],
+          "explanation": "半径の比は、大きい輪：小さい輪＝15：5＝3：1。 ひもが動く長さも3：1になる。 30×3＝90cm。力は1/3だけど、引く長さは3倍。",
+          "answer": 90,
+          "answerUnit": "cm",
+          "figure": {
+            "kind": "wheel",
+            "ask": "move",
+            "wheels": [
+              {
+                "r": 15,
+                "side": "left",
+                "load": 50,
+                "move": "?"
+              },
+              {
+                "r": 5,
+                "side": "right",
+                "load": 150,
+                "move": 30
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "pulley-zu-23": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸（図で解く）: 図つきの新単元",
+        "question": {
+          "id": "pulley-zu-23",
+          "subject": "理科",
+          "code": "pulley-zu",
+          "unitId": "rika-pulley-zu",
+          "unit": "滑車と輪軸（図で解く）",
+          "theme": "輪軸",
+          "level": 1,
+          "conceptId": "pulley-zu-輪軸",
+          "stage": 3,
+          "stageName": "輪軸",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の輪軸で、半径10cmの輪に60gのおもりをつけたよ。半径30cmの輪に何gのおもりをつけるとつり合う？",
+          "hint": "大きい輪の方が、小さい力でつり合うよ。",
+          "steps": [
+            "左：60×10＝600。",
+            "右：□×30＝600。",
+            "□＝600÷30＝20g。"
+          ],
+          "explanation": "左：60×10＝600。 右：□×30＝600。 □＝600÷30＝20g。",
+          "answer": 20,
+          "answerUnit": "g",
+          "figure": {
+            "kind": "wheel",
+            "ask": "load",
+            "wheels": [
+              {
+                "r": 10,
+                "side": "left",
+                "load": 60
+              },
+              {
+                "r": 30,
+                "side": "right",
+                "load": null
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "pulley-zu-24": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸（図で解く）: 図つきの新単元",
+        "question": {
+          "id": "pulley-zu-24",
+          "subject": "理科",
+          "code": "pulley-zu",
+          "unitId": "rika-pulley-zu",
+          "unit": "滑車と輪軸（図で解く）",
+          "theme": "輪軸",
+          "level": 1,
+          "conceptId": "pulley-zu-輪軸",
+          "stage": 3,
+          "stageName": "輪軸",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の輪軸で、半径5cmの輪に100gのおもりをつけたよ。半径20cmの輪に何gのおもりをつけるとつり合う？",
+          "hint": "力×半径で、左右を比べよう。",
+          "steps": [
+            "右：100×5＝500。",
+            "左：□×20＝500。",
+            "□＝500÷20＝25g。"
+          ],
+          "explanation": "右：100×5＝500。 左：□×20＝500。 □＝500÷20＝25g。",
+          "answer": 25,
+          "answerUnit": "g",
+          "figure": {
+            "kind": "wheel",
+            "ask": "load",
+            "wheels": [
+              {
+                "r": 20,
+                "side": "left",
+                "load": null
+              },
+              {
+                "r": 5,
+                "side": "right",
+                "load": 100
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "pulley-zu-25": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸（図で解く）: 図つきの新単元",
+        "question": {
+          "id": "pulley-zu-25",
+          "subject": "理科",
+          "code": "pulley-zu",
+          "unitId": "rika-pulley-zu",
+          "unit": "滑車と輪軸（図で解く）",
+          "theme": "輪軸",
+          "level": 1,
+          "conceptId": "pulley-zu-輪軸",
+          "stage": 3,
+          "stageName": "輪軸",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の輪軸には3つの輪があるよ。左側に半径30cmの輪で100g、半径10cmの輪で200gをつけたよ。右側の半径20cmの輪に何gつけるとつり合う？",
+          "hint": "同じ向きに回そうとする力×半径は、たし算するよ。",
+          "steps": [
+            "左に回そうとする力：100×30＋200×10＝3000＋2000＝5000。",
+            "右に回そうとする力：□×20。",
+            "□＝5000÷20＝250g。"
+          ],
+          "explanation": "左に回そうとする力：100×30＋200×10＝3000＋2000＝5000。 右に回そうとする力：□×20。 □＝5000÷20＝250g。",
+          "answer": 250,
+          "answerUnit": "g",
+          "figure": {
+            "kind": "wheel",
+            "ask": "load",
+            "wheels": [
+              {
+                "r": 30,
+                "side": "left",
+                "load": 100
+              },
+              {
+                "r": 10,
+                "side": "left",
+                "load": 200
+              },
+              {
+                "r": 20,
+                "side": "right",
+                "load": null
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "pulley-zu-26": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸（図で解く）: 図つきの新単元",
+        "question": {
+          "id": "pulley-zu-26",
+          "subject": "理科",
+          "code": "pulley-zu",
+          "unitId": "rika-pulley-zu",
+          "unit": "滑車と輪軸（図で解く）",
+          "theme": "挑戦",
+          "level": 2,
+          "conceptId": "pulley-zu-挑戦",
+          "stage": 4,
+          "stageName": "挑戦",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の動滑車3個は、どれも1個20gだよ。120gのおもりを持ち上げるとき、手で引く力は何g？",
+          "hint": "下から順に「（下からの力＋滑車の重さ）÷2」をくり返そう。",
+          "steps": [
+            "いちばん下：（120＋20）÷2＝70g。",
+            "まん中：（70＋20）÷2＝45g。",
+            "いちばん上：（45＋20）÷2＝32.5g。"
+          ],
+          "explanation": "いちばん下：（120＋20）÷2＝70g。 まん中：（70＋20）÷2＝45g。 いちばん上：（45＋20）÷2＝32.5g。",
+          "answer": 32.5,
+          "answerUnit": "g",
+          "figure": {
+            "kind": "chain",
+            "load": 120,
+            "k": 3,
+            "wheel": 20,
+            "ask": "hand",
+            "forces": {
+              "ropes": [
+                70,
+                45,
+                32.5
+              ],
+              "hand": 32.5
+            }
+          }
+        }
+      }
+    ],
+    "pulley-zu-27": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸（図で解く）: 図つきの新単元",
+        "question": {
+          "id": "pulley-zu-27",
+          "subject": "理科",
+          "code": "pulley-zu",
+          "unitId": "rika-pulley-zu",
+          "unit": "滑車と輪軸（図で解く）",
+          "theme": "挑戦",
+          "level": 2,
+          "conceptId": "pulley-zu-挑戦",
+          "stage": 4,
+          "stageName": "挑戦",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の動滑車2個は、どれも1個10gだよ。80gのおもりを持ち上げるとき、手で引く力は何g？",
+          "hint": "滑車の重さは、その滑車を支えるひもにだけ加わるよ。",
+          "steps": [
+            "下の動滑車：（80＋10）÷2＝45g。",
+            "上の動滑車：（45＋10）÷2＝27.5g。",
+            "手で引く力は27.5g。"
+          ],
+          "explanation": "下の動滑車：（80＋10）÷2＝45g。 上の動滑車：（45＋10）÷2＝27.5g。 手で引く力は27.5g。",
+          "answer": 27.5,
+          "answerUnit": "g",
+          "figure": {
+            "kind": "chain",
+            "load": 80,
+            "k": 2,
+            "wheel": 10,
+            "ask": "hand",
+            "forces": {
+              "ropes": [
+                45,
+                27.5
+              ],
+              "hand": 27.5
+            }
+          }
+        }
+      }
+    ],
+    "pulley-zu-28": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸（図で解く）: 図つきの新単元",
+        "question": {
+          "id": "pulley-zu-28",
+          "subject": "理科",
+          "code": "pulley-zu",
+          "unitId": "rika-pulley-zu",
+          "unit": "滑車と輪軸（図で解く）",
+          "theme": "挑戦",
+          "level": 2,
+          "conceptId": "pulley-zu-挑戦",
+          "stage": 4,
+          "stageName": "挑戦",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の動滑車3個は、どれも1個20gだよ。おもりを10cm上げるには、手でひもを何cm引く？",
+          "hint": "滑車の重さがあっても、引く長さは変わらないよ。",
+          "steps": [
+            "動滑車1個ごとに、引く長さは2倍になる。",
+            "10×2×2×2＝80cm。",
+            "滑車の重さは力にだけ関係し、長さには関係しない。"
+          ],
+          "explanation": "動滑車1個ごとに、引く長さは2倍になる。 10×2×2×2＝80cm。 滑車の重さは力にだけ関係し、長さには関係しない。",
+          "answer": 80,
+          "answerUnit": "cm",
+          "figure": {
+            "kind": "chain",
+            "load": 120,
+            "k": 3,
+            "wheel": 20,
+            "ask": "handMove",
+            "forces": {
+              "ropes": [
+                70,
+                45,
+                32.5
+              ],
+              "hand": 32.5
+            },
+            "lift": 10
+          }
+        }
+      }
+    ],
+    "pulley-zu-29": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸（図で解く）: 図つきの新単元",
+        "question": {
+          "id": "pulley-zu-29",
+          "subject": "理科",
+          "code": "pulley-zu",
+          "unitId": "rika-pulley-zu",
+          "unit": "滑車と輪軸（図で解く）",
+          "theme": "挑戦",
+          "level": 2,
+          "conceptId": "pulley-zu-挑戦",
+          "stage": 4,
+          "stageName": "挑戦",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の輪軸はつり合っているよ。小さい輪のおもりを20cm下げると、大きい輪のおもりは何cm上がる？",
+          "hint": "半径の比が、動く長さの比になるよ。",
+          "steps": [
+            "半径の比は30：10＝3：1。",
+            "小さい輪のおもりが20cm下がると、輪軸が回って大きい輪のおもりが上がる。",
+            "20×3＝60cm。"
+          ],
+          "explanation": "半径の比は30：10＝3：1。 小さい輪のおもりが20cm下がると、輪軸が回って大きい輪のおもりが上がる。 20×3＝60cm。",
+          "answer": 60,
+          "answerUnit": "cm",
+          "figure": {
+            "kind": "wheel",
+            "ask": "move",
+            "wheels": [
+              {
+                "r": 30,
+                "side": "left",
+                "load": 60,
+                "move": "?"
+              },
+              {
+                "r": 10,
+                "side": "right",
+                "load": 180,
+                "move": -20
+              }
+            ]
+          }
+        }
+      }
     ]
   },
   "mock-focus-review.html": {

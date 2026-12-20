@@ -40,6 +40,7 @@ run tests/edo_basics.mjs node tests/edo_basics.mjs
 run tests/unit_basics.py python tests/unit_basics.py
 run tests/medaka.py python tests/medaka.py
 run tests/lever.py python tests/lever.py
+run tests/pulley_figure.py python tests/pulley_figure.py
 run tests/math_passage.py python tests/math_passage.py
 run tests/microscope.py python tests/microscope.py
 run tests/science_adaptive.py python tests/science_adaptive.py

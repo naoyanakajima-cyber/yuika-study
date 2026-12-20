@@ -101,8 +101,9 @@ try:
    assert(QUESTIONS.filter(q=>q.id.startsWith('ys2-')).length===47,'47 originals preserved');
    assert(QUESTIONS.filter(q=>q.id.startsWith('microscope-')).length===20,'20 microscope questions preserved');
    const nonLever=QUESTIONS.filter(q=>q.unitId!=='rika-lever');
-   const prior=nonLever.filter(q=>!['rika-530-31','rika-530-32','rika-530-33'].includes(q.unitId));
-   assert(nonLever.length-prior.length===85,'85 new science questions');
+   assert(QUESTIONS.filter(q=>q.unitId==='rika-pulley-zu').length===29,'29 pulley figure questions');
+   const prior=nonLever.filter(q=>!['rika-530-31','rika-530-32','rika-530-33','rika-pulley-zu'].includes(q.unitId));
+   assert(nonLever.length-prior.length===85+29,'85 new science questions plus 29 pulley figure questions');
    assert(prior.filter(q=>q.id.startsWith('medaka-')).length===17&&prior.length===84,'17 medaka questions preserved');
    window.mk=(q,at,correct=false,hintUsed=false)=>{
     const response=correct?q.answer:q.type==='number'?q.answer+1:q.options.find(o=>o!==q.answer);
