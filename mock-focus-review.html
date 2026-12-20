@@ -1580,7 +1580,7 @@ function validateEvent(e){
  check(validDate(e.at)&&Number.isInteger(e.offset)&&Math.abs(e.offset)<=840&&e.day===day(e.at,e.offset),'回答日時が不正です。');
  check(typeof e.hint==='boolean'&&typeof e.correct==='boolean','ヒント・正誤の形式が不正です。');
  if(q.type==='text')check(typeof e.response==='string'&&e.response.trim().length>0&&e.response.length<=200,'入力回答が不正です。');
- else check(q.options.includes(e.response),'選択肢が不正です。');
+ else check(e.response==='わからない'||q.options.includes(e.response),'選択肢が不正です。');
  check(e.correct===grade(q,e.response,e.variant),'採点結果と記録の正誤が一致しません。');
  return {...(Object.hasOwn(e,'questionVersion')?{questionVersion:e.questionVersion}:{}),id:e.id,sessionId:e.sessionId,questionId:q.id,unitId:UNIT_ID,version:VERSION,unit:q.unit,course:q.course,question:e.question,response:e.response,expected:e.expected,explanation:q.explanation,correct:e.correct,variant:e.variant,mode:e.mode,hint:e.hint,at:e.at,offset:e.offset,day:e.day};
 }
@@ -1649,20 +1649,21 @@ function prepare(){const q=run.qs[run.index];run.answered=false;run.hint=false;r
 function quiz(){
  if(run.done){result();return;}const q=run.qs[run.index],s=run,v=variantOf(q,s.variant);
  main.innerHTML=`<div class="quiz"><div class="row between"><button id="end" class="small">← いったんおしまい</button><span>${s.index+1} / ${s.qs.length}問</span></div><div class="progress"><span style="width:${s.index/s.qs.length*100}%"></span></div><section class="card"><span class="tag">${q.unit}</span><span class="tag">難度${q.level}</span>${v!=='normal'?`<span class="tag">${VARIANTS[v]}の確認</span>`:''}${q.source!=='教材準拠'?`<span class="tag">${q.source}</span>`:''}<h1 class="question">${esc(promptOf(q,v))}</h1>${focusMaterial(q)}${q.type==='text'?`<label class="field">${v==='yomi'?'ひらがなで入力':v==='kanji'?'正式な表記で入力（漢字の用語は漢字で）':'答えを入力（読みもOK・名前は最後まで）'}<input id="response" type="text" autocomplete="off" maxlength="200" placeholder="ここに答えを入力"></label>`:`<div class="stack">${s.options.map((o,i)=>`<button class="option" data-choice="${i}" aria-pressed="false"><span>${String.fromCharCode(65+i)}</span>${esc(o)}</button>`).join('')}</div>`}
-<div id="error" class="error" role="alert"></div><div class="actions"><button id="check" class="primary">答え合わせ</button><button id="hint">ヒントを見る</button></div><div id="hintbox" hidden class="note"></div><div id="feedback" aria-live="polite"></div></section></div>`;
+<div id="error" class="error" role="alert"></div><div class="actions"><button id="check" class="primary">答え合わせ</button><button type="button" id="unknown">わからない</button><button id="hint">ヒントを見る</button></div><div id="hintbox" hidden class="note"></div><div id="feedback" aria-live="polite"></div></section></div>`;
  document.getElementById('end').onclick=()=>go('home');
  main.querySelectorAll('[data-choice]').forEach(b=>b.onclick=()=>{if(s.answered)return;s.selected=s.options[Number(b.dataset.choice)];main.querySelectorAll('[data-choice]').forEach(x=>x.setAttribute('aria-pressed',x===b));});
  document.getElementById('hint').onclick=()=>{s.hint=true;const el=document.getElementById('hintbox');el.hidden=false;el.textContent=v==='yomi'?`意味：${q.prompt}`:q.hint;document.getElementById('hint').disabled=true;};
- document.getElementById('check').onclick=submit;
+ document.getElementById('check').onclick=()=>submit();
+ document.getElementById('unknown').onclick=()=>submit(true);
  if(q.type==='text')document.getElementById('response').onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing&&e.keyCode!==229){e.preventDefault();submit();}};
 }
-function submit(){
+function submit(unknown=false){
  const s=run;if(!s||s.answered)return;const q=s.qs[s.index],v=variantOf(q,s.variant);
- const response=q.type==='text'?document.getElementById('response').value:s.selected;
+ const response=unknown?'わからない':q.type==='text'?document.getElementById('response').value:s.selected;
  if(q.type==='text'?!response.trim():response===null){document.getElementById('error').textContent='答えを入力・選択してから確認しよう。';return;}
  s.answered=true;document.getElementById('error').textContent='';const now=new Date();
  const e=validateEvent({questionVersion:currentQuestionVersion(q),id:uuid(),sessionId:s.id,questionId:q.id,unitId:UNIT_ID,version:VERSION,unit:q.unit,course:q.course,question:promptOf(q,v),response,expected:expectedOf(q,v),explanation:q.explanation,correct:grade(q,response,v),variant:v,mode:s.mode,hint:s.hint,at:now.toISOString(),offset:now.getTimezoneOffset(),day:day(now.toISOString(),now.getTimezoneOffset())});
- data.events.push(e);s.results.push(e);const saved=save();main.querySelectorAll('[data-choice],#response,#hint,#check').forEach(el=>el.disabled=true);
+ data.events.push(e);s.results.push(e);const saved=save();main.querySelectorAll('[data-choice],#response,#hint,#unknown,#check').forEach(el=>el.disabled=true);
  const kanaOnly=v==='kanji'&&!e.correct&&grade(q,response,'normal');
  document.getElementById('feedback').innerHTML=`<div class="answerbox ${e.correct?'':'again'}"><h2>${e.correct?'できたね！':(kanaOnly?'読みは合っているよ。漢字も確認しよう':'ここをいっしょに見てみよう')}</h2><p>あなたの答え：<b>${esc(response)}</b></p><p>① 正解：<b>${esc(shownAnswer(q,v))}</b></p><p>② なぜ？ ${esc(q.explanation)}</p><p>③ 考え方・根拠：${esc(q.basis)}</p><small>${saved?'回答を保存しました':'回答は一時保持です。閉じる前にJSONを書き出してください。'}</small></div><button id="next" class="primary wide" style="margin-top:15px">${s.index+1===s.qs.length?'今回のふりかえり →':'次の問題へ →'}</button>`;
  document.getElementById('next').onclick=()=>{s.index++;if(s.index===s.qs.length)s.done=true;else prepare();quiz();main.focus();window.scrollTo(0,0);};document.getElementById('next').focus();

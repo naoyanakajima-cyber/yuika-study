@@ -1469,11 +1469,12 @@ const label=iso=>new Date(iso).toLocaleString('ja-JP');
 const rate=es=>es.length?`${Math.round(es.filter(e=>e.correct).length/es.length*100)}%（${es.filter(e=>e.correct).length}/${es.length}回答）`:'—（0回答）';
 const normalize=s=>s.normalize('NFKC').trim().replace(/[\s・、／/『』「」]/g,'').replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-0x60));
 function grade(q,response,variant){
+ if(response==='わからない')return false;
  if(q.type==='choice')return response===q.answer;
  if(q.type==='text'){const allowed=[q.answer,...q.aliases,...(variant==='kanji'?[]:q.readings)];return allowed.some(a=>normalize(a)===normalize(response));}
  return JSON.stringify(response.steps)===JSON.stringify(q.items.map((_,i)=>i))&&JSON.stringify(response.fills)===JSON.stringify(q.blanks.map(b=>b.answer));
 }
-function displayAnswer(q,response){if(q.type!=='structure')return response;return response.steps.map(i=>q.items[i]).join(' → ')+(q.blanks.length?' / '+response.fills.join('・'):'');}
+function displayAnswer(q,response){if(response==='わからない'||q.type!=='structure')return response;return response.steps.map(i=>q.items[i]).join(' → ')+(q.blanks.length?' / '+response.fills.join('・'):'');}
 function check(ok,msg){if(!ok)throw Error(msg);}
 function validDate(s){return typeof s==='string'&&/^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d\.\d{3}Z$/.test(s)&&Number.isFinite(Date.parse(s))&&new Date(s).toISOString()===s;}
 function validateEvent(e){
@@ -1485,7 +1486,8 @@ function validateEvent(e){
  check(validDate(e.at)&&Number.isInteger(e.offset)&&Math.abs(e.offset)<=840&&e.day===day(e.at,e.offset),'回答日時が不正です。');
  check(typeof e.hint==='boolean'&&typeof e.correct==='boolean'&&typeof e.reflection==='string'&&e.reflection.length<=2000,'ヒント・正誤・記述の形式が不正です。');
  let response=e.response;
- if(q.type==='text')check(typeof response==='string'&&response.trim().length>0&&response.length<=200,'入力回答が不正です。');
+ if(response==='わからない')check(!e.correct,'未正答の記録が不正です。');
+ else if(q.type==='text')check(typeof response==='string'&&response.trim().length>0&&response.length<=200,'入力回答が不正です。');
  else if(q.type==='choice')check(q.options.includes(response),'選択肢が不正です。');
  else{check(response&&Array.isArray(response.steps)&&response.steps.length===q.items.length&&new Set(response.steps).size===q.items.length&&response.steps.every(i=>Number.isInteger(i)&&i>=0&&i<q.items.length)&&Array.isArray(response.fills)&&response.fills.length===q.blanks.length&&response.fills.every((s,i)=>q.blanks[i].options.includes(s)),'並べ替え・穴埋めの形式が不正です。');response={steps:[...response.steps],fills:[...response.fills]};}
  check(e.correct===grade(q,response,e.variant),'採点結果と記録の正誤が一致しません。');
@@ -1535,24 +1537,26 @@ function prepare(){const q=run.qs[run.index];run.answered=false;run.hint=false;r
 function quiz(){
  if(run.done){result();return;}const q=run.qs[run.index],s=run;
  main.innerHTML=`<div class="quiz"><div class="row between"><button id="end" class="small">← いったんおしまい</button><span>${s.index+1} / ${s.qs.length}問</span></div><div class="progress"><span style="width:${s.index/s.qs.length*100}%"></span></div><section class="card"><span class="tag">${q.unit}</span><span class="tag">${q.type==='text'&&s.variant==='kanji'?'漢字・正式名の確認':COURSES[q.course].replace(/（.*）/,'')}</span><h1 class="question">${esc(q.prompt)}</h1>${q.type==='text'?`<label class="field">${s.variant==='kanji'?'正式な表記で入力（漢字の名前は漢字で）':'答えを入力（読みもOK・名前は最後まで）'}<input id="response" type="text" autocomplete="off" maxlength="200" placeholder="ここに答えを入力"></label>`:q.type==='choice'?`<div class="stack">${s.options.map((o,i)=>`<button class="option" data-choice="${i}" aria-pressed="false"><span>${String.fromCharCode(65+i)}</span>${esc(o)}</button>`).join('')}</div>`:`<p class="muted">順番にタップして並べよう。考え直すときは「ひとつ戻す」。</p><div id="ordered" class="note" aria-live="polite">まだ選んでいません。</div><div class="stack">${s.items.map(i=>`<button class="option" data-step="${i}">${esc(q.items[i])}</button>`).join('')}</div><button id="undo" class="small" style="margin-top:10px">ひとつ戻す</button>${q.blanks.map((b,i)=>`<label class="field">${esc(b.label)}<select data-fill="${i}"><option value="">選んでね</option>${s.fills[i].map(o=>`<option>${esc(o)}</option>`).join('')}</select></label>`).join('')}${q.course==='reason'?'<label class="field">自分の言葉でも書いてみよう（任意・自動採点しません）<textarea id="reflection" maxlength="2000" rows="4" placeholder="どうしてそうなるのかな？"></textarea></label>':''}`}
-<div id="error" class="error" role="alert"></div><div class="actions"><button id="check" class="primary">答え合わせ</button><button id="hint">ヒントを見る</button></div><div id="hintbox" hidden class="note"></div><div id="feedback" aria-live="polite"></div></section></div>`;
+<div id="error" class="error" role="alert"></div><div class="actions"><button id="check" class="primary">答え合わせ</button><button type="button" id="unknown">わからない</button><button id="hint">ヒントを見る</button></div><div id="hintbox" hidden class="note"></div><div id="feedback" aria-live="polite"></div></section></div>`;
  document.getElementById('end').onclick=()=>go('home');
  main.querySelectorAll('[data-choice]').forEach(b=>b.onclick=()=>{if(s.answered)return;s.selected=s.options[Number(b.dataset.choice)];main.querySelectorAll('[data-choice]').forEach(x=>x.setAttribute('aria-pressed',x===b));});
  const updateOrder=()=>{document.getElementById('ordered').textContent=s.steps.length?s.steps.map((i,n)=>`${n+1}. ${q.items[i]}`).join('\n'):'まだ選んでいません。';main.querySelectorAll('[data-step]').forEach(b=>b.disabled=s.steps.includes(Number(b.dataset.step)));};
  main.querySelectorAll('[data-step]').forEach(b=>b.onclick=()=>{if(s.answered)return;s.steps.push(Number(b.dataset.step));updateOrder();});if(q.type==='structure')document.getElementById('undo').onclick=()=>{if(!s.answered){s.steps.pop();updateOrder();}};
  document.getElementById('hint').onclick=()=>{s.hint=true;const el=document.getElementById('hintbox');el.hidden=false;el.textContent=q.hint;document.getElementById('hint').disabled=true;};
- document.getElementById('check').onclick=submit;
+ document.getElementById('check').onclick=()=>submit();
+ document.getElementById('unknown').onclick=()=>submit(true);
  if(q.type==='text')document.getElementById('response').onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing&&e.keyCode!==229){e.preventDefault();submit();}};
 }
-function submit(){
+function submit(unknown=false){
  const s=run;if(!s||s.answered)return;const q=s.qs[s.index];let response;
- if(q.type==='text')response=document.getElementById('response').value;
+ if(unknown)response='わからない';
+ else if(q.type==='text')response=document.getElementById('response').value;
  else if(q.type==='choice')response=s.selected;
  else response={steps:[...s.steps],fills:[...main.querySelectorAll('[data-fill]')].map(x=>x.value)};
- if(q.type==='text'&&!response.trim()||q.type==='choice'&&response===null||q.type==='structure'&&(response.steps.length!==q.items.length||response.fills.some(x=>!x))){document.getElementById('error').textContent='答えを入力・選択してね。並べ替えは全部、穴埋めも全部選んでから確認しよう。';return;}
+ if(q.type==='text'&&!response.trim()||q.type==='choice'&&response===null||!unknown&&q.type==='structure'&&(response.steps.length!==q.items.length||response.fills.some(x=>!x))){document.getElementById('error').textContent='答えを入力・選択してね。並べ替えは全部、穴埋めも全部選んでから確認しよう。';return;}
  s.answered=true;document.getElementById('error').textContent='';const now=new Date(),variant=q.type==='text'?s.variant:'normal';
  const e=validateEvent({questionVersion:currentQuestionVersion(q),id:uuid(),sessionId:s.id,questionId:q.id,version:VERSION,unit:q.unit,course:q.course,question:q.prompt,response,expected:q.answer,explanation:q.explanation,correct:grade(q,response,variant),variant,mode:s.mode,hint:s.hint,reflection:document.getElementById('reflection')?.value||'',at:now.toISOString(),offset:now.getTimezoneOffset(),day:day(now.toISOString(),now.getTimezoneOffset())});
- data.events.push(e);s.results.push(e);const saved=save();main.querySelectorAll('[data-choice],[data-step],[data-fill],#response,#reflection,#undo,#hint,#check').forEach(el=>el.disabled=true);
+ data.events.push(e);s.results.push(e);const saved=save();main.querySelectorAll('[data-choice],[data-step],[data-fill],#response,#reflection,#undo,#hint,#unknown,#check').forEach(el=>el.disabled=true);
  const kanaOnly=q.type==='text'&&variant==='kanji'&&!e.correct&&grade(q,response,'normal');
  document.getElementById('feedback').innerHTML=`<div class="answerbox ${e.correct?'':'again'}"><h2>${e.correct?(q.course==='reason'?'並べ替え・穴埋めができたね！':'できたね！'):(kanaOnly?'読みは合っているよ。表記も確認しよう':'ここをいっしょに見てみよう')}</h2><p>あなたの答え：<b>${esc(displayAnswer(q,response))}</b></p><p>正しい答え：<b>${esc(q.answer)}</b></p><p>${esc(q.explanation)}</p>${q.course==='reason'?`<div class="note"><b>自分の説明を確かめよう（自動採点なし）</b><p>書いた文：${esc(e.reflection||'今回は入力していません。')}</p><p>重要語：${q.blanks.map(b=>esc(b.answer)).join('・')}<br>模範解答と比べて、理由やつながりを説明できたかな？上の正誤は並べ替え・穴埋めだけの結果です。</p></div>`:''}<small>${saved?'回答を保存しました':'回答は一時保持です。閉じる前にJSONを書き出してください。'}</small></div><button id="next" class="primary wide" style="margin-top:15px">${s.index+1===s.qs.length?'今回のふりかえり →':'次の問題へ →'}</button>`;
  document.getElementById('next').onclick=()=>{s.index++;if(s.index===s.qs.length)s.done=true;else prepare();quiz();main.focus();window.scrollTo(0,0);};document.getElementById('next').focus();
