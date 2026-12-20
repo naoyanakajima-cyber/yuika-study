@@ -771,7 +771,7 @@ function quiz() {
       <div><input id="numeric" inputmode="decimal" autocomplete="off" maxlength="60" aria-describedby="answer-unit"> <b id="answer-unit">${esc(q.answerUnit)}</b></div>`
       : `<div class="choices">${q.options.map((option, i) => `<button class="option" data-choice="${i}" aria-pressed="false">${esc(option)}</button>`).join('')}</div>`}
     <div id="error" role="alert"></div>
-    <div class="actions"><button class="primary" id="check">答え合わせ</button><button id="hint">ヒントを見る</button></div>
+    <div class="actions"><button class="primary" id="check">答え合わせ</button><button type="button" id="unknown">わからない</button><button id="hint">ヒントを見る</button></div>
     <p id="hintbox" class="note" hidden></p>
     <div id="feedback" aria-live="polite"></div>
     <div class="actions"><button id="end">今日はここまで</button></div>
@@ -793,36 +793,38 @@ function quiz() {
     hint.hidden = false;
     document.getElementById('hint').disabled = true;
   });
-  button('check', () => {
+  button('check', () => answer(false));
+  button('unknown', () => answer(true));
+  function answer(unknown) {
     if (check.disabled) return;
     // Match the science engine's decimal input convention, including full-width digits.
-    const raw = numeric ? input.value.normalize('NFKC').trim() : selection;
+    const raw = unknown ? 'わからない' : numeric ? input.value.normalize('NFKC').trim() : selection;
     const value = numeric && /^(?:\d+(?:\.\d*)?|\.\d+)$/.test(raw) ? Number(raw) : raw;
-    if (numeric ? typeof value !== 'number' || !Number.isFinite(value) : value === null) {
+    if (!unknown && (numeric ? typeof value !== 'number' || !Number.isFinite(value) : value === null)) {
       document.getElementById('error').textContent = numeric ? '0以上の数字を入力してね。' : '答えをひとつ選んでね。';
       return;
     }
     document.getElementById('error').textContent = '';
     const correct = value === q.answer;
-    const tag = correct ? '' : numeric ? q.wrongValues[value] ?? '計算・立式を見直す' : q.optionTags[value];
+    const tag = unknown ? 'わからない' : correct ? '' : numeric ? q.wrongValues[value] ?? '計算・立式を見直す' : q.optionTags[value];
     const unit = q.answerUnit || '';
-    const decimalHint = numeric && unit === 'm' && !Number.isInteger(value)
+    const decimalHint = !unknown && numeric && unit === 'm' && !Number.isInteger(value)
       ? '長さが小数になったら見直そう。' : '';
     const explanation = [q.explanation, !correct && q.pitfall, tag && `誤答タグ：${tag}`, decimalHint].filter(Boolean).join(' ');
-    run.answers.push({question: q.prompt, response: value + unit, expected: q.answer + unit,
+    run.answers.push({question: q.prompt, response: unknown ? value : value + unit, expected: q.answer + unit,
       explanation, correct, hint: hintUsed, mode: stageLabel()});
-    main.querySelectorAll('[data-choice],#numeric,#hint,#check').forEach(control => control.disabled = true);
+    main.querySelectorAll('[data-choice],#numeric,#hint,#unknown,#check').forEach(control => control.disabled = true);
     const complete = run.answers.length === run.questions.length;
     if (complete) report(false);
     document.getElementById('feedback').innerHTML = `<div class="note">
       <h2>${correct ? 'できたね！' : '考え方を確認しよう'}</h2>
-      <p>あなたの答え：<b>${esc(value)}${unit}</b><br>正しい答え：<b>${esc(q.answer)}${unit}</b></p>
+      <p>あなたの答え：<b>${esc(value)}${unknown?'':unit}</b><br>正しい答え：<b>${esc(q.answer)}${unit}</b></p>
       <ol>${q.steps.map(step => `<li>${esc(step)}</li>`).join('')}</ol>
       ${correct ? '' : `<p>${esc(q.pitfall)} ${esc(decimalHint)}</p><p>誤答タグ：${esc(tag)}</p>`}
       </div><button class="primary" id="next">${complete ? '今回のふりかえり' : '次の問題へ'}</button>`;
     button('next', complete ? result : quiz);
     document.getElementById('next').focus();
-  });
+  }
   if (input) input.onkeydown = event => {
     if (event.key === 'Enter' && !event.isComposing) check.click();
   };
