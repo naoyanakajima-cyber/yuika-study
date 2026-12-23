@@ -260,6 +260,14 @@ Safari/WebKit・iPad実機の確認は含みません。
 
 検証は `bash scripts/check_all.sh`（`tests/pulley_figure.py` を含む。答えは図の条件から独立に再計算）。再生成は `python scripts/pulley/embed.py` → `python scripts/history/embed.py` → `python scripts/design/build_summary.py` → `python scripts/design/embed.py` → `python scripts/parent/embed.py` の順です。Chromiumでの確認で、Safari／iPad実機は未確認です。
 
+## 理科「熱量と湿度の計算（図で解く）」（draft）
+
+理科一覧から開く32問です。530-32（4択と文章だけの計算）とは別の単元で、既存の問題ID・記録は変えません。選択肢はなく、すべて答えの数字を自分で入力します。温度変化のグラフ、段階の図、ビーカー、水蒸気の入れ物、飽和水蒸気量の表を自作SVGで付け、答え合わせ後は途中式を書き込んだ図に切り替わります。
+
+5段階（熱量のきほん6・段階をまたぐ熱量7・混ぜる計算6・水蒸気と湿度8・挑戦5）。`mistakes` は、よくあるまちがいの値を入れたときに出す一言で、表示だけに使います。採点・出題・保存・通知は既存の仕組みのままです。
+
+検証は `bash scripts/check_all.sh`（`tests/heat_figure.py` を含む。答えは図の条件から独立に再計算）。再生成は `python scripts/heat/embed.py` → `python scripts/history/embed.py` → `python scripts/design/build_summary.py` → `python scripts/design/embed.py` → `python scripts/parent/embed.py` の順です。Chromiumでの確認で、Safari／iPad実機は未確認です。
+
 ## 社会「江戸幕府の成立・幕藩体制・鎖国」
 
 `edo-review.html`。学習帳の社会一覧から開けます。年表10問・しくみ6問・外交6問の計22問です。文章はオリジナルで、肖像画・建物写真や教材の転載はありません。
