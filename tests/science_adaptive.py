@@ -103,8 +103,8 @@ try:
    const nonLever=QUESTIONS.filter(q=>q.unitId!=='rika-lever');
    assert(QUESTIONS.filter(q=>q.unitId==='rika-pulley-zu').length===29,'29 pulley figure questions');
    assert(QUESTIONS.filter(q=>q.unitId==='rika-heat-zu').length===32,'32 heat figure questions');
-   const prior=nonLever.filter(q=>!['rika-530-31','rika-530-32','rika-530-33','rika-pulley-zu','rika-heat-zu'].includes(q.unitId));
-   assert(nonLever.length-prior.length===85+29+32,'85 new science questions plus 29 pulley and 32 heat figure questions');
+   const prior=nonLever.filter(q=>!['rika-530-31','rika-530-32','rika-530-33','rika-pulley-zu','rika-heat-zu','rika-pulley-calc','rika-lever-calc'].includes(q.unitId));
+   assert(nonLever.length-prior.length===85+29+32+29+32,'85 new science questions plus 29 pulley, 32 heat, 29 pulley calculation and 32 lever calculation questions');
    assert(prior.filter(q=>q.id.startsWith('medaka-')).length===17&&prior.length===84,'17 medaka questions preserved');
    window.mk=(q,at,correct=false,hintUsed=false)=>{
     const response=correct?q.answer:q.type==='number'?q.answer+1:q.options.find(o=>o!==q.answer);

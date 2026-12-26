@@ -268,6 +268,16 @@ Safari/WebKit・iPad実機の確認は含みません。
 
 検証は `bash scripts/check_all.sh`（`tests/heat_figure.py` を含む。答えは図の条件から独立に再計算）。再生成は `python scripts/heat/embed.py` → `python scripts/history/embed.py` → `python scripts/design/build_summary.py` → `python scripts/design/embed.py` → `python scripts/parent/embed.py` の順です。Chromiumでの確認で、Safari／iPad実機は未確認です。
 
+## 理科「滑車と輪軸の計算」「てこの計算」（draft）
+
+理科一覧から開く2単元、計61問です。「滑車と輪軸の計算（長さ・滑車の重さ）」29問は、引く長さ・手の力からの逆算・重さのちがう滑車・3つの輪の輪軸を扱います。「てこの計算（棒の重さ・重心）」32問は、ばねばかり・棒の重さ・つり合わせる方法・2か所で支える棒・重心を扱います。どちらも基本から挑戦まで5段階で、3問を除き数字を自分で入力します。
+
+この2単元の単元練習だけは、基礎から順に出します（仮案：前回まちがえた問題を最大2問、次に新しい問題を番号順、最後に久しぶりの問題）。今日の5問など、ほかの出題は変えません。
+
+既存の問題ID・記録・採点・保存・通知は変えません。てこの図は `scripts/force/runtime.js`、滑車の図は `scripts/pulley/runtime.js` が描きます。`mistakes` は、よくあるまちがいの値を入れたときに出す一言で、表示だけに使います。
+
+検証は `bash scripts/check_all.sh`（`tests/force_figure.py` を含む。答えは図の条件から独立に再計算）。再生成は `python scripts/pulley/embed.py` → `python scripts/heat/embed.py` → `python scripts/force/embed.py` → `python scripts/history/embed.py` → `python scripts/design/build_summary.py` → `python scripts/design/embed.py` → `python scripts/parent/embed.py` の順です。Chromiumでの確認で、Safari／iPad実機は未確認です。
+
 ## 社会「江戸幕府の成立・幕藩体制・鎖国」
 
 `edo-review.html`。学習帳の社会一覧から開けます。年表10問・しくみ6問・外交6問の計22問です。文章はオリジナルで、肖像画・建物写真や教材の転載はありません。
