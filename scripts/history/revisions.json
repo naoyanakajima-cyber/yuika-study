@@ -12917,6 +12917,4209 @@
           }
         }
       }
+    ],
+    "pulley-calc-01": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "pulley-calc-01",
+          "subject": "理科",
+          "code": "pulley-calc",
+          "unitId": "rika-pulley-calc",
+          "unit": "滑車と輪軸の計算（長さ・滑車の重さ）",
+          "theme": "引く力",
+          "level": 1,
+          "conceptId": "pulley-calc-引く力",
+          "stage": 0,
+          "stageName": "力と引く長さ",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の滑車で160gのおもりを持ち上げるよ。手で引く力は何g？（滑車の重さは考えない。）",
+          "hint": "動く滑車を支えているひもは何本かな。",
+          "steps": [
+            "下の滑車は、おもりといっしょに動く動滑車。",
+            "動滑車は左右2本のひもで支えられている。",
+            "160÷2＝80g。上の定滑車は向きを変えるだけ。"
+          ],
+          "explanation": "下の滑車は、おもりといっしょに動く動滑車。 動滑車は左右2本のひもで支えられている。 160÷2＝80g。上の定滑車は向きを変えるだけ。",
+          "answer": 80,
+          "answerUnit": "g",
+          "mistakes": [
+            {
+              "value": 160,
+              "why": "下の動滑車を支えるひもは2本。1本あたりは半分になるよ。"
+            },
+            {
+              "value": 40,
+              "why": "上は定滑車だから、そこでは半分にならないよ。"
+            }
+          ],
+          "figure": {
+            "kind": "chain",
+            "load": 160,
+            "k": 1,
+            "wheel": 0,
+            "wheels": null,
+            "ask": "hand",
+            "forces": {
+              "ropes": [
+                80
+              ],
+              "hand": 80
+            }
+          }
+        }
+      }
+    ],
+    "pulley-calc-02": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "pulley-calc-02",
+          "subject": "理科",
+          "code": "pulley-calc",
+          "unitId": "rika-pulley-calc",
+          "unit": "滑車と輪軸の計算（長さ・滑車の重さ）",
+          "theme": "引く長さ",
+          "level": 1,
+          "conceptId": "pulley-calc-引く長さ",
+          "stage": 0,
+          "stageName": "力と引く長さ",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の滑車で、おもりを15cm上げるよ。手でひもを何cm引く？（滑車の重さは考えない。）",
+          "hint": "左右2本のひもが、どちらも15cmずつ短くなるよ。",
+          "steps": [
+            "おもりが15cm上がると、動滑車を支える左右のひもが15cmずつ短くなる。",
+            "短くなった分は、全部手で引く。",
+            "15×2＝30cm。力は半分、長さは2倍。"
+          ],
+          "explanation": "おもりが15cm上がると、動滑車を支える左右のひもが15cmずつ短くなる。 短くなった分は、全部手で引く。 15×2＝30cm。力は半分、長さは2倍。",
+          "answer": 30,
+          "answerUnit": "cm",
+          "mistakes": [
+            {
+              "value": 15,
+              "why": "ひもは2本とも短くなるよ。15cmが2本分。"
+            },
+            {
+              "value": 7.5,
+              "why": "半分になるのは力。引く長さは2倍になるよ。"
+            }
+          ],
+          "figure": {
+            "kind": "chain",
+            "load": 160,
+            "k": 1,
+            "wheel": 0,
+            "wheels": null,
+            "ask": "handMove",
+            "forces": {
+              "ropes": [
+                80
+              ],
+              "hand": 80
+            },
+            "lift": 15
+          }
+        }
+      }
+    ],
+    "pulley-calc-03": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "pulley-calc-03",
+          "subject": "理科",
+          "code": "pulley-calc",
+          "unitId": "rika-pulley-calc",
+          "unit": "滑車と輪軸の計算（長さ・滑車の重さ）",
+          "theme": "引く長さ",
+          "level": 1,
+          "conceptId": "pulley-calc-引く長さ",
+          "stage": 0,
+          "stageName": "力と引く長さ",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の滑車で、手でひもを50cm引いたよ。おもりは何cm上がる？（滑車の重さは考えない。）",
+          "hint": "引いた50cmは、2本のひもで分け合うよ。",
+          "steps": [
+            "引いた50cmの分だけ、動滑車を支える2本のひもが短くなる。",
+            "1本あたりは50÷2＝25cm。",
+            "おもりは25cm上がる。"
+          ],
+          "explanation": "引いた50cmの分だけ、動滑車を支える2本のひもが短くなる。 1本あたりは50÷2＝25cm。 おもりは25cm上がる。",
+          "answer": 25,
+          "answerUnit": "cm",
+          "mistakes": [
+            {
+              "value": 100,
+              "why": "手の長さから、おもりの長さを求めるときは「÷2」だよ。"
+            },
+            {
+              "value": 50,
+              "why": "定滑車だけなら50cm。動滑車があるので半分になるよ。"
+            }
+          ],
+          "figure": {
+            "kind": "chain",
+            "load": 160,
+            "k": 1,
+            "wheel": 0,
+            "wheels": null,
+            "ask": "loadMove",
+            "forces": {
+              "ropes": [
+                80
+              ],
+              "hand": 80
+            },
+            "pull": 50
+          }
+        }
+      }
+    ],
+    "pulley-calc-04": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "pulley-calc-04",
+          "subject": "理科",
+          "code": "pulley-calc",
+          "unitId": "rika-pulley-calc",
+          "unit": "滑車と輪軸の計算（長さ・滑車の重さ）",
+          "theme": "逆に求める",
+          "level": 1,
+          "conceptId": "pulley-calc-逆に求める",
+          "stage": 0,
+          "stageName": "力と引く長さ",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の滑車で、手で90gの力で引くとおもりを支えられたよ。おもりは何g？（滑車の重さは考えない。）",
+          "hint": "動滑車を支える2本のひもは、どちらも90gだよ。",
+          "steps": [
+            "1本のひもは、どこでも同じ力。だから2本とも90g。",
+            "2本で支えているので、90×2＝180g。"
+          ],
+          "explanation": "1本のひもは、どこでも同じ力。だから2本とも90g。 2本で支えているので、90×2＝180g。",
+          "answer": 180,
+          "answerUnit": "g",
+          "mistakes": [
+            {
+              "value": 45,
+              "why": "手の力はおもりの半分。おもりは手の力より重いよ。"
+            },
+            {
+              "value": 90,
+              "why": "90gのひもが2本で支えているよ。"
+            }
+          ],
+          "figure": {
+            "kind": "chain",
+            "load": 180,
+            "k": 1,
+            "wheel": 0,
+            "wheels": null,
+            "ask": "load",
+            "forces": {
+              "ropes": [
+                90
+              ],
+              "hand": 90
+            },
+            "showHand": true
+          }
+        }
+      }
+    ],
+    "pulley-calc-05": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "pulley-calc-05",
+          "subject": "理科",
+          "code": "pulley-calc",
+          "unitId": "rika-pulley-calc",
+          "unit": "滑車と輪軸の計算（長さ・滑車の重さ）",
+          "theme": "引く長さ",
+          "level": 1,
+          "conceptId": "pulley-calc-引く長さ",
+          "stage": 0,
+          "stageName": "力と引く長さ",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図のように、別々のひもで動滑車を2個つないだよ。手でひもを60cm引くと、おもりは何cm上がる？（滑車の重さは考えない。）",
+          "hint": "上の動滑車が何cm上がるかを、先に考えよう。",
+          "steps": [
+            "上の動滑車が上がる長さは60÷2＝30cm。",
+            "下の動滑車は、そのまた半分で30÷2＝15cm。",
+            "おもりは15cm上がる。"
+          ],
+          "explanation": "上の動滑車が上がる長さは60÷2＝30cm。 下の動滑車は、そのまた半分で30÷2＝15cm。 おもりは15cm上がる。",
+          "answer": 15,
+          "answerUnit": "cm",
+          "mistakes": [
+            {
+              "value": 30,
+              "why": "30cmは上の動滑車が上がる長さ。下の動滑車でもう1回÷2しよう。"
+            },
+            {
+              "value": 240,
+              "why": "手の長さから求めるときはわり算だよ。"
+            }
+          ],
+          "figure": {
+            "kind": "chain",
+            "load": 160,
+            "k": 2,
+            "wheel": 0,
+            "wheels": null,
+            "ask": "loadMove",
+            "forces": {
+              "ropes": [
+                80,
+                40
+              ],
+              "hand": 40
+            },
+            "pull": 60
+          }
+        }
+      }
+    ],
+    "pulley-calc-06": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "pulley-calc-06",
+          "subject": "理科",
+          "code": "pulley-calc",
+          "unitId": "rika-pulley-calc",
+          "unit": "滑車と輪軸の計算（長さ・滑車の重さ）",
+          "theme": "ひもの本数",
+          "level": 1,
+          "conceptId": "pulley-calc-ひもの本数",
+          "stage": 1,
+          "stageName": "1本のひも",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図は1本のひもでできた組み合わせ滑車だよ。下の動滑車を支えているひもは何本？",
+          "hint": "下の太い線から上へのびるひもだけを数えよう。",
+          "steps": [
+            "下のわく（太い線）のところで、横にまっすぐ切ると考える。",
+            "下のわくを上に引いているひもは3本。",
+            "手で引くひもは、下のわくを支えていないので数えない。"
+          ],
+          "explanation": "下のわく（太い線）のところで、横にまっすぐ切ると考える。 下のわくを上に引いているひもは3本。 手で引くひもは、下のわくを支えていないので数えない。",
+          "answer": 3,
+          "answerUnit": "本",
+          "mistakes": [
+            {
+              "value": 4,
+              "why": "手で引くひもは、おもりを支えていないので数えないよ。"
+            },
+            {
+              "value": 2,
+              "why": "下のわくに直接結ばれたひもも、おもりを支えているよ。"
+            }
+          ],
+          "figure": {
+            "kind": "block",
+            "load": 150,
+            "n": 3,
+            "frame": 0,
+            "ask": "count",
+            "forces": {
+              "rope": 50,
+              "hand": 50
+            }
+          }
+        }
+      }
+    ],
+    "pulley-calc-07": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "pulley-calc-07",
+          "subject": "理科",
+          "code": "pulley-calc",
+          "unitId": "rika-pulley-calc",
+          "unit": "滑車と輪軸の計算（長さ・滑車の重さ）",
+          "theme": "逆に求める",
+          "level": 1,
+          "conceptId": "pulley-calc-逆に求める",
+          "stage": 1,
+          "stageName": "1本のひも",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の組み合わせ滑車は1本のひもでできているよ。手で引く力が50gのとき、支えられるおもりは何g？（滑車の重さは考えない。）",
+          "hint": "下のわくを支えるひもの本数を数えよう。",
+          "steps": [
+            "下のわくを支えるひもは3本。",
+            "1本のひもなので、3本とも50g。",
+            "50×3＝150g。"
+          ],
+          "explanation": "下のわくを支えるひもは3本。 1本のひもなので、3本とも50g。 50×3＝150g。",
+          "answer": 150,
+          "answerUnit": "g",
+          "mistakes": [
+            {
+              "value": 200,
+              "why": "手で引くひもまで数えていないかな？ 支えているのは3本。"
+            },
+            {
+              "value": 100,
+              "why": "下のわくを支えるひもは3本あるよ。"
+            }
+          ],
+          "figure": {
+            "kind": "block",
+            "load": 150,
+            "n": 3,
+            "frame": 0,
+            "ask": "load",
+            "forces": {
+              "rope": 50,
+              "hand": 50
+            },
+            "showHand": true
+          }
+        }
+      }
+    ],
+    "pulley-calc-08": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "pulley-calc-08",
+          "subject": "理科",
+          "code": "pulley-calc",
+          "unitId": "rika-pulley-calc",
+          "unit": "滑車と輪軸の計算（長さ・滑車の重さ）",
+          "theme": "逆に求める",
+          "level": 1,
+          "conceptId": "pulley-calc-逆に求める",
+          "stage": 1,
+          "stageName": "1本のひも",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の組み合わせ滑車は1本のひもでできているよ。手で引く力が90gのとき、支えられるおもりは何g？（滑車の重さは考えない。）",
+          "hint": "まず、下のわくを支えるひもの本数を図に書きこもう。",
+          "steps": [
+            "下のわくを支えるひもは4本。",
+            "1本のひもなので、4本とも90g。",
+            "90×4＝360g。"
+          ],
+          "explanation": "下のわくを支えるひもは4本。 1本のひもなので、4本とも90g。 90×4＝360g。",
+          "answer": 360,
+          "answerUnit": "g",
+          "mistakes": [
+            {
+              "value": 450,
+              "why": "5本と数えていないかな？ 手で引くひもは数えないよ。"
+            },
+            {
+              "value": 270,
+              "why": "支えるひもは3本ではなく4本。はしから順に数えよう。"
+            },
+            {
+              "value": 22.5,
+              "why": "おもりは手の力より重いよ。かけ算にしよう。"
+            }
+          ],
+          "figure": {
+            "kind": "block",
+            "load": 360,
+            "n": 4,
+            "frame": 0,
+            "ask": "load",
+            "forces": {
+              "rope": 90,
+              "hand": 90
+            },
+            "showHand": true
+          }
+        }
+      }
+    ],
+    "pulley-calc-09": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "pulley-calc-09",
+          "subject": "理科",
+          "code": "pulley-calc",
+          "unitId": "rika-pulley-calc",
+          "unit": "滑車と輪軸の計算（長さ・滑車の重さ）",
+          "theme": "引く長さ",
+          "level": 1,
+          "conceptId": "pulley-calc-引く長さ",
+          "stage": 1,
+          "stageName": "1本のひも",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の組み合わせ滑車で、手でひもを28cm引くと、おもりは何cm上がる？（滑車の重さは考えない。）",
+          "hint": "引いた28cmを、支えているひもの本数で分けよう。",
+          "steps": [
+            "下のわくを支えるひもは4本。",
+            "引いた28cmを、4本が同じ長さずつ分け合って短くなる。",
+            "28÷4＝7cm。"
+          ],
+          "explanation": "下のわくを支えるひもは4本。 引いた28cmを、4本が同じ長さずつ分け合って短くなる。 28÷4＝7cm。",
+          "answer": 7,
+          "answerUnit": "cm",
+          "mistakes": [
+            {
+              "value": 112,
+              "why": "手の方が長く動くよ。おもりの長さはわり算。"
+            },
+            {
+              "value": 14,
+              "why": "支えるひもは2本ではなく4本だよ。"
+            },
+            {
+              "value": 5.6,
+              "why": "手で引くひもは数えないよ。"
+            }
+          ],
+          "figure": {
+            "kind": "block",
+            "load": 360,
+            "n": 4,
+            "frame": 0,
+            "ask": "loadMove",
+            "forces": {
+              "rope": 90,
+              "hand": 90
+            },
+            "pull": 28
+          }
+        }
+      }
+    ],
+    "pulley-calc-10": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "pulley-calc-10",
+          "subject": "理科",
+          "code": "pulley-calc",
+          "unitId": "rika-pulley-calc",
+          "unit": "滑車と輪軸の計算（長さ・滑車の重さ）",
+          "theme": "引く長さ",
+          "level": 1,
+          "conceptId": "pulley-calc-引く長さ",
+          "stage": 1,
+          "stageName": "1本のひも",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の組み合わせ滑車で、おもりを12cm上げるよ。手でひもを何cm引く？（滑車の重さは考えない。）",
+          "hint": "支えているひもの1本1本が、12cmずつ短くなるよ。",
+          "steps": [
+            "下のわくを支えるひもは3本。",
+            "3本とも12cmずつ短くなる。",
+            "12×3＝36cm。"
+          ],
+          "explanation": "下のわくを支えるひもは3本。 3本とも12cmずつ短くなる。 12×3＝36cm。",
+          "answer": 36,
+          "answerUnit": "cm",
+          "mistakes": [
+            {
+              "value": 4,
+              "why": "力は1/3になるけれど、長さは3倍だよ。"
+            },
+            {
+              "value": 48,
+              "why": "手で引くひもは数えないよ。支えているのは3本。"
+            },
+            {
+              "value": 24,
+              "why": "下のわくを支えるひもは3本あるよ。"
+            }
+          ],
+          "figure": {
+            "kind": "block",
+            "load": 150,
+            "n": 3,
+            "frame": 0,
+            "ask": "handMove",
+            "forces": {
+              "rope": 50,
+              "hand": 50
+            },
+            "lift": 12
+          }
+        }
+      }
+    ],
+    "pulley-calc-11": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "pulley-calc-11",
+          "subject": "理科",
+          "code": "pulley-calc",
+          "unitId": "rika-pulley-calc",
+          "unit": "滑車と輪軸の計算（長さ・滑車の重さ）",
+          "theme": "わくの重さ",
+          "level": 1,
+          "conceptId": "pulley-calc-わくの重さ",
+          "stage": 1,
+          "stageName": "1本のひも",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の組み合わせ滑車は、下のわくと動滑車を合わせて40gあるよ。200gのおもりを持ち上げるとき、手で引く力は何g？",
+          "hint": "手で持ち上げるのは、おもりだけかな。",
+          "steps": [
+            "持ち上げるのは、おもりと下のわく。200＋40＝240g。",
+            "下のわくを支えるひもは4本。",
+            "240÷4＝60g。"
+          ],
+          "explanation": "持ち上げるのは、おもりと下のわく。200＋40＝240g。 下のわくを支えるひもは4本。 240÷4＝60g。",
+          "answer": 60,
+          "answerUnit": "g",
+          "mistakes": [
+            {
+              "value": 50,
+              "why": "下のわくと動滑車の40gも、いっしょに持ち上げるよ。"
+            },
+            {
+              "value": 90,
+              "why": "40gも4本のひもで分け合うよ。先にたしてからわろう。"
+            },
+            {
+              "value": 48,
+              "why": "手で引くひもは数えないよ。4でわろう。"
+            }
+          ],
+          "figure": {
+            "kind": "block",
+            "load": 200,
+            "n": 4,
+            "frame": 40,
+            "ask": "hand",
+            "forces": {
+              "rope": 60,
+              "hand": 60
+            }
+          }
+        }
+      }
+    ],
+    "pulley-calc-12": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "pulley-calc-12",
+          "subject": "理科",
+          "code": "pulley-calc",
+          "unitId": "rika-pulley-calc",
+          "unit": "滑車と輪軸の計算（長さ・滑車の重さ）",
+          "theme": "滑車の重さ",
+          "level": 1,
+          "conceptId": "pulley-calc-滑車の重さ",
+          "stage": 2,
+          "stageName": "滑車の重さ",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の動滑車は40gだよ。160gのおもりを持ち上げるとき、手で引く力は何g？",
+          "hint": "先にたしてから、2でわろう。",
+          "steps": [
+            "動滑車もいっしょに持ち上げる。160＋40＝200g。",
+            "左右2本のひもで支える。",
+            "200÷2＝100g。"
+          ],
+          "explanation": "動滑車もいっしょに持ち上げる。160＋40＝200g。 左右2本のひもで支える。 200÷2＝100g。",
+          "answer": 100,
+          "answerUnit": "g",
+          "mistakes": [
+            {
+              "value": 80,
+              "why": "動滑車の40gを忘れていないかな？"
+            },
+            {
+              "value": 120,
+              "why": "40gも2本のひもで分け合うよ。先にたして、あとで÷2。"
+            }
+          ],
+          "figure": {
+            "kind": "chain",
+            "load": 160,
+            "k": 1,
+            "wheel": 0,
+            "wheels": [
+              40
+            ],
+            "ask": "hand",
+            "forces": {
+              "ropes": [
+                100
+              ],
+              "hand": 100
+            }
+          }
+        }
+      }
+    ],
+    "pulley-calc-13": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "pulley-calc-13",
+          "subject": "理科",
+          "code": "pulley-calc",
+          "unitId": "rika-pulley-calc",
+          "unit": "滑車と輪軸の計算（長さ・滑車の重さ）",
+          "theme": "滑車の重さ",
+          "level": 1,
+          "conceptId": "pulley-calc-滑車の重さ",
+          "stage": 2,
+          "stageName": "滑車の重さ",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の定滑車は30g、動滑車は20gだよ。120gのおもりを持ち上げるとき、手で引く力は何g？",
+          "hint": "天井についた滑車の重さは、だれが支えているかな。",
+          "steps": [
+            "定滑車の30gは天井が支えているので、手の力には関係しない。",
+            "持ち上げるのは120＋20＝140g。",
+            "140÷2＝70g。"
+          ],
+          "explanation": "定滑車の30gは天井が支えているので、手の力には関係しない。 持ち上げるのは120＋20＝140g。 140÷2＝70g。",
+          "answer": 70,
+          "answerUnit": "g",
+          "mistakes": [
+            {
+              "value": 85,
+              "why": "定滑車の30gは天井が支えているので、たさないよ。"
+            },
+            {
+              "value": 60,
+              "why": "動滑車の20gはいっしょに持ち上げるよ。"
+            },
+            {
+              "value": 75,
+              "why": "たすのは定滑車の30gではなく、動滑車の20gだよ。"
+            }
+          ],
+          "figure": {
+            "kind": "chain",
+            "load": 120,
+            "k": 1,
+            "wheel": 0,
+            "wheels": [
+              20
+            ],
+            "ask": "hand",
+            "forces": {
+              "ropes": [
+                70
+              ],
+              "hand": 70
+            },
+            "fixedWheel": 30
+          }
+        }
+      }
+    ],
+    "pulley-calc-14": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "pulley-calc-14",
+          "subject": "理科",
+          "code": "pulley-calc",
+          "unitId": "rika-pulley-calc",
+          "unit": "滑車と輪軸の計算（長さ・滑車の重さ）",
+          "theme": "重さのちがう滑車",
+          "level": 1,
+          "conceptId": "pulley-calc-重さのちがう滑車",
+          "stage": 2,
+          "stageName": "滑車の重さ",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の下の動滑車は30g、上の動滑車は20gだよ。130gのおもりを持ち上げるとき、手で引く力は何g？",
+          "hint": "下から1個ずつ「たして÷2」をしよう。",
+          "steps": [
+            "下の動滑車：（130＋30）÷2＝80g。",
+            "上の動滑車は、下からの80gと自分の20gを支える。",
+            "上の動滑車：（80＋20）÷2＝50g。"
+          ],
+          "explanation": "下の動滑車：（130＋30）÷2＝80g。 上の動滑車は、下からの80gと自分の20gを支える。 上の動滑車：（80＋20）÷2＝50g。",
+          "answer": 50,
+          "answerUnit": "g",
+          "mistakes": [
+            {
+              "value": 32.5,
+              "why": "動滑車の重さを、1個ごとにたすのを忘れていないかな？"
+            },
+            {
+              "value": 45,
+              "why": "重さを最初に全部まとめてたすと合わないよ。下から1個ずつ。"
+            },
+            {
+              "value": 40,
+              "why": "上の動滑車の20gもたしてから÷2しよう。"
+            }
+          ],
+          "figure": {
+            "kind": "chain",
+            "load": 130,
+            "k": 2,
+            "wheel": 0,
+            "wheels": [
+              30,
+              20
+            ],
+            "ask": "hand",
+            "forces": {
+              "ropes": [
+                80,
+                50
+              ],
+              "hand": 50
+            }
+          }
+        }
+      }
+    ],
+    "pulley-calc-15": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "pulley-calc-15",
+          "subject": "理科",
+          "code": "pulley-calc",
+          "unitId": "rika-pulley-calc",
+          "unit": "滑車と輪軸の計算（長さ・滑車の重さ）",
+          "theme": "重さのちがう滑車",
+          "level": 1,
+          "conceptId": "pulley-calc-重さのちがう滑車",
+          "stage": 2,
+          "stageName": "滑車の重さ",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の下の動滑車は20g、中は40g、上は20gだよ。140gのおもりを持ち上げるとき、手で引く力は何g？",
+          "hint": "それぞれのひもの力を、図に書きこみながら下から進もう。",
+          "steps": [
+            "下の動滑車：（140＋20）÷2＝80g。",
+            "中の動滑車：（80＋40）÷2＝60g。",
+            "上の動滑車：（60＋20）÷2＝40g。"
+          ],
+          "explanation": "下の動滑車：（140＋20）÷2＝80g。 中の動滑車：（80＋40）÷2＝60g。 上の動滑車：（60＋20）÷2＝40g。",
+          "answer": 40,
+          "answerUnit": "g",
+          "mistakes": [
+            {
+              "value": 17.5,
+              "why": "÷2だけを3回していないかな？ 滑車の重さを、毎回先にたそう。"
+            },
+            {
+              "value": 27.5,
+              "why": "滑車の重さは、最初にまとめてではなく1個ずつたそう。"
+            },
+            {
+              "value": 30,
+              "why": "いちばん上の動滑車の20gもたそう。"
+            }
+          ],
+          "figure": {
+            "kind": "chain",
+            "load": 140,
+            "k": 3,
+            "wheel": 0,
+            "wheels": [
+              20,
+              40,
+              20
+            ],
+            "ask": "hand",
+            "forces": {
+              "ropes": [
+                80,
+                60,
+                40
+              ],
+              "hand": 40
+            }
+          }
+        }
+      }
+    ],
+    "pulley-calc-16": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "pulley-calc-16",
+          "subject": "理科",
+          "code": "pulley-calc",
+          "unitId": "rika-pulley-calc",
+          "unit": "滑車と輪軸の計算（長さ・滑車の重さ）",
+          "theme": "引く長さ",
+          "level": 1,
+          "conceptId": "pulley-calc-引く長さ",
+          "stage": 2,
+          "stageName": "滑車の重さ",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の下の動滑車は20g、中は40g、上は20gだよ。おもりを6cm上げるには、手でひもを何cm引く？",
+          "hint": "長さを考えるとき、滑車の重さは関係あるかな。",
+          "steps": [
+            "引く長さに、滑車の重さは関係しない。",
+            "動滑車1個ごとに、引く長さは2倍になる。",
+            "6×2×2×2＝48cm。"
+          ],
+          "explanation": "引く長さに、滑車の重さは関係しない。 動滑車1個ごとに、引く長さは2倍になる。 6×2×2×2＝48cm。",
+          "answer": 48,
+          "answerUnit": "cm",
+          "mistakes": [
+            {
+              "value": 36,
+              "why": "2倍を3回だから、6倍ではなく8倍だよ。"
+            },
+            {
+              "value": 18,
+              "why": "1個ごとに「2倍」。3倍ではないよ。"
+            },
+            {
+              "value": 24,
+              "why": "動滑車は3個。2倍を3回しよう。"
+            }
+          ],
+          "figure": {
+            "kind": "chain",
+            "load": 140,
+            "k": 3,
+            "wheel": 0,
+            "wheels": [
+              20,
+              40,
+              20
+            ],
+            "ask": "handMove",
+            "forces": {
+              "ropes": [
+                80,
+                60,
+                40
+              ],
+              "hand": 40
+            },
+            "lift": 6
+          }
+        }
+      }
+    ],
+    "pulley-calc-17": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "pulley-calc-17",
+          "subject": "理科",
+          "code": "pulley-calc",
+          "unitId": "rika-pulley-calc",
+          "unit": "滑車と輪軸の計算（長さ・滑車の重さ）",
+          "theme": "逆に求める",
+          "level": 2,
+          "conceptId": "pulley-calc-逆に求める",
+          "stage": 2,
+          "stageName": "滑車の重さ",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の下の動滑車は20g、上は40gだよ。手で引く力が45gのとき、支えられるおもりは何g？",
+          "hint": "手のほうから「2倍して、滑車の重さをひく」と進もう。",
+          "steps": [
+            "上の動滑車を支える力は45×2＝90g。",
+            "そのうち滑車が40gなので、下へ伝わるのは90−40＝50g。",
+            "下の動滑車を支える力は50×2＝100g。",
+            "滑車の20gをひいて、100−20＝80g。"
+          ],
+          "explanation": "上の動滑車を支える力は45×2＝90g。 そのうち滑車が40gなので、下へ伝わるのは90−40＝50g。 下の動滑車を支える力は50×2＝100g。 滑車の20gをひいて、100−20＝80g。",
+          "answer": 80,
+          "answerUnit": "g",
+          "mistakes": [
+            {
+              "value": 180,
+              "why": "2倍するたびに、滑車の重さをひこう。"
+            },
+            {
+              "value": 120,
+              "why": "滑車の重さは最後にまとめてではなく、1個ずつひこう。"
+            }
+          ],
+          "figure": {
+            "kind": "chain",
+            "load": 80,
+            "k": 2,
+            "wheel": 0,
+            "wheels": [
+              20,
+              40
+            ],
+            "ask": "load",
+            "forces": {
+              "ropes": [
+                50,
+                45
+              ],
+              "hand": 45
+            },
+            "showHand": true
+          }
+        }
+      }
+    ],
+    "pulley-calc-18": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "pulley-calc-18",
+          "subject": "理科",
+          "code": "pulley-calc",
+          "unitId": "rika-pulley-calc",
+          "unit": "滑車と輪軸の計算（長さ・滑車の重さ）",
+          "theme": "つり合い",
+          "level": 1,
+          "conceptId": "pulley-calc-つり合い",
+          "stage": 3,
+          "stageName": "輪軸",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の輪軸で、半径10cmの輪に240gのおもりをつけたよ。半径30cmの輪のひもを手で何gの力で引くとつり合う？",
+          "hint": "力×半径が、左右で等しくなるよ。",
+          "steps": [
+            "右に回すはたらき：240×10＝2400。",
+            "左も2400になればよいので、□×30＝2400。",
+            "2400÷30＝80g。"
+          ],
+          "explanation": "右に回すはたらき：240×10＝2400。 左も2400になればよいので、□×30＝2400。 2400÷30＝80g。",
+          "answer": 80,
+          "answerUnit": "g",
+          "mistakes": [
+            {
+              "value": 720,
+              "why": "大きい輪は小さい力でよいよ。3倍ではなく1/3。"
+            },
+            {
+              "value": 240,
+              "why": "輪の半径がちがうので、同じ力ではつり合わないよ。"
+            }
+          ],
+          "figure": {
+            "kind": "wheel",
+            "ask": "load",
+            "wheels": [
+              {
+                "r": 30,
+                "side": "left",
+                "load": null,
+                "hand": true
+              },
+              {
+                "r": 10,
+                "side": "right",
+                "load": 240
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "pulley-calc-19": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "pulley-calc-19",
+          "subject": "理科",
+          "code": "pulley-calc",
+          "unitId": "rika-pulley-calc",
+          "unit": "滑車と輪軸の計算（長さ・滑車の重さ）",
+          "theme": "動く長さ",
+          "level": 1,
+          "conceptId": "pulley-calc-動く長さ",
+          "stage": 3,
+          "stageName": "輪軸",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の輪軸で、半径10cmの輪のおもりを12cm上げるよ。半径30cmの輪のひもを何cm引く？",
+          "hint": "2つの輪は同じ角度だけ回るよ。大きい輪のひもはどうなるかな。",
+          "steps": [
+            "動く長さの比は、半径の比と同じ。",
+            "30÷10＝3倍。",
+            "12×3＝36cm。"
+          ],
+          "explanation": "動く長さの比は、半径の比と同じ。 30÷10＝3倍。 12×3＝36cm。",
+          "answer": 36,
+          "answerUnit": "cm",
+          "mistakes": [
+            {
+              "value": 4,
+              "why": "力は1/3だけど、動く長さは3倍だよ。"
+            },
+            {
+              "value": 12,
+              "why": "同じ角度だけ回っても、大きい輪のほうがひもは長く動くよ。"
+            }
+          ],
+          "figure": {
+            "kind": "wheel",
+            "ask": "move",
+            "wheels": [
+              {
+                "r": 30,
+                "side": "left",
+                "load": 80,
+                "hand": true,
+                "move": "?"
+              },
+              {
+                "r": 10,
+                "side": "right",
+                "load": 240,
+                "move": 12
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "pulley-calc-20": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "pulley-calc-20",
+          "subject": "理科",
+          "code": "pulley-calc",
+          "unitId": "rika-pulley-calc",
+          "unit": "滑車と輪軸の計算（長さ・滑車の重さ）",
+          "theme": "動く長さ",
+          "level": 1,
+          "conceptId": "pulley-calc-動く長さ",
+          "stage": 3,
+          "stageName": "輪軸",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の輪軸で、半径30cmの輪のひもを手で45cm引いたよ。半径10cmの輪のおもりは何cm上がる？",
+          "hint": "小さい輪のほうが、ひもの動きは短いよ。",
+          "steps": [
+            "動く長さの比は、半径の比と同じで30：10＝3：1。",
+            "45÷3＝15cm。"
+          ],
+          "explanation": "動く長さの比は、半径の比と同じで30：10＝3：1。 45÷3＝15cm。",
+          "answer": 15,
+          "answerUnit": "cm",
+          "mistakes": [
+            {
+              "value": 135,
+              "why": "小さい輪のほうが動く長さは短いよ。"
+            },
+            {
+              "value": 45,
+              "why": "輪の大きさがちがうので、動く長さもちがうよ。"
+            }
+          ],
+          "figure": {
+            "kind": "wheel",
+            "ask": "move",
+            "wheels": [
+              {
+                "r": 30,
+                "side": "left",
+                "load": 80,
+                "hand": true,
+                "move": -45
+              },
+              {
+                "r": 10,
+                "side": "right",
+                "load": 240,
+                "move": "?"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "pulley-calc-21": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "pulley-calc-21",
+          "subject": "理科",
+          "code": "pulley-calc",
+          "unitId": "rika-pulley-calc",
+          "unit": "滑車と輪軸の計算（長さ・滑車の重さ）",
+          "theme": "3つの輪",
+          "level": 1,
+          "conceptId": "pulley-calc-3つの輪",
+          "stage": 3,
+          "stageName": "輪軸",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の輪軸には輪が3つあるよ。右側の半径20cmの輪に60g、半径10cmの輪に300gのおもりをつけた。左の半径30cmの輪のひもを何gの力で引くとつり合う？",
+          "hint": "同じ向きに回すはたらきは、たし算しよう。",
+          "steps": [
+            "右に回すはたらき：60×20＋300×10＝1200＋3000＝4200。",
+            "左も4200になればよいので、□×30＝4200。",
+            "4200÷30＝140g。"
+          ],
+          "explanation": "右に回すはたらき：60×20＋300×10＝1200＋3000＝4200。 左も4200になればよいので、□×30＝4200。 4200÷30＝140g。",
+          "answer": 140,
+          "answerUnit": "g",
+          "mistakes": [
+            {
+              "value": 100,
+              "why": "60gのおもりも、右に回すはたらきをしているよ。"
+            },
+            {
+              "value": 360,
+              "why": "重さをたすだけではだめ。それぞれ半径をかけよう。"
+            },
+            {
+              "value": 60,
+              "why": "おもりは2つとも右側。ひき算ではなくたし算だよ。"
+            }
+          ],
+          "figure": {
+            "kind": "wheel",
+            "ask": "load",
+            "wheels": [
+              {
+                "r": 30,
+                "side": "left",
+                "load": null,
+                "hand": true
+              },
+              {
+                "r": 20,
+                "side": "right",
+                "load": 60
+              },
+              {
+                "r": 10,
+                "side": "right",
+                "load": 300
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "pulley-calc-22": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "pulley-calc-22",
+          "subject": "理科",
+          "code": "pulley-calc",
+          "unitId": "rika-pulley-calc",
+          "unit": "滑車と輪軸の計算（長さ・滑車の重さ）",
+          "theme": "3つの輪",
+          "level": 1,
+          "conceptId": "pulley-calc-3つの輪",
+          "stage": 3,
+          "stageName": "輪軸",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の輪軸には輪が3つあるよ。半径10cmの輪のおもりを8cm上げるとき、半径30cmの輪のひもを何cm引く？",
+          "hint": "見るのは、半径10cmと30cmの輪だけだよ。",
+          "steps": [
+            "3つの輪はいっしょに同じ角度だけ回る。",
+            "半径10cmと30cmをくらべると3倍。",
+            "8×3＝24cm。"
+          ],
+          "explanation": "3つの輪はいっしょに同じ角度だけ回る。 半径10cmと30cmをくらべると3倍。 8×3＝24cm。",
+          "answer": 24,
+          "answerUnit": "cm",
+          "mistakes": [
+            {
+              "value": 12,
+              "why": "くらべる輪は半径30cmと10cm。20cmの輪ではないよ。"
+            },
+            {
+              "value": 16,
+              "why": "それは半径20cmの輪が動く長さだよ。"
+            }
+          ],
+          "figure": {
+            "kind": "wheel",
+            "ask": "move",
+            "wheels": [
+              {
+                "r": 30,
+                "side": "left",
+                "load": 140,
+                "hand": true,
+                "move": "?"
+              },
+              {
+                "r": 20,
+                "side": "right",
+                "load": 60
+              },
+              {
+                "r": 10,
+                "side": "right",
+                "load": 300,
+                "move": 8
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "pulley-calc-23": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "pulley-calc-23",
+          "subject": "理科",
+          "code": "pulley-calc",
+          "unitId": "rika-pulley-calc",
+          "unit": "滑車と輪軸の計算（長さ・滑車の重さ）",
+          "theme": "3つの輪",
+          "level": 1,
+          "conceptId": "pulley-calc-3つの輪",
+          "stage": 3,
+          "stageName": "輪軸",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の輪軸で、半径10cmの輪のおもりが8cm上がったよ。このとき、半径20cmの輪のおもりは何cm上がる？",
+          "hint": "同じ右側なので、動く向きは同じだよ。",
+          "steps": [
+            "どちらも右側なので、いっしょに上がる。",
+            "半径20cmは10cmの2倍。",
+            "8×2＝16cm。"
+          ],
+          "explanation": "どちらも右側なので、いっしょに上がる。 半径20cmは10cmの2倍。 8×2＝16cm。",
+          "answer": 16,
+          "answerUnit": "cm",
+          "mistakes": [
+            {
+              "value": 8,
+              "why": "輪の半径がちがうので、動く長さもちがうよ。"
+            },
+            {
+              "value": 4,
+              "why": "大きい輪のほうが長く動くよ。"
+            },
+            {
+              "value": 24,
+              "why": "それは半径30cmの輪が動く長さだよ。"
+            }
+          ],
+          "figure": {
+            "kind": "wheel",
+            "ask": "move",
+            "wheels": [
+              {
+                "r": 30,
+                "side": "left",
+                "load": 140,
+                "hand": true
+              },
+              {
+                "r": 20,
+                "side": "right",
+                "load": 60,
+                "move": "?"
+              },
+              {
+                "r": 10,
+                "side": "right",
+                "load": 300,
+                "move": 8
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "pulley-calc-24": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "pulley-calc-24",
+          "subject": "理科",
+          "code": "pulley-calc",
+          "unitId": "rika-pulley-calc",
+          "unit": "滑車と輪軸の計算（長さ・滑車の重さ）",
+          "theme": "左右に分かれる",
+          "level": 1,
+          "conceptId": "pulley-calc-左右に分かれる",
+          "stage": 3,
+          "stageName": "輪軸",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の輪軸には輪が3つあるよ。右の半径10cmの輪に300g、左の半径20cmの輪に60gのおもりをつけた。左の半径30cmの輪のひもを何gの力で引くとつり合う？",
+          "hint": "60gのおもりは、手を手伝う向き？ じゃまする向き？",
+          "steps": [
+            "右に回すはたらき：300×10＝3000。",
+            "左のおもりのはたらき：60×20＝1200。",
+            "手で足りない分は3000−1200＝1800。",
+            "1800÷30＝60g。"
+          ],
+          "explanation": "右に回すはたらき：300×10＝3000。 左のおもりのはたらき：60×20＝1200。 手で足りない分は3000−1200＝1800。 1800÷30＝60g。",
+          "answer": 60,
+          "answerUnit": "g",
+          "mistakes": [
+            {
+              "value": 140,
+              "why": "60gのおもりは左側。手を手伝っているので、ひき算だよ。"
+            },
+            {
+              "value": 100,
+              "why": "左にある60gのおもりも、左に回すはたらきをしているよ。"
+            }
+          ],
+          "figure": {
+            "kind": "wheel",
+            "ask": "load",
+            "wheels": [
+              {
+                "r": 30,
+                "side": "left",
+                "load": null,
+                "hand": true
+              },
+              {
+                "r": 20,
+                "side": "left",
+                "load": 60
+              },
+              {
+                "r": 10,
+                "side": "right",
+                "load": 300
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "pulley-calc-25": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "pulley-calc-25",
+          "subject": "理科",
+          "code": "pulley-calc",
+          "unitId": "rika-pulley-calc",
+          "unit": "滑車と輪軸の計算（長さ・滑車の重さ）",
+          "theme": "天井にかかる力",
+          "level": 2,
+          "conceptId": "pulley-calc-天井にかかる力",
+          "stage": 4,
+          "stageName": "挑戦",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の動滑車はどちらも20gで、定滑車の重さは考えないよ。100gのおもりを支えるとき、天井全体にかかる力は何g？",
+          "hint": "下向きに引いているものを、手もふくめて全部さがそう。",
+          "steps": [
+            "下の動滑車のひも：（100＋20）÷2＝60g。上の動滑車のひも：（60＋20）÷2＝40g。",
+            "下向きの力は、おもり100g、動滑車20gが2個、手で引く力40g。",
+            "100＋20＋20＋40＝180g。",
+            "確かめ：天井についたひも60＋40＝100g、定滑車40×2＝80gで、合わせて180g。"
+          ],
+          "explanation": "下の動滑車のひも：（100＋20）÷2＝60g。上の動滑車のひも：（60＋20）÷2＝40g。 下向きの力は、おもり100g、動滑車20gが2個、手で引く力40g。 100＋20＋20＋40＝180g。 確かめ：天井についたひも60＋40＝100g、定滑車40×2＝80gで、合わせて180g。",
+          "answer": 180,
+          "answerUnit": "g",
+          "mistakes": [
+            {
+              "value": 140,
+              "why": "手も40gで下に引いているよ。それも天井が支える。"
+            },
+            {
+              "value": 100,
+              "why": "天井は、定滑車をつるしているところでも引っぱられているよ。"
+            }
+          ],
+          "figure": {
+            "kind": "chain",
+            "load": 100,
+            "k": 2,
+            "wheel": 0,
+            "wheels": [
+              20,
+              20
+            ],
+            "ask": "ceiling",
+            "forces": {
+              "ropes": [
+                60,
+                40
+              ],
+              "hand": 40
+            }
+          }
+        }
+      }
+    ],
+    "pulley-calc-26": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "pulley-calc-26",
+          "subject": "理科",
+          "code": "pulley-calc",
+          "unitId": "rika-pulley-calc",
+          "unit": "滑車と輪軸の計算（長さ・滑車の重さ）",
+          "theme": "持ち上げられる限界",
+          "level": 2,
+          "conceptId": "pulley-calc-持ち上げられる限界",
+          "stage": 4,
+          "stageName": "挑戦",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の組み合わせ滑車は、下のわくと動滑車を合わせて60gあるよ。手で引く力を100gまでにするとき、おもりは最大何gまで支えられる？",
+          "hint": "まず、ひも全部で何g支えられるかを出そう。",
+          "steps": [
+            "下のわくを支えるひもは4本で、それぞれ100gまで。",
+            "100×4＝400gまで支えられる。",
+            "わくの60gをひいて、400−60＝340g。"
+          ],
+          "explanation": "下のわくを支えるひもは4本で、それぞれ100gまで。 100×4＝400gまで支えられる。 わくの60gをひいて、400−60＝340g。",
+          "answer": 340,
+          "answerUnit": "g",
+          "mistakes": [
+            {
+              "value": 400,
+              "why": "400gの中には、わくの60gもふくまれているよ。"
+            },
+            {
+              "value": 460,
+              "why": "わくの重さは、支えられる重さからひこう。"
+            }
+          ],
+          "figure": {
+            "kind": "block",
+            "load": 340,
+            "n": 4,
+            "frame": 60,
+            "ask": "load",
+            "forces": {
+              "rope": 100,
+              "hand": 100
+            },
+            "showHand": true
+          }
+        }
+      }
+    ],
+    "pulley-calc-27": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "pulley-calc-27",
+          "subject": "理科",
+          "code": "pulley-calc",
+          "unitId": "rika-pulley-calc",
+          "unit": "滑車と輪軸の計算（長さ・滑車の重さ）",
+          "theme": "滑車の重さを求める",
+          "level": 2,
+          "conceptId": "pulley-calc-滑車の重さを求める",
+          "stage": 4,
+          "stageName": "挑戦",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の動滑車2個は同じ重さだよ。100gのおもりを支えるのに、手で40gの力が必要だった。動滑車1個は何g？",
+          "hint": "動滑車を1個□gとして、手のほうからもどろう。",
+          "steps": [
+            "上の動滑車を支える力は40×2＝80g。下のひもの力は（80−□）g。",
+            "下の動滑車を支える力は（80−□）×2で、これが100＋□と同じ。",
+            "160−□×2＝100＋□なので、□×3＝60。",
+            "60÷3＝20g。"
+          ],
+          "explanation": "上の動滑車を支える力は40×2＝80g。下のひもの力は（80−□）g。 下の動滑車を支える力は（80−□）×2で、これが100＋□と同じ。 160−□×2＝100＋□なので、□×3＝60。 60÷3＝20g。",
+          "answer": 20,
+          "answerUnit": "g",
+          "mistakes": [
+            {
+              "value": 60,
+              "why": "60gは□3つ分だよ。"
+            },
+            {
+              "value": 30,
+              "why": "60gは□2つ分ではなく3つ分。上の動滑車の重さは、下では2倍に数えるよ。"
+            }
+          ],
+          "figure": {
+            "kind": "chain",
+            "load": 100,
+            "k": 2,
+            "wheel": 0,
+            "wheels": [
+              20,
+              20
+            ],
+            "ask": "wheel",
+            "forces": {
+              "ropes": [
+                60,
+                40
+              ],
+              "hand": 40
+            },
+            "showHand": true
+          }
+        }
+      }
+    ],
+    "pulley-calc-28": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "pulley-calc-28",
+          "subject": "理科",
+          "code": "pulley-calc",
+          "unitId": "rika-pulley-calc",
+          "unit": "滑車と輪軸の計算（長さ・滑車の重さ）",
+          "theme": "半径を求める",
+          "level": 2,
+          "conceptId": "pulley-calc-半径を求める",
+          "stage": 4,
+          "stageName": "挑戦",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の輪軸はつり合っているよ。右の輪の半径は何cm？",
+          "hint": "力×半径が左右で等しいことを使おう。",
+          "steps": [
+            "左に回すはたらき：100×30＝3000。",
+            "右も3000なので、150×□＝3000。",
+            "3000÷150＝20cm。"
+          ],
+          "explanation": "左に回すはたらき：100×30＝3000。 右も3000なので、150×□＝3000。 3000÷150＝20cm。",
+          "answer": 20,
+          "answerUnit": "cm",
+          "mistakes": [
+            {
+              "value": 45,
+              "why": "重いほうは、半径が小さくなるよ。"
+            }
+          ],
+          "figure": {
+            "kind": "wheel",
+            "ask": "radius",
+            "wheels": [
+              {
+                "r": 30,
+                "side": "left",
+                "load": 100
+              },
+              {
+                "r": 20,
+                "side": "right",
+                "load": 150
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "pulley-calc-29": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "pulley-calc-29",
+          "subject": "理科",
+          "code": "pulley-calc",
+          "unitId": "rika-pulley-calc",
+          "unit": "滑車と輪軸の計算（長さ・滑車の重さ）",
+          "theme": "3つの輪",
+          "level": 2,
+          "conceptId": "pulley-calc-3つの輪",
+          "stage": 4,
+          "stageName": "挑戦",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "図の輪軸で、半径30cmの輪のひもを手で45cm引いたよ。左の半径20cmの輪のおもりは何cm下がる？",
+          "hint": "手と同じ左側の輪だね。比は30：20だよ。",
+          "steps": [
+            "どちらも左側なので、いっしょに下がる。",
+            "半径の比は30：20＝3：2。",
+            "45÷3×2＝30cm。"
+          ],
+          "explanation": "どちらも左側なので、いっしょに下がる。 半径の比は30：20＝3：2。 45÷3×2＝30cm。",
+          "answer": 30,
+          "answerUnit": "cm",
+          "mistakes": [
+            {
+              "value": 15,
+              "why": "それは半径10cmの輪が動く長さだよ。"
+            },
+            {
+              "value": 67.5,
+              "why": "小さい輪のほうが、動く長さは短いよ。"
+            }
+          ],
+          "figure": {
+            "kind": "wheel",
+            "ask": "move",
+            "wheels": [
+              {
+                "r": 30,
+                "side": "left",
+                "load": 60,
+                "hand": true,
+                "move": -45
+              },
+              {
+                "r": 20,
+                "side": "left",
+                "load": 60,
+                "move": "?"
+              },
+              {
+                "r": 10,
+                "side": "right",
+                "load": 300
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "lever-calc-01": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "lever-calc-01",
+          "subject": "理科",
+          "code": "lever-calc",
+          "unitId": "rika-lever-calc",
+          "unit": "てこの計算（棒の重さ・重心）",
+          "theme": "ばねばかり",
+          "level": 1,
+          "conceptId": "lever-calc-ばねばかり",
+          "stage": 0,
+          "stageName": "ばねばかりで支える",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "長さ100cmの棒の右はしを支点にして、左はしをばねばかりで支えたよ。ばねばかりは何gを示す？（棒の重さは考えない。）",
+          "hint": "おもりもばねばかりも、支点からの長さで考えよう。",
+          "steps": [
+            "支点は右はし。おもりは支点から60cm、ばねばかりは100cm。",
+            "おもりのはたらき：30×60＝1800。",
+            "ばねばかりも1800になればよいので、□×100＝1800。",
+            "1800÷100＝18g。"
+          ],
+          "explanation": "支点は右はし。おもりは支点から60cm、ばねばかりは100cm。 おもりのはたらき：30×60＝1800。 ばねばかりも1800になればよいので、□×100＝1800。 1800÷100＝18g。",
+          "answer": 18,
+          "answerUnit": "g",
+          "mistakes": [
+            {
+              "value": 12,
+              "why": "40cmは左はしからの長さ。支点からの60cmを使おう。"
+            },
+            {
+              "value": 30,
+              "why": "支点も重さの一部を支えているよ。"
+            },
+            {
+              "value": 50,
+              "why": "支点からの長さは、おもりが60cm、ばねばかりが100cmだよ。"
+            }
+          ],
+          "figure": {
+            "kind": "bar",
+            "length": 100,
+            "unit": "cm",
+            "rod": 0,
+            "cg": null,
+            "pivot": 100,
+            "downs": [
+              {
+                "x": 40,
+                "w": 30
+              }
+            ],
+            "ups": [
+              {
+                "x": 0,
+                "w": null
+              }
+            ],
+            "dims": [
+              [
+                40,
+                100
+              ],
+              [
+                0,
+                100
+              ]
+            ],
+            "ask": "up",
+            "eq": 100
+          }
+        }
+      }
+    ],
+    "lever-calc-02": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "lever-calc-02",
+          "subject": "理科",
+          "code": "lever-calc",
+          "unitId": "rika-lever-calc",
+          "unit": "てこの計算（棒の重さ・重心）",
+          "theme": "支点の力",
+          "level": 1,
+          "conceptId": "lever-calc-支点の力",
+          "stage": 0,
+          "stageName": "ばねばかりで支える",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "上から18gで支えているばねばかりと、右はしの支点で、30gのおもりを支えているよ。支点が支えている力は何g？（棒の重さは考えない。）",
+          "hint": "上向きの力の合計と、下向きの力の合計は同じだよ。",
+          "steps": [
+            "下向きの力は、おもりの30g。",
+            "上向きの力は、ばねばかりの18gと支点の力。",
+            "30−18＝12g。"
+          ],
+          "explanation": "下向きの力は、おもりの30g。 上向きの力は、ばねばかりの18gと支点の力。 30−18＝12g。",
+          "answer": 12,
+          "answerUnit": "g",
+          "mistakes": [
+            {
+              "value": 48,
+              "why": "支点もばねばかりも上向きに支えているよ。合わせて30gになる。"
+            },
+            {
+              "value": 30,
+              "why": "ばねばかりが18gを受け持っているよ。"
+            }
+          ],
+          "figure": {
+            "kind": "bar",
+            "length": 100,
+            "unit": "cm",
+            "rod": 0,
+            "cg": null,
+            "pivot": 100,
+            "downs": [
+              {
+                "x": 40,
+                "w": 30
+              }
+            ],
+            "ups": [
+              {
+                "x": 0,
+                "w": 18
+              }
+            ],
+            "dims": [
+              [
+                40,
+                100
+              ],
+              [
+                0,
+                100
+              ]
+            ],
+            "ask": "pivot",
+            "eq": null
+          }
+        }
+      }
+    ],
+    "lever-calc-03": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "lever-calc-03",
+          "subject": "理科",
+          "code": "lever-calc",
+          "unitId": "rika-lever-calc",
+          "unit": "てこの計算（棒の重さ・重心）",
+          "theme": "ばねばかり",
+          "level": 1,
+          "conceptId": "lever-calc-ばねばかり",
+          "stage": 0,
+          "stageName": "ばねばかりで支える",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "長さ80cmの棒の左はしが支点だよ。右はしにおもりをつけ、まん中をばねばかりで支えた。ばねばかりは何gを示す？（棒の重さは考えない。）",
+          "hint": "ばねばかりは、おもりより支点に近いよ。",
+          "steps": [
+            "おもりのはたらき：30×80＝2400。",
+            "ばねばかりは支点から40cmなので、□×40＝2400。",
+            "2400÷40＝60g。支点に近いので、おもりより大きい力がいる。"
+          ],
+          "explanation": "おもりのはたらき：30×80＝2400。 ばねばかりは支点から40cmなので、□×40＝2400。 2400÷40＝60g。支点に近いので、おもりより大きい力がいる。",
+          "answer": 60,
+          "answerUnit": "g",
+          "mistakes": [
+            {
+              "value": 15,
+              "why": "ばねばかりは支点に近いので、おもりより大きい力がいるよ。"
+            },
+            {
+              "value": 30,
+              "why": "支点からの長さがちがうので、同じ力にはならないよ。"
+            }
+          ],
+          "figure": {
+            "kind": "bar",
+            "length": 80,
+            "unit": "cm",
+            "rod": 0,
+            "cg": null,
+            "pivot": 0,
+            "downs": [
+              {
+                "x": 80,
+                "w": 30
+              }
+            ],
+            "ups": [
+              {
+                "x": 40,
+                "w": null
+              }
+            ],
+            "dims": [
+              [
+                0,
+                40
+              ],
+              [
+                0,
+                80
+              ]
+            ],
+            "ask": "up",
+            "eq": 0
+          }
+        }
+      }
+    ],
+    "lever-calc-04": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "lever-calc-04",
+          "subject": "理科",
+          "code": "lever-calc",
+          "unitId": "rika-lever-calc",
+          "unit": "てこの計算（棒の重さ・重心）",
+          "theme": "おもりの位置",
+          "level": 1,
+          "conceptId": "lever-calc-おもりの位置",
+          "stage": 0,
+          "stageName": "ばねばかりで支える",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "長さ100cmの棒の右はしが支点だよ。支点から50cmのところをつるしたばねばかりが60gを示した。40gのおもりは支点から何cmのところにある？（棒の重さは考えない。）",
+          "hint": "まず、ばねばかりのはたらき（力×長さ）を出そう。",
+          "steps": [
+            "ばねばかりのはたらき：60×50＝3000。",
+            "おもりも3000になればよいので、40×□＝3000。",
+            "3000÷40＝75cm。"
+          ],
+          "explanation": "ばねばかりのはたらき：60×50＝3000。 おもりも3000になればよいので、40×□＝3000。 3000÷40＝75cm。",
+          "answer": 75,
+          "answerUnit": "cm",
+          "mistakes": [
+            {
+              "value": 25,
+              "why": "求めるのは支点からの長さだよ。"
+            },
+            {
+              "value": 50,
+              "why": "おもりは40gでばねばかりより小さいので、支点から遠くなるよ。"
+            }
+          ],
+          "figure": {
+            "kind": "bar",
+            "length": 100,
+            "unit": "cm",
+            "rod": 0,
+            "cg": null,
+            "pivot": 100,
+            "downs": [
+              {
+                "x": 25,
+                "w": 40
+              }
+            ],
+            "ups": [
+              {
+                "x": 50,
+                "w": 60
+              }
+            ],
+            "dims": [
+              [
+                50,
+                100
+              ],
+              [
+                25,
+                100,
+                "?"
+              ]
+            ],
+            "ask": "dim",
+            "eq": 100
+          }
+        }
+      }
+    ],
+    "lever-calc-05": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "lever-calc-05",
+          "subject": "理科",
+          "code": "lever-calc",
+          "unitId": "rika-lever-calc",
+          "unit": "てこの計算（棒の重さ・重心）",
+          "theme": "おもりの位置",
+          "level": 1,
+          "conceptId": "lever-calc-おもりの位置",
+          "stage": 0,
+          "stageName": "ばねばかりで支える",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "長さ100cmの棒の右はしが支点だよ。支点から40cmのところをつるしたばねばかりが90gを示した。50gのおもりとばねばかりは何cmはなれている？（棒の重さは考えない。）",
+          "hint": "まず、おもりが支点から何cmかを出してから、ひき算しよう。",
+          "steps": [
+            "ばねばかりのはたらき：90×40＝3600。",
+            "おもりは支点から3600÷50＝72cm。",
+            "ばねばかりは支点から40cmなので、72−40＝32cm。"
+          ],
+          "explanation": "ばねばかりのはたらき：90×40＝3600。 おもりは支点から3600÷50＝72cm。 ばねばかりは支点から40cmなので、72−40＝32cm。",
+          "answer": 32,
+          "answerUnit": "cm",
+          "mistakes": [
+            {
+              "value": 72,
+              "why": "72cmは支点からの長さ。ばねばかりまでの長さを答えよう。"
+            },
+            {
+              "value": 28,
+              "why": "それは左はしからおもりまでの長さだよ。"
+            }
+          ],
+          "figure": {
+            "kind": "bar",
+            "length": 100,
+            "unit": "cm",
+            "rod": 0,
+            "cg": null,
+            "pivot": 100,
+            "downs": [
+              {
+                "x": 28,
+                "w": 50
+              }
+            ],
+            "ups": [
+              {
+                "x": 60,
+                "w": 90
+              }
+            ],
+            "dims": [
+              [
+                60,
+                100
+              ],
+              [
+                28,
+                60,
+                "?"
+              ]
+            ],
+            "ask": "dim",
+            "eq": 100
+          }
+        }
+      }
+    ],
+    "lever-calc-06": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "lever-calc-06",
+          "subject": "理科",
+          "code": "lever-calc",
+          "unitId": "rika-lever-calc",
+          "unit": "てこの計算（棒の重さ・重心）",
+          "theme": "おもりが2つ",
+          "level": 1,
+          "conceptId": "lever-calc-おもりが2つ",
+          "stage": 0,
+          "stageName": "ばねばかりで支える",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "長さ100cmの棒の左はしが支点だよ。おもりを2つつけ、右はしをばねばかりで支えた。ばねばかりは何gを示す？（棒の重さは考えない。）",
+          "hint": "2つのおもりのはたらきを、別々に出してたそう。",
+          "steps": [
+            "20gのはたらき：20×30＝600。",
+            "40gのはたらき：40×60＝2400。",
+            "合わせて600＋2400＝3000。",
+            "3000÷100＝30g。"
+          ],
+          "explanation": "20gのはたらき：20×30＝600。 40gのはたらき：40×60＝2400。 合わせて600＋2400＝3000。 3000÷100＝30g。",
+          "answer": 30,
+          "answerUnit": "g",
+          "mistakes": [
+            {
+              "value": 24,
+              "why": "20gのおもりの分もたそう。"
+            },
+            {
+              "value": 60,
+              "why": "重さをたすだけではだめ。支点からの長さをかけよう。"
+            },
+            {
+              "value": 18,
+              "why": "40gのおもりは支点から60cm。30cmは2つのおもりの間だよ。"
+            }
+          ],
+          "figure": {
+            "kind": "bar",
+            "length": 100,
+            "unit": "cm",
+            "rod": 0,
+            "cg": null,
+            "pivot": 0,
+            "downs": [
+              {
+                "x": 30,
+                "w": 20
+              },
+              {
+                "x": 60,
+                "w": 40
+              }
+            ],
+            "ups": [
+              {
+                "x": 100,
+                "w": null
+              }
+            ],
+            "dims": [
+              [
+                0,
+                30
+              ],
+              [
+                0,
+                60
+              ],
+              [
+                0,
+                100
+              ]
+            ],
+            "ask": "up",
+            "eq": 0
+          }
+        }
+      }
+    ],
+    "lever-calc-07": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "lever-calc-07",
+          "subject": "理科",
+          "code": "lever-calc",
+          "unitId": "rika-lever-calc",
+          "unit": "てこの計算（棒の重さ・重心）",
+          "theme": "重さが集まる点",
+          "level": 1,
+          "conceptId": "lever-calc-重さが集まる点",
+          "stage": 1,
+          "stageName": "棒の重さ",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "太さが同じ長さ100cm、重さ60gの棒だよ。棒の重さが集まっていると考える点（重心）は、左はしから何cm？",
+          "hint": "指1本で棒を支えるなら、どこを支えるかな。",
+          "steps": [
+            "太さが同じ棒は、左右のつり合いからまん中に重さが集まっていると考える。",
+            "100÷2＝50cm。",
+            "これからは、まん中に60gのおもりがついた「重さのない棒」と考えればよい。"
+          ],
+          "explanation": "太さが同じ棒は、左右のつり合いからまん中に重さが集まっていると考える。 100÷2＝50cm。 これからは、まん中に60gのおもりがついた「重さのない棒」と考えればよい。",
+          "answer": 50,
+          "answerUnit": "cm",
+          "mistakes": [
+            {
+              "value": 100,
+              "why": "棒のはしではなく、つり合う点だよ。"
+            }
+          ],
+          "figure": {
+            "kind": "bar",
+            "length": 100,
+            "unit": "cm",
+            "rod": 60,
+            "cg": 50,
+            "pivot": null,
+            "downs": [],
+            "ups": [],
+            "dims": [
+              [
+                0,
+                100
+              ],
+              [
+                0,
+                50,
+                "?"
+              ]
+            ],
+            "ask": "dim",
+            "eq": null
+          }
+        }
+      }
+    ],
+    "lever-calc-08": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "lever-calc-08",
+          "subject": "理科",
+          "code": "lever-calc",
+          "unitId": "rika-lever-calc",
+          "unit": "てこの計算（棒の重さ・重心）",
+          "theme": "重さが集まる点",
+          "level": 1,
+          "conceptId": "lever-calc-重さが集まる点",
+          "stage": 1,
+          "stageName": "棒の重さ",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "太さが同じ長さ100cm、重さ60gの棒があるよ。左はしから70cmのところに支点を置くと、棒の重心は、支点から左へ何cm？",
+          "hint": "重心は棒全体のまん中。支点がどこでも変わらないよ。",
+          "steps": [
+            "重心は棒全体のまん中で、左はしから50cm。",
+            "支点は左はしから70cm。",
+            "70−50＝20cm。"
+          ],
+          "explanation": "重心は棒全体のまん中で、左はしから50cm。 支点は左はしから70cm。 70−50＝20cm。",
+          "answer": 20,
+          "answerUnit": "cm",
+          "mistakes": [
+            {
+              "value": 50,
+              "why": "50cmは左はしからの長さ。支点からの長さを答えよう。"
+            },
+            {
+              "value": 35,
+              "why": "支点の左側だけで考えないで、棒全体のまん中を使おう。"
+            }
+          ],
+          "figure": {
+            "kind": "bar",
+            "length": 100,
+            "unit": "cm",
+            "rod": 60,
+            "cg": 50,
+            "pivot": 70,
+            "downs": [],
+            "ups": [],
+            "dims": [
+              [
+                0,
+                70
+              ],
+              [
+                0,
+                100
+              ],
+              [
+                50,
+                70,
+                "?"
+              ]
+            ],
+            "ask": "dim",
+            "eq": null
+          }
+        }
+      }
+    ],
+    "lever-calc-09": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "lever-calc-09",
+          "subject": "理科",
+          "code": "lever-calc",
+          "unitId": "rika-lever-calc",
+          "unit": "てこの計算（棒の重さ・重心）",
+          "theme": "棒の重さとつり合う",
+          "level": 1,
+          "conceptId": "lever-calc-棒の重さとつり合う",
+          "stage": 1,
+          "stageName": "棒の重さ",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "太さが同じ長さ100cm、重さ60gの棒を、左はしから70cmのところで支えたよ。右はしに何gのおもりをつけるとつり合う？",
+          "hint": "棒の重さ60gを、まん中に1つのおもりとしてかきこもう。",
+          "steps": [
+            "棒の重心は左はしから50cm。支点から左へ20cm。",
+            "棒のはたらき：60×20＝1200。",
+            "右はしは支点から30cmなので、□×30＝1200。",
+            "1200÷30＝40g。"
+          ],
+          "explanation": "棒の重心は左はしから50cm。支点から左へ20cm。 棒のはたらき：60×20＝1200。 右はしは支点から30cmなので、□×30＝1200。 1200÷30＝40g。",
+          "answer": 40,
+          "answerUnit": "g",
+          "mistakes": [
+            {
+              "value": 60,
+              "why": "棒の重さと同じではないよ。支点からの長さをかけよう。"
+            },
+            {
+              "value": 100,
+              "why": "重心は支点から20cm。左はしからの50cmを使っていないかな？"
+            },
+            {
+              "value": 140,
+              "why": "棒の重さは左はしではなく、まん中に集まっているよ。"
+            },
+            {
+              "value": 70,
+              "why": "支点の左側だけのまん中（35cm）を使っていないかな？"
+            }
+          ],
+          "figure": {
+            "kind": "bar",
+            "length": 100,
+            "unit": "cm",
+            "rod": 60,
+            "cg": 50,
+            "pivot": 70,
+            "downs": [
+              {
+                "x": 100,
+                "w": null
+              }
+            ],
+            "ups": [],
+            "dims": [
+              [
+                0,
+                70
+              ],
+              [
+                70,
+                100
+              ]
+            ],
+            "ask": "down",
+            "eq": 70
+          }
+        }
+      }
+    ],
+    "lever-calc-10": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "lever-calc-10",
+          "subject": "理科",
+          "code": "lever-calc",
+          "unitId": "rika-lever-calc",
+          "unit": "てこの計算（棒の重さ・重心）",
+          "theme": "棒の重さとつり合う",
+          "level": 1,
+          "conceptId": "lever-calc-棒の重さとつり合う",
+          "stage": 1,
+          "stageName": "棒の重さ",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "太さが同じ長さ100cm、重さ80gの棒を、左はしから40cmのところで支えたよ。左はしに何gのおもりをつけるとつり合う？",
+          "hint": "今度は、重心は支点の右？ 左？",
+          "steps": [
+            "重心は左はしから50cmなので、支点から右へ50−40＝10cm。",
+            "棒のはたらき：80×10＝800。",
+            "左はしは支点から40cmなので、□×40＝800。",
+            "800÷40＝20g。"
+          ],
+          "explanation": "重心は左はしから50cmなので、支点から右へ50−40＝10cm。 棒のはたらき：80×10＝800。 左はしは支点から40cmなので、□×40＝800。 800÷40＝20g。",
+          "answer": 20,
+          "answerUnit": "g",
+          "mistakes": [
+            {
+              "value": 100,
+              "why": "重心は支点から10cm。左はしからの50cmを使っていないかな？"
+            },
+            {
+              "value": 80,
+              "why": "棒の重さに、支点から重心までの10cmをかけよう。"
+            },
+            {
+              "value": 60,
+              "why": "支点の右側だけのまん中（30cm）を使っていないかな？"
+            }
+          ],
+          "figure": {
+            "kind": "bar",
+            "length": 100,
+            "unit": "cm",
+            "rod": 80,
+            "cg": 50,
+            "pivot": 40,
+            "downs": [
+              {
+                "x": 0,
+                "w": null
+              }
+            ],
+            "ups": [],
+            "dims": [
+              [
+                0,
+                40
+              ],
+              [
+                40,
+                100
+              ]
+            ],
+            "ask": "down",
+            "eq": 40
+          }
+        }
+      }
+    ],
+    "lever-calc-11": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "lever-calc-11",
+          "subject": "理科",
+          "code": "lever-calc",
+          "unitId": "rika-lever-calc",
+          "unit": "てこの計算（棒の重さ・重心）",
+          "theme": "棒＋おもり",
+          "level": 1,
+          "conceptId": "lever-calc-棒＋おもり",
+          "stage": 1,
+          "stageName": "棒の重さ",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "太さが同じ長さ100cm、重さ80gの棒を、左はしから60cmのところで支えたよ。左はしに20gのおもりをつけた。右はしに何gのおもりをつけるとつり合う？",
+          "hint": "左に回すはたらきは2つあるよ。",
+          "steps": [
+            "左はしのおもり：20×60＝1200。",
+            "棒：重心は支点から左へ10cmなので、80×10＝800。",
+            "左に回すはたらきは1200＋800＝2000。",
+            "右はしは支点から40cmなので、2000÷40＝50g。"
+          ],
+          "explanation": "左はしのおもり：20×60＝1200。 棒：重心は支点から左へ10cmなので、80×10＝800。 左に回すはたらきは1200＋800＝2000。 右はしは支点から40cmなので、2000÷40＝50g。",
+          "answer": 50,
+          "answerUnit": "g",
+          "mistakes": [
+            {
+              "value": 30,
+              "why": "棒の重さのはたらきを忘れていないかな？"
+            },
+            {
+              "value": 130,
+              "why": "重心は支点から10cm。左はしからの50cmではないよ。"
+            },
+            {
+              "value": 10,
+              "why": "棒の重心は支点の左。おもりと同じ向きなので、たし算だよ。"
+            }
+          ],
+          "figure": {
+            "kind": "bar",
+            "length": 100,
+            "unit": "cm",
+            "rod": 80,
+            "cg": 50,
+            "pivot": 60,
+            "downs": [
+              {
+                "x": 0,
+                "w": 20
+              },
+              {
+                "x": 100,
+                "w": null
+              }
+            ],
+            "ups": [],
+            "dims": [
+              [
+                0,
+                60
+              ],
+              [
+                60,
+                100
+              ]
+            ],
+            "ask": "down",
+            "eq": 60
+          }
+        }
+      }
+    ],
+    "lever-calc-12": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "lever-calc-12",
+          "subject": "理科",
+          "code": "lever-calc",
+          "unitId": "rika-lever-calc",
+          "unit": "てこの計算（棒の重さ・重心）",
+          "theme": "棒＋おもり",
+          "level": 1,
+          "conceptId": "lever-calc-棒＋おもり",
+          "stage": 1,
+          "stageName": "棒の重さ",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "太さが同じ長さ100cm、重さ40gの棒を、左はしから40cmのところで支えたよ。左はしに30gのおもりをつけた。支点から右へ50cmのところに何gのおもりをつけるとつり合う？",
+          "hint": "棒の重心は支点の右。右のおもりを手伝っているよ。",
+          "steps": [
+            "左はしのおもり：30×40＝1200。",
+            "棒：重心は支点から右へ10cmなので、40×10＝400。",
+            "右のおもりで足りない分は1200−400＝800。",
+            "800÷50＝16g。"
+          ],
+          "explanation": "左はしのおもり：30×40＝1200。 棒：重心は支点から右へ10cmなので、40×10＝400。 右のおもりで足りない分は1200−400＝800。 800÷50＝16g。",
+          "answer": 16,
+          "answerUnit": "g",
+          "mistakes": [
+            {
+              "value": 24,
+              "why": "棒の重さも、右に回すはたらきをしているよ。"
+            },
+            {
+              "value": 32,
+              "why": "棒の重心は支点の右。たし算ではなくひき算だよ。"
+            }
+          ],
+          "figure": {
+            "kind": "bar",
+            "length": 100,
+            "unit": "cm",
+            "rod": 40,
+            "cg": 50,
+            "pivot": 40,
+            "downs": [
+              {
+                "x": 0,
+                "w": 30
+              },
+              {
+                "x": 90,
+                "w": null
+              }
+            ],
+            "ups": [],
+            "dims": [
+              [
+                0,
+                40
+              ],
+              [
+                40,
+                90
+              ],
+              [
+                0,
+                100
+              ]
+            ],
+            "ask": "down",
+            "eq": 40
+          }
+        }
+      }
+    ],
+    "lever-calc-13": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "lever-calc-13",
+          "subject": "理科",
+          "code": "lever-calc",
+          "unitId": "rika-lever-calc",
+          "unit": "てこの計算（棒の重さ・重心）",
+          "theme": "棒の重さを求める",
+          "level": 2,
+          "conceptId": "lever-calc-棒の重さを求める",
+          "stage": 1,
+          "stageName": "棒の重さ",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "太さが同じ長さ100cmの棒を、左はしから60cmのところで支えたよ。支点から左へ40cmに20g、右はしに30gのおもりをつけるとつり合った。棒の重さは何g？",
+          "hint": "右のはたらきのうち、左のおもりで足りない分が棒の分だよ。",
+          "steps": [
+            "右はしのおもり：30×40＝1200。",
+            "左のおもり：20×40＝800。",
+            "足りない1200−800＝400が、棒のはたらき。",
+            "重心は支点から左へ10cmなので、400÷10＝40g。"
+          ],
+          "explanation": "右はしのおもり：30×40＝1200。 左のおもり：20×40＝800。 足りない1200−800＝400が、棒のはたらき。 重心は支点から左へ10cmなので、400÷10＝40g。",
+          "answer": 40,
+          "answerUnit": "g",
+          "mistakes": [
+            {
+              "value": 400,
+              "why": "400は「重さ×長さ」。支点から重心までの10cmでわろう。"
+            },
+            {
+              "value": 8,
+              "why": "重心は支点から10cm。左はしからの50cmではないよ。"
+            },
+            {
+              "value": 10,
+              "why": "重さの差ではなく、はたらき（重さ×長さ）の差を考えよう。"
+            }
+          ],
+          "figure": {
+            "kind": "bar",
+            "length": 100,
+            "unit": "cm",
+            "rod": null,
+            "cg": 50,
+            "pivot": 60,
+            "downs": [
+              {
+                "x": 20,
+                "w": 20
+              },
+              {
+                "x": 100,
+                "w": 30
+              }
+            ],
+            "ups": [],
+            "dims": [
+              [
+                20,
+                60
+              ],
+              [
+                60,
+                100
+              ],
+              [
+                0,
+                100
+              ]
+            ],
+            "ask": "rod",
+            "eq": 60
+          }
+        }
+      }
+    ],
+    "lever-calc-14": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "lever-calc-14",
+          "subject": "理科",
+          "code": "lever-calc",
+          "unitId": "rika-lever-calc",
+          "unit": "てこの計算（棒の重さ・重心）",
+          "theme": "ばねばかり＋棒の重さ",
+          "level": 1,
+          "conceptId": "lever-calc-ばねばかり＋棒の重さ",
+          "stage": 1,
+          "stageName": "棒の重さ",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "太さが同じ長さ100cm、重さ60gの棒の右はしが支点だよ。支点から70cmのところに40gのおもりをつけ、左はしをばねばかりで支えた。ばねばかりは何gを示す？",
+          "hint": "棒のまん中に60gのおもりをかきたそう。",
+          "steps": [
+            "おもり：40×70＝2800。",
+            "棒：60×50＝3000。",
+            "合わせて2800＋3000＝5800。",
+            "ばねばかりは支点から100cmなので、5800÷100＝58g。"
+          ],
+          "explanation": "おもり：40×70＝2800。 棒：60×50＝3000。 合わせて2800＋3000＝5800。 ばねばかりは支点から100cmなので、5800÷100＝58g。",
+          "answer": 58,
+          "answerUnit": "g",
+          "mistakes": [
+            {
+              "value": 28,
+              "why": "棒の重さ60gの分も支えているよ。"
+            },
+            {
+              "value": 88,
+              "why": "棒の重さはまん中に集まるので、60×50だよ。"
+            },
+            {
+              "value": 42,
+              "why": "おもりは支点から70cm。左はしからの30cmではないよ。"
+            }
+          ],
+          "figure": {
+            "kind": "bar",
+            "length": 100,
+            "unit": "cm",
+            "rod": 60,
+            "cg": 50,
+            "pivot": 100,
+            "downs": [
+              {
+                "x": 30,
+                "w": 40
+              }
+            ],
+            "ups": [
+              {
+                "x": 0,
+                "w": null
+              }
+            ],
+            "dims": [
+              [
+                30,
+                100
+              ],
+              [
+                0,
+                100
+              ]
+            ],
+            "ask": "up",
+            "eq": 100
+          }
+        }
+      }
+    ],
+    "lever-calc-15": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "lever-calc-15",
+          "subject": "理科",
+          "code": "lever-calc",
+          "unitId": "rika-lever-calc",
+          "unit": "てこの計算（棒の重さ・重心）",
+          "theme": "どちらが下がる",
+          "level": 1,
+          "conceptId": "lever-calc-どちらが下がる",
+          "stage": 2,
+          "stageName": "つり合わせる",
+          "source": "オリジナル問題・自作模式図",
+          "type": "choice",
+          "prompt": "太さが同じ長さ100cm、重さ100gの棒を、左はしから60cmのところで支えたよ。図のようにおもりをつけて手をはなすと、棒はどうなる？",
+          "hint": "棒の重さも忘れずに、左右のはたらきをくらべよう。",
+          "steps": [
+            "左のおもり：10×50＝500。棒：100×10＝1000。合わせて500＋1000＝1500。",
+            "右のおもり：30×40＝1200。",
+            "左のほうが大きいので、左が下がる。棒の重さを忘れると、答えが逆になる。"
+          ],
+          "explanation": "左のおもり：10×50＝500。棒：100×10＝1000。合わせて500＋1000＝1500。 右のおもり：30×40＝1200。 左のほうが大きいので、左が下がる。棒の重さを忘れると、答えが逆になる。",
+          "answer": "左が下がる",
+          "options": [
+            "右が下がる",
+            "左が下がる",
+            "つり合ったまま"
+          ],
+          "mistakes": [
+            {
+              "value": "右が下がる",
+              "why": "棒の重さ100gのはたらきを忘れていないかな？"
+            }
+          ],
+          "figure": {
+            "kind": "bar",
+            "length": 100,
+            "unit": "cm",
+            "rod": 100,
+            "cg": 50,
+            "pivot": 60,
+            "downs": [
+              {
+                "x": 10,
+                "w": 10
+              },
+              {
+                "x": 100,
+                "w": 30
+              }
+            ],
+            "ups": [],
+            "dims": [
+              [
+                10,
+                60
+              ],
+              [
+                60,
+                100
+              ],
+              [
+                0,
+                100
+              ]
+            ],
+            "ask": "side",
+            "eq": 60
+          }
+        }
+      }
+    ],
+    "lever-calc-16": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "lever-calc-16",
+          "subject": "理科",
+          "code": "lever-calc",
+          "unitId": "rika-lever-calc",
+          "unit": "てこの計算（棒の重さ・重心）",
+          "theme": "支点を動かす",
+          "level": 1,
+          "conceptId": "lever-calc-支点を動かす",
+          "stage": 2,
+          "stageName": "つり合わせる",
+          "source": "オリジナル問題・自作模式図",
+          "type": "choice",
+          "prompt": "図のてこはつり合っているよ（棒は太さが同じで80g）。おもりはそのままで、支点だけを左に10cm動かすと、棒はどうなる？",
+          "hint": "支点からの長さが、全部変わるよ。動かしたあとの長さを書きなおそう。",
+          "steps": [
+            "動かしたあとの支点は、左はしから50cm。",
+            "左のおもり：20×50＝1000。棒の重心は支点の真上なので、はたらきは0。",
+            "右のおもり：50×50＝2500。",
+            "右のほうが大きいので、右が下がる。"
+          ],
+          "explanation": "動かしたあとの支点は、左はしから50cm。 左のおもり：20×50＝1000。棒の重心は支点の真上なので、はたらきは0。 右のおもり：50×50＝2500。 右のほうが大きいので、右が下がる。",
+          "answer": "右が下がる",
+          "options": [
+            "左が下がる",
+            "右が下がる",
+            "つり合ったまま"
+          ],
+          "mistakes": [
+            {
+              "value": "つり合ったまま",
+              "why": "支点が動くと、支点からの長さが左右で変わるよ。"
+            },
+            {
+              "value": "左が下がる",
+              "why": "支点が左に動くと、左は短く、右は長くなるよ。"
+            }
+          ],
+          "figure": {
+            "kind": "bar",
+            "length": 100,
+            "unit": "cm",
+            "rod": 80,
+            "cg": 50,
+            "pivot": 60,
+            "downs": [
+              {
+                "x": 0,
+                "w": 20
+              },
+              {
+                "x": 100,
+                "w": 50
+              }
+            ],
+            "ups": [],
+            "dims": [
+              [
+                0,
+                60
+              ],
+              [
+                60,
+                100
+              ]
+            ],
+            "ask": "shift",
+            "eq": null,
+            "shift": 50
+          }
+        }
+      }
+    ],
+    "lever-calc-17": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "lever-calc-17",
+          "subject": "理科",
+          "code": "lever-calc",
+          "unitId": "rika-lever-calc",
+          "unit": "てこの計算（棒の重さ・重心）",
+          "theme": "おもりをたす",
+          "level": 1,
+          "conceptId": "lever-calc-おもりをたす",
+          "stage": 2,
+          "stageName": "つり合わせる",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "太さが同じ長さ100cm、重さ60gの棒を図のように支えたら、右が下がったよ。支点から左へ20cmのところに、あと何gのおもりをつけるとつり合う？",
+          "hint": "まず、左右のはたらきの差を出そう。",
+          "steps": [
+            "左に回すはたらき：おもり24×50＝1200、棒60×20＝1200。合わせて1200＋1200＝2400。",
+            "右に回すはたらき：100×30＝3000。",
+            "左は3000−2400＝600足りない。",
+            "600÷20＝30g。"
+          ],
+          "explanation": "左に回すはたらき：おもり24×50＝1200、棒60×20＝1200。合わせて1200＋1200＝2400。 右に回すはたらき：100×30＝3000。 左は3000−2400＝600足りない。 600÷20＝30g。",
+          "answer": 30,
+          "answerUnit": "g",
+          "mistakes": [
+            {
+              "value": 90,
+              "why": "棒の重さのはたらきを忘れていないかな？"
+            },
+            {
+              "value": 600,
+              "why": "600は「重さ×長さ」。20cmでわろう。"
+            }
+          ],
+          "figure": {
+            "kind": "bar",
+            "length": 100,
+            "unit": "cm",
+            "rod": 60,
+            "cg": 50,
+            "pivot": 70,
+            "downs": [
+              {
+                "x": 20,
+                "w": 24
+              },
+              {
+                "x": 100,
+                "w": 100
+              },
+              {
+                "x": 50,
+                "w": null
+              }
+            ],
+            "ups": [],
+            "dims": [
+              [
+                20,
+                70
+              ],
+              [
+                70,
+                100
+              ],
+              [
+                50,
+                70
+              ],
+              [
+                0,
+                100
+              ]
+            ],
+            "ask": "down",
+            "eq": 70
+          }
+        }
+      }
+    ],
+    "lever-calc-18": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "lever-calc-18",
+          "subject": "理科",
+          "code": "lever-calc",
+          "unitId": "rika-lever-calc",
+          "unit": "てこの計算（棒の重さ・重心）",
+          "theme": "おもりをたす",
+          "level": 1,
+          "conceptId": "lever-calc-おもりをたす",
+          "stage": 2,
+          "stageName": "つり合わせる",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "太さが同じ長さ100cm、重さ105gの棒を左はしから70cmのところで支えて、右はしに90gのおもりをつけたら、右が下がったよ。15gのおもりを左側につけてつり合わせるには、支点から何cmのところにつける？",
+          "hint": "まず、左右のはたらきの差を出そう。",
+          "steps": [
+            "棒の重心は支点から左へ20cm。棒のはたらき：105×20＝2100。",
+            "右はしのおもり：90×30＝2700。",
+            "左は2700−2100＝600足りない。",
+            "600÷15＝40cm。"
+          ],
+          "explanation": "棒の重心は支点から左へ20cm。棒のはたらき：105×20＝2100。 右はしのおもり：90×30＝2700。 左は2700−2100＝600足りない。 600÷15＝40cm。",
+          "answer": 40,
+          "answerUnit": "cm",
+          "mistakes": [
+            {
+              "value": 180,
+              "why": "棒の重さのはたらきを忘れていないかな？ 棒の長さより長くなってしまうよ。"
+            },
+            {
+              "value": 30,
+              "why": "求めるのは左はしからではなく、支点からの長さだよ。"
+            }
+          ],
+          "figure": {
+            "kind": "bar",
+            "length": 100,
+            "unit": "cm",
+            "rod": 105,
+            "cg": 50,
+            "pivot": 70,
+            "downs": [
+              {
+                "x": 100,
+                "w": 90
+              },
+              {
+                "x": 30,
+                "w": 15
+              }
+            ],
+            "ups": [],
+            "dims": [
+              [
+                70,
+                100
+              ],
+              [
+                30,
+                70,
+                "?"
+              ],
+              [
+                0,
+                70
+              ]
+            ],
+            "ask": "dim",
+            "eq": 70
+          }
+        }
+      }
+    ],
+    "lever-calc-19": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "lever-calc-19",
+          "subject": "理科",
+          "code": "lever-calc",
+          "unitId": "rika-lever-calc",
+          "unit": "てこの計算（棒の重さ・重心）",
+          "theme": "上に引く",
+          "level": 2,
+          "conceptId": "lever-calc-上に引く",
+          "stage": 2,
+          "stageName": "つり合わせる",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "太さが同じ長さ100cm、重さ60gの棒を図のように支えたら、右が下がったよ。支点から右へ20cmのところをばねばかりで真上に引いて、つり合わせるよ。何gで引く？",
+          "hint": "右側を上に引くと、右が下がるはたらきは大きくなる？ 小さくなる？",
+          "steps": [
+            "左に回すはたらき：おもり24×50＝1200、棒60×20＝1200。合わせて1200＋1200＝2400。",
+            "右に回すはたらき：100×30＝3000。",
+            "左は3000−2400＝600足りない。",
+            "右を上に引くと、右に回すはたらきがその分小さくなる。",
+            "600÷20＝30g。"
+          ],
+          "explanation": "左に回すはたらき：おもり24×50＝1200、棒60×20＝1200。合わせて1200＋1200＝2400。 右に回すはたらき：100×30＝3000。 左は3000−2400＝600足りない。 右を上に引くと、右に回すはたらきがその分小さくなる。 600÷20＝30g。",
+          "answer": 30,
+          "answerUnit": "g",
+          "mistakes": [
+            {
+              "value": 90,
+              "why": "棒の重さのはたらきを忘れていないかな？"
+            },
+            {
+              "value": 600,
+              "why": "600は「重さ×長さ」。20cmでわろう。"
+            }
+          ],
+          "figure": {
+            "kind": "bar",
+            "length": 100,
+            "unit": "cm",
+            "rod": 60,
+            "cg": 50,
+            "pivot": 70,
+            "downs": [
+              {
+                "x": 20,
+                "w": 24
+              },
+              {
+                "x": 100,
+                "w": 100
+              }
+            ],
+            "ups": [
+              {
+                "x": 90,
+                "w": null
+              }
+            ],
+            "dims": [
+              [
+                20,
+                70
+              ],
+              [
+                70,
+                100
+              ],
+              [
+                70,
+                90
+              ],
+              [
+                0,
+                100
+              ]
+            ],
+            "ask": "up",
+            "eq": 70
+          }
+        }
+      }
+    ],
+    "lever-calc-20": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "lever-calc-20",
+          "subject": "理科",
+          "code": "lever-calc",
+          "unitId": "rika-lever-calc",
+          "unit": "てこの計算（棒の重さ・重心）",
+          "theme": "方法を選ぶ",
+          "level": 2,
+          "conceptId": "lever-calc-方法を選ぶ",
+          "stage": 2,
+          "stageName": "つり合わせる",
+          "source": "オリジナル問題・自作模式図",
+          "type": "choice",
+          "prompt": "太さが同じ長さ100cm、重さ60gの棒を図のように支えたら、右が下がったよ。棒を水平につり合わせる方法として正しいのはどれ？",
+          "hint": "「左を下げる」か「右を上げる」方法で、はたらきが差とぴったり同じものだよ。",
+          "steps": [
+            "左に回すはたらき：おもり24×50＝1200、棒60×20＝1200。合わせて1200＋1200＝2400。",
+            "右に回すはたらき：100×30＝3000。",
+            "左は3000−2400＝600足りない。",
+            "左を600下げる（または右を600上げる）方法を選ぶ。",
+            "左へ30cmに20gのおもりは20×30＝600で、ぴったり合う。",
+            "ばねばかりで左を真上に引くと左が上がるので、逆になる。"
+          ],
+          "explanation": "左に回すはたらき：おもり24×50＝1200、棒60×20＝1200。合わせて1200＋1200＝2400。 右に回すはたらき：100×30＝3000。 左は3000−2400＝600足りない。 左を600下げる（または右を600上げる）方法を選ぶ。 左へ30cmに20gのおもりは20×30＝600で、ぴったり合う。 ばねばかりで左を真上に引くと左が上がるので、逆になる。",
+          "answer": "支点から左へ30cmに20gのおもりをつける",
+          "options": [
+            "支点から右へ30cmに20gのおもりをつける",
+            "支点から左へ30cmに20gのおもりをつける",
+            "支点から左へ30cmをばねばかりで真上に20gで引く",
+            "支点から右へ30cmをばねばかりで真上に10gで引く"
+          ],
+          "mistakes": [
+            {
+              "value": "支点から右へ30cmに20gのおもりをつける",
+              "why": "右が下がっているのに、右をもっと重くしているよ。"
+            },
+            {
+              "value": "支点から左へ30cmをばねばかりで真上に20gで引く",
+              "why": "左を上に引くと、右がもっと下がってしまうよ。"
+            },
+            {
+              "value": "支点から右へ30cmをばねばかりで真上に10gで引く",
+              "why": "向きは合っているけれど、10×30＝300で足りないよ。"
+            }
+          ],
+          "figure": {
+            "kind": "bar",
+            "length": 100,
+            "unit": "cm",
+            "rod": 60,
+            "cg": 50,
+            "pivot": 70,
+            "downs": [
+              {
+                "x": 20,
+                "w": 24
+              },
+              {
+                "x": 100,
+                "w": 100
+              }
+            ],
+            "ups": [],
+            "dims": [
+              [
+                20,
+                70
+              ],
+              [
+                70,
+                100
+              ],
+              [
+                0,
+                100
+              ]
+            ],
+            "ask": "choice",
+            "eq": 70
+          }
+        }
+      }
+    ],
+    "lever-calc-21": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "lever-calc-21",
+          "subject": "理科",
+          "code": "lever-calc",
+          "unitId": "rika-lever-calc",
+          "unit": "てこの計算（棒の重さ・重心）",
+          "theme": "両はしで支える",
+          "level": 1,
+          "conceptId": "lever-calc-両はしで支える",
+          "stage": 3,
+          "stageName": "2か所で支える",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "太さが同じ長さ100cm、重さ400gの棒を、両はしのロープでつるしたよ。Eのロープにかかる力は何g？",
+          "hint": "重心はまん中。EとFから同じ長さだよ。",
+          "steps": [
+            "重心はまん中なので、EとFは同じ力で支える。",
+            "400÷2＝200g。"
+          ],
+          "explanation": "重心はまん中なので、EとFは同じ力で支える。 400÷2＝200g。",
+          "answer": 200,
+          "answerUnit": "g",
+          "mistakes": [
+            {
+              "value": 400,
+              "why": "EとFの2本で分け合っているよ。"
+            }
+          ],
+          "figure": {
+            "kind": "bar",
+            "length": 100,
+            "unit": "cm",
+            "rod": 400,
+            "cg": 50,
+            "pivot": null,
+            "downs": [],
+            "ups": [
+              {
+                "x": 0,
+                "w": null,
+                "name": "E"
+              },
+              {
+                "x": 100,
+                "w": 200,
+                "name": "F"
+              }
+            ],
+            "dims": [
+              [
+                0,
+                100
+              ]
+            ],
+            "ask": "up",
+            "eq": 100,
+            "hide": [
+              "F"
+            ]
+          }
+        }
+      }
+    ],
+    "lever-calc-22": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "lever-calc-22",
+          "subject": "理科",
+          "code": "lever-calc",
+          "unitId": "rika-lever-calc",
+          "unit": "てこの計算（棒の重さ・重心）",
+          "theme": "おもりの近い側",
+          "level": 1,
+          "conceptId": "lever-calc-おもりの近い側",
+          "stage": 3,
+          "stageName": "2か所で支える",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "長さ100cmの棒を両はしのロープでつるし、左はしから30cmのところに200gのおもりをつけたよ。Fのロープにかかる力は何g？（棒の重さは考えない。）",
+          "hint": "Eのロープのところを支点と考えると、てこになるよ。",
+          "steps": [
+            "Eのところを支点と考える。",
+            "おもりのはたらき：200×30＝6000。",
+            "Fは支点から100cmなので、6000÷100＝60g。"
+          ],
+          "explanation": "Eのところを支点と考える。 おもりのはたらき：200×30＝6000。 Fは支点から100cmなので、6000÷100＝60g。",
+          "answer": 60,
+          "answerUnit": "g",
+          "mistakes": [
+            {
+              "value": 140,
+              "why": "140gはE。おもりに近いほうが大きい力になるよ。"
+            },
+            {
+              "value": 100,
+              "why": "おもりはまん中にないので、半分ずつにはならないよ。"
+            }
+          ],
+          "figure": {
+            "kind": "bar",
+            "length": 100,
+            "unit": "cm",
+            "rod": 0,
+            "cg": null,
+            "pivot": null,
+            "downs": [
+              {
+                "x": 30,
+                "w": 200
+              }
+            ],
+            "ups": [
+              {
+                "x": 0,
+                "w": 140,
+                "name": "E"
+              },
+              {
+                "x": 100,
+                "w": null,
+                "name": "F"
+              }
+            ],
+            "dims": [
+              [
+                0,
+                30
+              ],
+              [
+                0,
+                100
+              ]
+            ],
+            "ask": "up",
+            "eq": 0,
+            "hide": [
+              "E"
+            ]
+          }
+        }
+      }
+    ],
+    "lever-calc-23": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "lever-calc-23",
+          "subject": "理科",
+          "code": "lever-calc",
+          "unitId": "rika-lever-calc",
+          "unit": "てこの計算（棒の重さ・重心）",
+          "theme": "おもりの近い側",
+          "level": 1,
+          "conceptId": "lever-calc-おもりの近い側",
+          "stage": 3,
+          "stageName": "2か所で支える",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "長さ100cmの棒を両はしのロープでつるし、左はしから30cmのところに200gのおもりをつけたら、Fのロープにかかる力は60gだったよ。Eにかかる力は何g？（棒の重さは考えない。）",
+          "hint": "EとFの力を合わせると、何gになるはずかな。",
+          "steps": [
+            "EとFを合わせて、おもりの200gを支えている。",
+            "200−60＝140g。",
+            "確かめ：Fを支点とすると200×70÷100＝140g。"
+          ],
+          "explanation": "EとFを合わせて、おもりの200gを支えている。 200−60＝140g。 確かめ：Fを支点とすると200×70÷100＝140g。",
+          "answer": 140,
+          "answerUnit": "g",
+          "mistakes": [
+            {
+              "value": 260,
+              "why": "EもFも上向きに支えているので、合わせて200gだよ。"
+            }
+          ],
+          "figure": {
+            "kind": "bar",
+            "length": 100,
+            "unit": "cm",
+            "rod": 0,
+            "cg": null,
+            "pivot": null,
+            "downs": [
+              {
+                "x": 30,
+                "w": 200
+              }
+            ],
+            "ups": [
+              {
+                "x": 0,
+                "w": null,
+                "name": "E"
+              },
+              {
+                "x": 100,
+                "w": 60,
+                "name": "F"
+              }
+            ],
+            "dims": [
+              [
+                0,
+                30
+              ],
+              [
+                0,
+                100
+              ]
+            ],
+            "ask": "up",
+            "eq": 100
+          }
+        }
+      }
+    ],
+    "lever-calc-24": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "lever-calc-24",
+          "subject": "理科",
+          "code": "lever-calc",
+          "unitId": "rika-lever-calc",
+          "unit": "てこの計算（棒の重さ・重心）",
+          "theme": "はしからずれた支え",
+          "level": 1,
+          "conceptId": "lever-calc-はしからずれた支え",
+          "stage": 3,
+          "stageName": "2か所で支える",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "太さが同じ長さ10m、重さ1200gの棒を、左はしEと、左はしから8mのFでつるしたよ。Fにかかる力は何g？",
+          "hint": "Eを支点と考えよう。重心はEから何m？",
+          "steps": [
+            "重心は棒のまん中で、Eから5m。",
+            "Eを支点と考えると、棒のはたらきは1200×5＝6000。",
+            "FはEから8mなので、6000÷8＝750g。"
+          ],
+          "explanation": "重心は棒のまん中で、Eから5m。 Eを支点と考えると、棒のはたらきは1200×5＝6000。 FはEから8mなので、6000÷8＝750g。",
+          "answer": 750,
+          "answerUnit": "g",
+          "mistakes": [
+            {
+              "value": 600,
+              "why": "Fは右はしではないので、半分ずつにはならないよ。"
+            },
+            {
+              "value": 450,
+              "why": "450gはE。重心に近いFのほうが大きいよ。"
+            }
+          ],
+          "figure": {
+            "kind": "bar",
+            "length": 10,
+            "unit": "m",
+            "rod": 1200,
+            "cg": 5,
+            "pivot": null,
+            "downs": [],
+            "ups": [
+              {
+                "x": 0,
+                "w": 450,
+                "name": "E"
+              },
+              {
+                "x": 8,
+                "w": null,
+                "name": "F"
+              }
+            ],
+            "dims": [
+              [
+                0,
+                8
+              ],
+              [
+                8,
+                10
+              ]
+            ],
+            "ask": "up",
+            "eq": 0,
+            "hide": [
+              "E"
+            ]
+          }
+        }
+      }
+    ],
+    "lever-calc-25": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "lever-calc-25",
+          "subject": "理科",
+          "code": "lever-calc",
+          "unitId": "rika-lever-calc",
+          "unit": "てこの計算（棒の重さ・重心）",
+          "theme": "太さがちがう棒",
+          "level": 1,
+          "conceptId": "lever-calc-太さがちがう棒",
+          "stage": 3,
+          "stageName": "2か所で支える",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "長さ10m、重さ2000gの、太さが同じではない棒をEとFでつるしたら、Fにかかる力は1200gだったよ。Eにかかる力は何g？",
+          "hint": "棒の太さがちがっても、EとFを合わせた力は変わらないよ。",
+          "steps": [
+            "EとFで、棒の重さ2000gを全部支えている。",
+            "2000−1200＝800g。"
+          ],
+          "explanation": "EとFで、棒の重さ2000gを全部支えている。 2000−1200＝800g。",
+          "answer": 800,
+          "answerUnit": "g",
+          "mistakes": [
+            {
+              "value": 3200,
+              "why": "EとFを合わせて2000gになるはずだよ。"
+            },
+            {
+              "value": 1000,
+              "why": "太さがちがう棒なので、半分ずつとはかぎらないよ。"
+            }
+          ],
+          "figure": {
+            "kind": "bar",
+            "length": 10,
+            "unit": "m",
+            "rod": 2000,
+            "cg": 4.8,
+            "pivot": null,
+            "downs": [],
+            "ups": [
+              {
+                "x": 0,
+                "w": null,
+                "name": "E"
+              },
+              {
+                "x": 8,
+                "w": 1200,
+                "name": "F"
+              }
+            ],
+            "dims": [
+              [
+                0,
+                8
+              ],
+              [
+                8,
+                10
+              ]
+            ],
+            "ask": "up",
+            "eq": 8,
+            "hideCg": true
+          }
+        }
+      }
+    ],
+    "lever-calc-26": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "lever-calc-26",
+          "subject": "理科",
+          "code": "lever-calc",
+          "unitId": "rika-lever-calc",
+          "unit": "てこの計算（棒の重さ・重心）",
+          "theme": "重心を求める",
+          "level": 1,
+          "conceptId": "lever-calc-重心を求める",
+          "stage": 3,
+          "stageName": "2か所で支える",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "長さ10m、重さ2000gの、太さが同じではない棒をEとFでつるしたら、Fにかかる力は1200gだったよ。棒の重心は左はしから何m？",
+          "hint": "Eを支点と考えて、2000g×□mとFのはたらきをくらべよう。",
+          "steps": [
+            "Eを支点と考える。Fのはたらき：1200×8＝9600。",
+            "棒の重さ2000gが重心に集まっているので、2000×□＝9600。",
+            "9600÷2000＝4.8m。"
+          ],
+          "explanation": "Eを支点と考える。Fのはたらき：1200×8＝9600。 棒の重さ2000gが重心に集まっているので、2000×□＝9600。 9600÷2000＝4.8m。",
+          "answer": 4.8,
+          "answerUnit": "m",
+          "mistakes": [
+            {
+              "value": 5,
+              "why": "まん中になるのは、太さが同じ棒のときだけだよ。"
+            },
+            {
+              "value": 6,
+              "why": "Fは左はしから8m。10mを使っていないかな？"
+            },
+            {
+              "value": 3.2,
+              "why": "それは重心からFまでの長さだよ。"
+            }
+          ],
+          "figure": {
+            "kind": "bar",
+            "length": 10,
+            "unit": "m",
+            "rod": 2000,
+            "cg": 4.8,
+            "pivot": null,
+            "downs": [],
+            "ups": [
+              {
+                "x": 0,
+                "w": 800,
+                "name": "E"
+              },
+              {
+                "x": 8,
+                "w": 1200,
+                "name": "F"
+              }
+            ],
+            "dims": [
+              [
+                0,
+                8
+              ],
+              [
+                8,
+                10
+              ],
+              [
+                0,
+                4.8,
+                "?"
+              ]
+            ],
+            "ask": "dim",
+            "eq": 0,
+            "hideCg": true,
+            "hide": [
+              "E"
+            ]
+          }
+        }
+      }
+    ],
+    "lever-calc-27": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "lever-calc-27",
+          "subject": "理科",
+          "code": "lever-calc",
+          "unitId": "rika-lever-calc",
+          "unit": "てこの計算（棒の重さ・重心）",
+          "theme": "荷物をつるす",
+          "level": 1,
+          "conceptId": "lever-calc-荷物をつるす",
+          "stage": 3,
+          "stageName": "2か所で支える",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "長さ10m、重さ2000gの、太さが同じではない棒をEとFでつるしたら、Fにかかる力は1200gだったよ。左はしから4mのところに400gの荷物をつるすと、Fにかかる力は何gになる？",
+          "hint": "棒の分は1200gのまま。荷物の分だけ計算してたそう。",
+          "steps": [
+            "棒だけのとき、Fにかかる力は1200g。",
+            "荷物の分：Eを支点と考えて400×4＝1600、1600÷8＝200g。",
+            "1200＋200＝1400g。"
+          ],
+          "explanation": "棒だけのとき、Fにかかる力は1200g。 荷物の分：Eを支点と考えて400×4＝1600、1600÷8＝200g。 1200＋200＝1400g。",
+          "answer": 1400,
+          "answerUnit": "g",
+          "mistakes": [
+            {
+              "value": 1600,
+              "why": "荷物の400gは、EとFで分け合うよ。"
+            },
+            {
+              "value": 200,
+              "why": "それは荷物の分だけ。棒の分の1200gもたそう。"
+            },
+            {
+              "value": 1360,
+              "why": "FはEから8m。10mでわっていないかな？"
+            }
+          ],
+          "figure": {
+            "kind": "bar",
+            "length": 10,
+            "unit": "m",
+            "rod": 2000,
+            "cg": 4.8,
+            "pivot": null,
+            "downs": [
+              {
+                "x": 4,
+                "w": 400
+              }
+            ],
+            "ups": [
+              {
+                "x": 0,
+                "w": 1000,
+                "name": "E"
+              },
+              {
+                "x": 8,
+                "w": null,
+                "name": "F"
+              }
+            ],
+            "dims": [
+              [
+                0,
+                4
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                8,
+                10
+              ]
+            ],
+            "ask": "up",
+            "eq": 0,
+            "hideCg": true,
+            "hide": [
+              "E"
+            ]
+          }
+        }
+      }
+    ],
+    "lever-calc-28": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "lever-calc-28",
+          "subject": "理科",
+          "code": "lever-calc",
+          "unitId": "rika-lever-calc",
+          "unit": "てこの計算（棒の重さ・重心）",
+          "theme": "切れない重さ",
+          "level": 2,
+          "conceptId": "lever-calc-切れない重さ",
+          "stage": 4,
+          "stageName": "挑戦",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "長さ10m、重さ2000gの、太さが同じではない棒をEとFでつるしたら、Fにかかる力は1200gだったよ。Fのロープは1500gまでたえられる。左はしから4mのところに、最大何gの荷物をつるせる？",
+          "hint": "Fは、荷物の分としてあと何gまでたえられるかな。",
+          "steps": [
+            "Fは、荷物の分としてあと1500−1200＝300gまでたえられる。",
+            "Eを支点と考える。300gのはたらきは300×8＝2400。",
+            "荷物は支点から4mなので、2400÷4＝600g。"
+          ],
+          "explanation": "Fは、荷物の分としてあと1500−1200＝300gまでたえられる。 Eを支点と考える。300gのはたらきは300×8＝2400。 荷物は支点から4mなので、2400÷4＝600g。",
+          "answer": 600,
+          "answerUnit": "g",
+          "mistakes": [
+            {
+              "value": 300,
+              "why": "300gはFに増やせる力。荷物はEとFで分け合うので、もっと重くできるよ。"
+            },
+            {
+              "value": 3000,
+              "why": "Fには、棒の重さですでに1200gかかっているよ。"
+            },
+            {
+              "value": 750,
+              "why": "FはEから8m。10mを使っていないかな？"
+            }
+          ],
+          "figure": {
+            "kind": "bar",
+            "length": 10,
+            "unit": "m",
+            "rod": 2000,
+            "cg": 4.8,
+            "pivot": null,
+            "downs": [
+              {
+                "x": 4,
+                "w": null
+              }
+            ],
+            "ups": [
+              {
+                "x": 0,
+                "w": 1100,
+                "name": "E"
+              },
+              {
+                "x": 8,
+                "w": 1500,
+                "name": "F"
+              }
+            ],
+            "dims": [
+              [
+                0,
+                4
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                8,
+                10
+              ]
+            ],
+            "ask": "down",
+            "eq": 0,
+            "hideCg": true,
+            "hide": [
+              "E"
+            ],
+            "limit": "F"
+          }
+        }
+      }
+    ],
+    "lever-calc-29": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "lever-calc-29",
+          "subject": "理科",
+          "code": "lever-calc",
+          "unitId": "rika-lever-calc",
+          "unit": "てこの計算（棒の重さ・重心）",
+          "theme": "重心を求める",
+          "level": 2,
+          "conceptId": "lever-calc-重心を求める",
+          "stage": 4,
+          "stageName": "挑戦",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "長さ120cmの、太さが同じではない棒の両はしをばねばかりでつるしたら、左は90g、右は150gを示したよ。重心は左はしから何cm？",
+          "hint": "棒の重さは、2つのばねばかりを合わせた重さだよ。",
+          "steps": [
+            "棒の重さは90＋150＝240g。",
+            "左はしを支点と考える。右のばねばかりのはたらき：150×120＝18000。",
+            "240×□＝18000なので、18000÷240＝75cm。"
+          ],
+          "explanation": "棒の重さは90＋150＝240g。 左はしを支点と考える。右のばねばかりのはたらき：150×120＝18000。 240×□＝18000なので、18000÷240＝75cm。",
+          "answer": 75,
+          "answerUnit": "cm",
+          "mistakes": [
+            {
+              "value": 45,
+              "why": "45cmは右はしからの長さ。重心は、大きい力がかかる右に近いよ。"
+            },
+            {
+              "value": 60,
+              "why": "太さが同じではないので、まん中とはかぎらないよ。"
+            }
+          ],
+          "figure": {
+            "kind": "bar",
+            "length": 120,
+            "unit": "cm",
+            "rod": 240,
+            "cg": 75,
+            "pivot": null,
+            "downs": [],
+            "ups": [
+              {
+                "x": 0,
+                "w": 90
+              },
+              {
+                "x": 120,
+                "w": 150
+              }
+            ],
+            "dims": [
+              [
+                0,
+                120
+              ],
+              [
+                0,
+                75,
+                "?"
+              ]
+            ],
+            "ask": "dim",
+            "eq": 0,
+            "hideCg": true,
+            "hideRod": true
+          }
+        }
+      }
+    ],
+    "lever-calc-30": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "lever-calc-30",
+          "subject": "理科",
+          "code": "lever-calc",
+          "unitId": "rika-lever-calc",
+          "unit": "てこの計算（棒の重さ・重心）",
+          "theme": "支点を求める",
+          "level": 2,
+          "conceptId": "lever-calc-支点を求める",
+          "stage": 4,
+          "stageName": "挑戦",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "太さが同じ長さ100cm、重さ60gの棒の、左はしに40g、右はしに100gのおもりをつけたよ。1か所で支えて水平にするには、左はしから何cmのところを支える？",
+          "hint": "左はしを支点と考えて、下向きのはたらきを全部たそう。",
+          "steps": [
+            "支える力は、全部の重さで40＋60＋100＝200g。",
+            "左はしを支点と考えると、棒60×50＝3000、右のおもり100×100＝10000。合わせて3000＋10000＝13000。",
+            "200×□＝13000なので、13000÷200＝65cm。",
+            "確かめ：支点から左は40×65＋60×15＝3500、右は100×35＝3500。"
+          ],
+          "explanation": "支える力は、全部の重さで40＋60＋100＝200g。 左はしを支点と考えると、棒60×50＝3000、右のおもり100×100＝10000。合わせて3000＋10000＝13000。 200×□＝13000なので、13000÷200＝65cm。 確かめ：支点から左は40×65＋60×15＝3500、右は100×35＝3500。",
+          "answer": 65,
+          "answerUnit": "cm",
+          "mistakes": [
+            {
+              "value": 35,
+              "why": "35cmは右はしからの長さだよ。"
+            },
+            {
+              "value": 50,
+              "why": "おもりが左右でちがうので、まん中ではつり合わないよ。"
+            }
+          ],
+          "figure": {
+            "kind": "bar",
+            "length": 100,
+            "unit": "cm",
+            "rod": 60,
+            "cg": 50,
+            "pivot": 65,
+            "downs": [
+              {
+                "x": 0,
+                "w": 40
+              },
+              {
+                "x": 100,
+                "w": 100
+              }
+            ],
+            "ups": [],
+            "dims": [
+              [
+                0,
+                100
+              ],
+              [
+                0,
+                65,
+                "?"
+              ]
+            ],
+            "ask": "dim",
+            "eq": 0,
+            "eqPivot": true
+          }
+        }
+      }
+    ],
+    "lever-calc-31": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "lever-calc-31",
+          "subject": "理科",
+          "code": "lever-calc",
+          "unitId": "rika-lever-calc",
+          "unit": "てこの計算（棒の重さ・重心）",
+          "theme": "おもりの位置",
+          "level": 2,
+          "conceptId": "lever-calc-おもりの位置",
+          "stage": 4,
+          "stageName": "挑戦",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "太さが同じ長さ100cm、重さ50gの棒の左はしが支点だよ。右はしのばねばかりは40gを示している。60gのおもりは支点から何cmのところにある？",
+          "hint": "ばねばかりのはたらきから、棒の分をひこう。",
+          "steps": [
+            "ばねばかりのはたらき：40×100＝4000。",
+            "棒のはたらき：50×50＝2500。",
+            "おもりの分は4000−2500＝1500。",
+            "1500÷60＝25cm。"
+          ],
+          "explanation": "ばねばかりのはたらき：40×100＝4000。 棒のはたらき：50×50＝2500。 おもりの分は4000−2500＝1500。 1500÷60＝25cm。",
+          "answer": 25,
+          "answerUnit": "cm",
+          "mistakes": [
+            {
+              "value": 75,
+              "why": "求めるのは、右はしからではなく支点からの長さだよ。"
+            }
+          ],
+          "figure": {
+            "kind": "bar",
+            "length": 100,
+            "unit": "cm",
+            "rod": 50,
+            "cg": 50,
+            "pivot": 0,
+            "downs": [
+              {
+                "x": 25,
+                "w": 60
+              }
+            ],
+            "ups": [
+              {
+                "x": 100,
+                "w": 40
+              }
+            ],
+            "dims": [
+              [
+                0,
+                100
+              ],
+              [
+                0,
+                25,
+                "?"
+              ]
+            ],
+            "ask": "dim",
+            "eq": 0
+          }
+        }
+      }
+    ],
+    "lever-calc-32": [
+      {
+        "revision": 1,
+        "kind": "initial",
+        "reason": "滑車と輪軸の計算・てこの計算: 図つき・数字入力の新単元",
+        "question": {
+          "id": "lever-calc-32",
+          "subject": "理科",
+          "code": "lever-calc",
+          "unitId": "rika-lever-calc",
+          "unit": "てこの計算（棒の重さ・重心）",
+          "theme": "かたむく直前",
+          "level": 2,
+          "conceptId": "lever-calc-かたむく直前",
+          "stage": 4,
+          "stageName": "挑戦",
+          "source": "オリジナル問題・自作模式図",
+          "type": "number",
+          "prompt": "太さが同じ長さ100cm、重さ120gの棒を、左はしから20cmと80cmの2つの台にのせたよ。右はしにおもりをつるす。棒がかたむかない、いちばん重いおもりは何g？",
+          "hint": "かたむく直前は、左の台にかかる力が0。右の台が支点になるよ。",
+          "steps": [
+            "かたむく直前は、右の台だけで支えている。右の台を支点と考える。",
+            "棒の重心は支点から左へ80−50＝30cm。棒のはたらき：120×30＝3600。",
+            "おもりは支点から右へ20cmなので、3600÷20＝180g。"
+          ],
+          "explanation": "かたむく直前は、右の台だけで支えている。右の台を支点と考える。 棒の重心は支点から左へ80−50＝30cm。棒のはたらき：120×30＝3600。 おもりは支点から右へ20cmなので、3600÷20＝180g。",
+          "answer": 180,
+          "answerUnit": "g",
+          "mistakes": [
+            {
+              "value": 300,
+              "why": "重心は右の台から30cm。左はしからの50cmではないよ。"
+            },
+            {
+              "value": 120,
+              "why": "重さが同じでも、支点からの長さがちがうよ。"
+            }
+          ],
+          "figure": {
+            "kind": "bar",
+            "length": 100,
+            "unit": "cm",
+            "rod": 120,
+            "cg": 50,
+            "pivot": null,
+            "downs": [
+              {
+                "x": 100,
+                "w": null
+              }
+            ],
+            "ups": [],
+            "dims": [
+              [
+                0,
+                20
+              ],
+              [
+                20,
+                80
+              ],
+              [
+                80,
+                100
+              ]
+            ],
+            "ask": "down",
+            "eq": 80,
+            "stands": [
+              20,
+              80
+            ]
+          }
+        }
+      }
     ]
   },
   "mock-focus-review.html": {

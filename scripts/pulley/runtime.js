@@ -22,6 +22,8 @@ function pulleyFigure(q,reveal=false){
   else if(state!=='plain')parts.push(`<rect x="${left}" y="${y-17}" width="${w}" height="24" rx="12" fill="${state==='ask'?'#FFF0E5':'#E4F5F2'}" stroke="${color}" stroke-width="1.5"/>`);
   text(left+w/2,y,label,{color,size:14});
  };
+ // f.ask==='load' hides the load; f.showHand prints the given hand force (scripts/force/questions.py).
+ const loadBox=(cx,top)=>{if(f.ask!=='load')return box(cx,top,f.load+'g',false);if(!reveal)return box(cx,top,'?g',true);parts.push(`<rect x="${cx-34}" y="${top}" width="68" height="38" rx="6" fill="#E4F5F2" stroke="${green}" stroke-width="2.5"/>`);text(cx,top+25,answerText,{size:16,color:green});};
  const askOr=(name,known)=>f.ask===name?(reveal?[answerText,'answer']:['?'+unitOf,'ask']):[known,'plain'];
  const force=v=>v+'g';
  // Distance questions show only distances on the answer figure.
@@ -65,9 +67,11 @@ function pulleyFigure(q,reveal=false){
   tops.forEach(c=>{line(c,24,c,topY);pulley(c,topY,r,false);});
   bots.forEach(c=>{line(c,botY,c,barY);pulley(c,botY,r,true);});
   line(xs[0],topY,xs[0],226);arrow(xs[0],226,262);text(xs[0]-10,244,'手で引く',{anchor:'end',size:13});
-  const mid=(barL+barR)/2;line(mid,barY,mid,barY+22);box(mid,barY+22,f.load+'g',false);
+  const mid=(barL+barR)/2;line(mid,barY,mid,barY+22);loadBox(mid,barY+22);if(f.frame)text(mid+42,barY+47,'わくと滑車 '+f.frame+'g',{anchor:'start',size:12,color:green});
   if(f.ask==='hand'){const [h,hs]=askOr('hand','');tag(xs[0]-10,272,h,hs,'end');}
   if(f.ask==='handMove'){const [m,ms]=reveal?[answerText+'引く','answer']:['?cm引く','ask'];tag(xs[0]-10,272,m,ms,'end');text(mid+46,barY+70,f.lift+'cm上げる',{anchor:'start',size:13});arrow(mid+42,barY+60,barY+26,green);}
+  if(f.ask==='loadMove'){text(xs[0]-10,268,f.pull+'cm引く',{anchor:'end',size:13});const [m,ms]=reveal?[answerText+'上がる','answer']:['?cm上がる','ask'];arrow(mid+48,barY+62,barY+30,orange);tag(mid+58,barY+76,m,ms,'start');}
+  if(f.showHand)text(xs[0]-10,268,force(f.forces.hand),{anchor:'end',size:15});
   if(f.ask==='count'&&reveal)xs.slice(1).forEach((x,i)=>tag(x,i%2?150:124,String(i+1),'answer'));
   if(showForces)xs.slice(1).forEach((x,i)=>tag(x,i%2?150:124,force(f.forces.rope),'force'));
  }else if(f.kind==='chain'){
@@ -83,12 +87,18 @@ function pulleyFigure(q,reveal=false){
   P.forEach(p=>pulley(p.cx,p.cy,r,true));
   const bottom=P[0].cy;
   line(HX,fy,HX,bottom+24);arrow(HX,bottom+24,bottom+60);text(HX+10,bottom+44,'手で引く',{anchor:'start',size:13});
-  line(P[0].cx,P[0].cy,P[0].cx,bottom+40);box(P[0].cx,bottom+40,f.load+'g',false);
+  line(P[0].cx,P[0].cy,P[0].cx,bottom+40);loadBox(P[0].cx,bottom+40);
   const handY=bottom+74;
   if(f.ask==='hand'){const [h,hs]=askOr('hand','');tag(HX+10,handY,h,hs,'start');}
   if(f.ask==='handMove'){const [m,ms]=reveal?[answerText+'引く','answer']:['?cm引く','ask'];tag(HX+10,handY,m,ms,'start');arrow(P[0].cx-48,bottom+80,bottom+44,green);text(P[0].cx-56,bottom+70,f.lift+'cm上げる',{anchor:'end',size:13});}
-  if(showForces)P.forEach((p,i)=>{const y=i<k-1?(P[i+1].cy+p.cy)/2+8:(fy+p.cy)/2+8;tag(p.cx+r+5,y,force(f.forces.ropes[i]),'force','start');});
+  if(f.ask==='loadMove'){text(HX+10,handY,f.pull+'cm引く',{anchor:'start',size:13});const [m,ms]=reveal?[answerText+'上がる','answer']:['?cm上がる','ask'];arrow(P[0].cx-48,bottom+80,bottom+44,orange);tag(P[0].cx-56,bottom+70,m,ms,'end');}
+  if(f.showHand)text(HX+10,handY,force(f.forces.hand),{anchor:'start',size:15});
+  if(f.wheels)P.forEach((p,i)=>text(p.cx+r+5,p.cy+20,f.ask==='wheel'?(reveal?answerText:'?g'):f.wheels[i]+'g',{anchor:'start',size:13,color:f.ask==='wheel'&&!reveal?orange:green}));
+  if(f.fixedWheel)text(HX+6,fy-8,'定滑車 '+f.fixedWheel+'g',{anchor:'start',size:12,color:green});
+  if(f.ask==='ceiling'){text(P[0].cx-r-22,50,'天井全体に',{anchor:'end',size:12});text(P[0].cx-r-22,66,'かかる力',{anchor:'end',size:12});tag(P[0].cx-r-22,92,reveal?answerText:'?g',reveal?'answer':'ask','end');}
+  if(showForces)P.forEach((p,i)=>{const y=i<k-1?(P[i+1].cy+p.cy)/2+8:(fy+p.cy)/2+19;tag(p.cx+r+5,y,force(f.forces.ropes[i]),'force','start');});
   H=bottom+100;
+  if(f.wheels){H+=24;text(180,H-12,'緑の数字は、動滑車1個の重さ',{size:12,color:green});}
   if(f.wheel){H+=24;text(180,H-12,'動滑車は1個'+f.wheel+'g',{size:13,color:green});}
  }else if(f.kind==='wheel'){
   const stack=Math.max(...['left','right'].map(side=>f.wheels.filter(w=>w.side===side).length));
@@ -97,25 +107,27 @@ function pulleyFigure(q,reveal=false){
   ceiling(cx-40,cx+40);line(cx,24,cx,cy);
   [...f.wheels].sort((a,b)=>b.r-a.r).forEach((w,i)=>parts.push(`<circle cx="${cx}" cy="${cy}" r="${w.r*scale}" fill="${i===0?'#fff':'#F5F6FA'}" stroke="${ink}" stroke-width="2.5"/>`));
   parts.push(`<circle cx="${cx}" cy="${cy}" r="3.5" fill="${ink}"/>`);
-  const used={left:0,right:0},angles={left:[-150,-112],right:[-30,-68]};
+  const used={left:0,right:0},angles={left:[-150,-112],right:[-30,-80]};
   const halo='paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round"';
   f.wheels.forEach(w=>{
    const sx=w.side==='left'?-1:1,R=w.r*scale,x=cx+sx*R,n=used[w.side]++,top=196+n*58;
+   // With two loads on one side, the outer box moves out so the inner rope passes clear of it.
+   const bx=x+(n===0&&f.wheels.filter(v=>v.side===w.side).length>1?sx*22:0);
    // Radius shown on its own slanted line so labels do not overlap.
    const t=angles[w.side][n]*Math.PI/180,ex=cx+R*Math.cos(t),ey=cy+R*Math.sin(t);
    line(cx,cy,ex,ey,'stroke-dasharray="4 3" stroke-width="1.5"');
-   parts.push(`<text x="${ex+sx*4}" y="${ey-4}" text-anchor="${sx<0?'end':'start'}" font-size="13" font-weight="700" fill="#5B6274" ${halo}>${esc(w.r+'cm')}</text>`);
+   parts.push(`<text x="${ex+sx*4}" y="${ey-4}" text-anchor="${sx<0?'end':'start'}" font-size="13" font-weight="700" fill="#5B6274" ${halo}>${esc(f.ask==='radius'&&w===f.wheels.at(-1)?(reveal?answerText:'?cm'):w.r+'cm')}</text>`);
    line(x,cy,x,top);
    const unknown=w.load===null&&f.ask==='load';
-   const label=w.load===null?(reveal?answerText:'?g'):w.load+'g';
-   if(unknown&&reveal){parts.push(`<rect x="${x-34}" y="${top}" width="68" height="38" rx="6" fill="#E4F5F2" stroke="${green}" stroke-width="2.5"/>`);text(x,top+25,label,{size:16,color:green});}
-   else box(x,top,label,unknown);
+   const label=(w.hand?'手 ':'')+(w.load===null?(reveal?answerText:'?g'):w.load+'g');
+   if(unknown&&reveal){parts.push(`<rect x="${bx-34}" y="${top}" width="68" height="38" rx="6" fill="#E4F5F2" stroke="${green}" stroke-width="2.5"/>`);text(bx,top+25,label,{size:16,color:green});}
+   else box(bx,top,label,unknown);
    if(w.move!==undefined){
-    const known=w.move!=='?',up=known?w.move>0:f.wheels.find(v=>v!==w&&v.move!==undefined).move<0;
-    const ax=x+sx*50;
+    const known=w.move!=='?',other=f.wheels.find(v=>v!==w&&v.move!==undefined),up=known?w.move>0:(other.move>0)===(other.side===w.side);
+    const ax=bx+sx*50;
     if(up)arrow(ax,top+38,top-2,known?green:orange);else arrow(ax,top-2,top+38,known?green:orange);
-    const tx=known?Math.abs(w.move)+'cm'+(up?'上げる':'下げる'):(reveal?answerText+(up?'上がる':'引く'):'?cm');
-    tag(ax,top+64,tx,known?'plain':reveal?'answer':'ask');
+    const tx=known?Math.abs(w.move)+'cm'+(up?'上げる':w.hand?'引く':'下げる'):(reveal?answerText+(up?'上がる':w.hand||w===f.wheels[0]?'引く':'下がる'):'?cm');
+    tag(ax+(bx>x?8:0),top+64,tx,known?'plain':reveal?'answer':'ask');
    }
   });
   text(cx,H-46,'点線は輪の半径',{size:12,color:'#5B6274',weight:500});
@@ -125,7 +137,7 @@ function pulleyFigure(q,reveal=false){
   }
  }
  const label=`${q.unit}の図${reveal?'（答えつき）':''}`;
- return `<figure class="pulley-figure" data-pulley-figure="${reveal?'answer':'question'}" style="margin:12px 0"><svg viewBox="0 0 ${W} ${H}" style="width:100%;max-width:460px;display:block;margin:0 auto" role="img" aria-label="${esc(label)}" font-family="inherit"><defs><pattern id="pz-hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="${ink}" stroke-width="1.5"/></pattern><marker id="pz-arrow-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="${ink}"/></marker><marker id="pz-arrow-hi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>${parts.join('')}</svg>${reveal?'<figcaption class="muted" style="text-align:center">図の数字は、それぞれのひもにかかる力だよ。</figcaption>':''}</figure>`;
+ return `<figure class="pulley-figure" data-pulley-figure="${reveal?'answer':'question'}" style="margin:12px 0"><svg viewBox="0 0 ${W} ${H}" style="width:100%;max-width:460px;display:block;margin:0 auto" role="img" aria-label="${esc(label)}" font-family="inherit"><defs><pattern id="pz-hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="${ink}" stroke-width="1.5"/></pattern><marker id="pz-arrow-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="${ink}"/></marker><marker id="pz-arrow-hi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>${parts.join('')}</svg>${showForces&&f.kind!=='wheel'?'<figcaption class="muted" style="text-align:center">図の数字は、それぞれのひもにかかる力だよ。</figcaption>':''}</figure>`;
 }
 const pulleyQuiz=quiz;
 quiz=function(){
@@ -137,9 +149,9 @@ quiz=function(){
  const step=main.querySelector('.tag+.muted');if(step)step.textContent=q.stage===4?'挑戦':'段階 '+(q.stage+1)+'：'+q.stageName;
 };
 const pulleySubmit=submit;
-submit=function(){
+submit=function(unknown=false){
  const s=session,q=s?.questions?.[s.index],before=s?.answered;
- pulleySubmit();
+ pulleySubmit(unknown);
  if(!isPulleyFigure(q)||before||!s.answered)return;
  const figure=main.querySelector('[data-pulley-figure="question"]');
  if(figure)figure.outerHTML=pulleyFigure(q,true);
