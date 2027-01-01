@@ -43,6 +43,7 @@ run tests/lever.py python tests/lever.py
 run tests/pulley_figure.py python tests/pulley_figure.py
 run tests/heat_figure.py python tests/heat_figure.py
 run tests/math_passage.py python tests/math_passage.py
+run tests/math_binary_bulbs.py python tests/math_binary_bulbs.py
 run tests/microscope.py python tests/microscope.py
 run tests/science_adaptive.py python tests/science_adaptive.py
 run tests/registered_answers.py python tests/registered_answers.py
